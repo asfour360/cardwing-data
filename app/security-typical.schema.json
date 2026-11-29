@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/asfour360/cardwing-data/main/app/security-typical.schema.json",
+  "title": "Cardwing typical security waits (app/security-typical.json)",
+  "description": "Read by the app (SecurityTypicalTable, Sources/CardwingCore/SecurityWaitConfig.swift) and checked by scripts/validate.py. A cell is [lo, hi] in minutes (multiples of 5, 0-240, lo <= hi) or null (no value that hour). Hours are local to the airport (tz). `days` (optional) wins over wkd/sat/sun for that day.",
+  "type": "object",
+  "required": ["format", "version", "updated", "airports"],
+  "properties": {
+    "format": { "const": "cardwing-security-typical" },
+    "version": { "const": 1 },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "note": { "type": "string" },
+    "airports": {
+      "type": "object",
+      "maxProperties": 60,
+      "propertyNames": { "pattern": "^[A-Z]{3}$" },
+      "additionalProperties": { "$ref": "#/$defs/airport" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "cell": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "integer", "minimum": 0, "maximum": 240, "multipleOf": 5 }
+        }
+      ]
+    },
+    "day": { "type": "array", "minItems": 24, "maxItems": 24, "items": { "$ref": "#/$defs/cell" } },
+    "week": {
+      "type": "object",
+      "properties": {
+        "wkd": { "$ref": "#/$defs/day" },
+        "sat": { "$ref": "#/$defs/day" },
+        "sun": { "$ref": "#/$defs/day" },
+        "days": {
+          "type": "object",
+          "propertyNames": { "enum": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] },
+          "additionalProperties": { "$ref": "#/$defs/day" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "airport": {
+      "type": "object",
+      "required": ["tz", "checkpoints"],
+      "properties": {
+        "tz": { "type": "string", "description": "IANA time zone, e.g. America/Toronto" },
+        "checkpoints": {
+          "type": "object",
+          "maxProperties": 20,
+          "description": "Keyed by the source's exact checkpoint name (the same key as app/security-waits.json).",
+          "additionalProperties": { "$ref": "#/$defs/week" }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

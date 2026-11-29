@@ -1,0 +1,732 @@
+{
+  "format": "cardwing-security-waits",
+  "version": 1,
+  "updated": "2026-11-28",
+  "note": "Security wait times (app 1.6 and later; older builds never read this file). enabled: master switch. countries: only true turns a country on. sources[].enabled: false stops fetching that source (typical values still show). kind must be a reader built into the app. URLs must be on the app's built-in host list (catsa-acsta.gc.ca, flysfo.com, mspairport.com, metroairport.com, flypdx.com, bwiairport.com, phl.org, flyreagan.com, flydulles.com, clevelandairport.com, flyjacksonville.com; app 1.6). checkpoints[].key is the source's exact name; feedKeys (PHL zone ids, CLE letters) maps a feed row to a checkpoint key and, when given, its lane; with feedKeys, rows not listed are ignored; terminal uses the lounge list spelling. lanes[]: faster lanes that exist but have no time from the source (CATSA's NEXUS / Verified Traveller lane): shown as available, never a number. YYZ lanes from the v1.6 spec; other CATSA airports have none listed until checked. programLanes: the lanes each program the person confirmed opens per country. programHints: card benefit title words that suggest a program (a hint only, never a lane). beAtSecurity.bufferMinutes: minutes before departure to be through security (Be at security by = departure - buffer - wait), approved 60/90/90. beAtSecurity.loungeMinimumMinutes: with a lounge the person can use at the departure airport, the buffer is at least this (120, approved 2026-11-28; the app says \"with lounge time\"). bwi is off: its home page holds values hours old (the live ones need a POST), 2026-11-28. PHL, DCA, CLE and JAX added from night samples (2026-11-28; parsers written from the structure, daytime samples still needed). CLE gives a level only (low/med/high): no minutes and no Be at security by. iad is off until a daytime sample confirms its checkpoint names (the night copy had one checkpoint with no name), 2026-11-28. CATSA Plus is a lane design, not a program (user, 2026-11-28): checkpoints[].catsaPlus marks a CATSA Plus line; YYZ's T1/T3 checkpoints carry over the spec's T1/T3 CATSA Plus entry (per-checkpoint list still to confirm). globalEntry: PreCheck in the US; in Canada the Verified Traveller (NEXUS) lane, which CATSA opens to NEXUS and Global Entry members (catsa-acsta.gc.ca/en/trusted-travellers).",
+  "enabled": true,
+  "countries": {
+    "CA": true,
+    "US": true
+  },
+  "staleAfterSeconds": 900,
+  "typicalURL": "https://raw.githubusercontent.com/asfour360/cardwing-data/main/app/security-typical.json",
+  "sources": {
+    "catsa": {
+      "kind": "catsaTable",
+      "urlTemplate": "https://www.catsa-acsta.gc.ca/en/airport/{slug}",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "sfo": {
+      "kind": "sfoTable",
+      "urlTemplate": "https://www.flysfo.com/passengers/flight-info/check-in-security",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "msp": {
+      "kind": "mspBlocks",
+      "urlTemplate": "https://www.mspairport.com/airport/security-screening/security-wait-times",
+      "ttlSeconds": 300,
+      "enabled": true
+    },
+    "dtw": {
+      "kind": "dtwJSON",
+      "urlTemplate": "https://proxy.metroairport.com/SkyFiiTSAProxy.ashx",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "pdx": {
+      "kind": "pdxJSON",
+      "urlTemplate": "https://www.flypdx.com/TSAWaitTimesRefresh",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "bwi": {
+      "kind": "bwiTable",
+      "urlTemplate": "https://bwiairport.com/",
+      "ttlSeconds": 600,
+      "enabled": false
+    },
+    "phl": {
+      "kind": "phlJSON",
+      "urlTemplate": "https://www.phl.org/phllivereach/metrics",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "dca": {
+      "kind": "mwaaJSON",
+      "urlTemplate": "https://www.flyreagan.com/security-wait-times",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "iad": {
+      "kind": "mwaaJSON",
+      "urlTemplate": "https://www.flydulles.com/security-wait-times",
+      "ttlSeconds": 180,
+      "enabled": false
+    },
+    "cle": {
+      "kind": "cleLevels",
+      "urlTemplate": "https://www.clevelandairport.com/tsa-wait-times-api",
+      "ttlSeconds": 180,
+      "enabled": true
+    },
+    "jax": {
+      "kind": "jaxHTML",
+      "urlTemplate": "https://www.flyjacksonville.com/",
+      "ttlSeconds": 300,
+      "enabled": true
+    }
+  },
+  "airports": [
+    {
+      "code": "YYZ",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "toronto-pearson-international-airport",
+      "checkpoints": [
+        {
+          "key": "T1 - Transborder",
+          "terminal": "Terminal 1",
+          "scopes": [
+            "transborder"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T1 - Level 2 Domestic",
+          "terminal": "Terminal 1",
+          "scopes": [
+            "domestic"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T1 - Level 3 Domestic",
+          "terminal": "Terminal 1",
+          "scopes": [
+            "domestic"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T1 - International",
+          "terminal": "Terminal 1",
+          "scopes": [
+            "international"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T3 - Transborder",
+          "terminal": "Terminal 3",
+          "scopes": [
+            "transborder"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T3 - Domestic",
+          "terminal": "Terminal 3",
+          "scopes": [
+            "domestic"
+          ],
+          "catsaPlus": true
+        },
+        {
+          "key": "T3 - International",
+          "terminal": "Terminal 3",
+          "scopes": [
+            "international"
+          ],
+          "catsaPlus": true
+        }
+      ],
+      "lanes": [
+        {
+          "lane": "nexus",
+          "terminals": [
+            "Terminal 1",
+            "Terminal 3"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YVR",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "vancouver-international-airport",
+      "checkpoints": [
+        {
+          "key": "ITCPF",
+          "hidden": true
+        },
+        {
+          "key": "ABC - Canada",
+          "scopes": [
+            "domestic"
+          ]
+        },
+        {
+          "key": "Security Point 3 – Canada",
+          "scopes": [
+            "domestic"
+          ]
+        },
+        {
+          "key": "D - International",
+          "scopes": [
+            "international"
+          ]
+        },
+        {
+          "key": "E - United States",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YUL",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "montreal-trudeau-international-airport",
+      "checkpoints": [
+        {
+          "key": "Domestic/International",
+          "scopes": [
+            "domestic",
+            "international"
+          ]
+        },
+        {
+          "key": "Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YYC",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "calgary-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS Domestic",
+          "scopes": [
+            "domestic"
+          ]
+        },
+        {
+          "key": "PBS International",
+          "scopes": [
+            "international"
+          ]
+        },
+        {
+          "key": "PBS Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YEG",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "edmonton-international-airport",
+      "checkpoints": [
+        {
+          "key": "Domestic/International",
+          "scopes": [
+            "domestic",
+            "international"
+          ]
+        },
+        {
+          "key": "Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YOW",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "ottawa-international-airport",
+      "checkpoints": [
+        {
+          "key": "Canada/International",
+          "scopes": [
+            "domestic",
+            "international"
+          ]
+        },
+        {
+          "key": "Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YWG",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "winnipeg-james-armstrong-richardson-international-airport",
+      "checkpoints": [
+        {
+          "key": "Domestic/International",
+          "scopes": [
+            "domestic",
+            "international"
+          ]
+        },
+        {
+          "key": "Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YHZ",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "halifax-stanfield-international-airport",
+      "checkpoints": [
+        {
+          "key": "Domestic/International",
+          "scopes": [
+            "domestic",
+            "international"
+          ]
+        },
+        {
+          "key": "Transborder",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YTZ",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "billy-bishop-toronto-city-airport",
+      "checkpoints": [
+        {
+          "key": "Domestic A",
+          "scopes": [
+            "domestic"
+          ]
+        },
+        {
+          "key": "Transborder B",
+          "scopes": [
+            "transborder"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "YHM",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "john-c-munro-hamilton-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YLW",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "kelowna-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YQB",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "quebec-city-jean-lesage-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YQR",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "regina-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YXE",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "saskatoon-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YXX",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "abbotsford-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YYJ",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "victoria-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "YYT",
+      "country": "CA",
+      "source": "catsa",
+      "slug": "st-john-s-international-airport",
+      "checkpoints": [
+        {
+          "key": "PBS"
+        }
+      ]
+    },
+    {
+      "code": "SFO",
+      "country": "US",
+      "source": "sfo",
+      "checkpoints": [
+        {
+          "key": "Checkpoint A",
+          "terminal": "International Terminal A"
+        },
+        {
+          "key": "Checkpoint B - Departure Level",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "Checkpoint B - Mezzanine Level",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "Checkpoint C",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "Checkpoint D",
+          "terminal": "Terminal 2"
+        },
+        {
+          "key": "Checkpoint E",
+          "terminal": "Terminal 3"
+        },
+        {
+          "key": "Checkpoint F",
+          "terminal": "Terminal 3"
+        },
+        {
+          "key": "Checkpoint G",
+          "terminal": "International Terminal G"
+        }
+      ]
+    },
+    {
+      "code": "MSP",
+      "country": "US",
+      "source": "msp",
+      "checkpoints": [
+        {
+          "key": "T1 North",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "T1 South",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "T2 Checkpoint 1",
+          "terminal": "Terminal 2"
+        },
+        {
+          "key": "T2 Checkpoint 2",
+          "terminal": "Terminal 2"
+        }
+      ]
+    },
+    {
+      "code": "DTW",
+      "country": "US",
+      "source": "dtw",
+      "checkpoints": [
+        {
+          "key": "Evans",
+          "terminal": "Warren C. Evans Terminal"
+        },
+        {
+          "key": "McNamara",
+          "terminal": "McNamara Terminal"
+        }
+      ]
+    },
+    {
+      "code": "PDX",
+      "country": "US",
+      "source": "pdx",
+      "checkpoints": [
+        {
+          "key": "North"
+        },
+        {
+          "key": "South"
+        }
+      ]
+    },
+    {
+      "code": "BWI",
+      "country": "US",
+      "source": "bwi",
+      "checkpoints": [
+        {
+          "key": "A"
+        },
+        {
+          "key": "B"
+        },
+        {
+          "key": "C"
+        },
+        {
+          "key": "DE"
+        }
+      ]
+    },
+    {
+      "code": "PHL",
+      "country": "US",
+      "source": "phl",
+      "checkpoints": [
+        {
+          "key": "A-West",
+          "terminal": "Terminal A"
+        },
+        {
+          "key": "A-East",
+          "terminal": "Terminal A"
+        },
+        {
+          "key": "B",
+          "terminal": "Terminal B"
+        },
+        {
+          "key": "C",
+          "terminal": "Terminal C"
+        },
+        {
+          "key": "D/E",
+          "terminal": "Terminal D/E"
+        },
+        {
+          "key": "F",
+          "terminal": "Terminal F"
+        }
+      ],
+      "feedKeys": {
+        "4377": {
+          "checkpoint": "A-West",
+          "lane": "general"
+        },
+        "4368": {
+          "checkpoint": "A-East",
+          "lane": "general"
+        },
+        "4386": {
+          "checkpoint": "A-East",
+          "lane": "precheck"
+        },
+        "5047": {
+          "checkpoint": "B",
+          "lane": "general"
+        },
+        "5052": {
+          "checkpoint": "C",
+          "lane": "general"
+        },
+        "3971": {
+          "checkpoint": "D/E",
+          "lane": "general"
+        },
+        "4126": {
+          "checkpoint": "D/E",
+          "lane": "precheck"
+        },
+        "5068": {
+          "checkpoint": "F",
+          "lane": "general"
+        }
+      }
+    },
+    {
+      "code": "DCA",
+      "country": "US",
+      "source": "dca",
+      "checkpoints": [
+        {
+          "key": "Terminal 1",
+          "terminal": "Terminal 1"
+        },
+        {
+          "key": "Terminal 2 South",
+          "terminal": "Terminal 2"
+        },
+        {
+          "key": "Terminal 2 North",
+          "terminal": "Terminal 2"
+        }
+      ]
+    },
+    {
+      "code": "IAD",
+      "country": "US",
+      "source": "iad",
+      "checkpoints": []
+    },
+    {
+      "code": "CLE",
+      "country": "US",
+      "source": "cle",
+      "checkpoints": [
+        {
+          "key": "North"
+        },
+        {
+          "key": "Central"
+        },
+        {
+          "key": "South"
+        }
+      ],
+      "feedKeys": {
+        "a": {
+          "checkpoint": "North"
+        },
+        "b": {
+          "checkpoint": "Central"
+        },
+        "c": {
+          "checkpoint": "South"
+        }
+      }
+    },
+    {
+      "code": "JAX",
+      "country": "US",
+      "source": "jax",
+      "checkpoints": [
+        {
+          "key": "Checkpoint"
+        }
+      ]
+    }
+  ],
+  "programLanes": {
+    "nexus": {
+      "CA": [
+        "nexus"
+      ],
+      "US": [
+        "precheck"
+      ]
+    },
+    "precheck": {
+      "US": [
+        "precheck"
+      ]
+    },
+    "clear": {
+      "US": [
+        "clear"
+      ]
+    },
+    "globalEntry": {
+      "CA": [
+        "nexus"
+      ],
+      "US": [
+        "precheck"
+      ]
+    }
+  },
+  "programHints": [
+    {
+      "program": "nexus",
+      "words": [
+        "nexus"
+      ]
+    },
+    {
+      "program": "globalEntry",
+      "words": [
+        "global entry"
+      ]
+    },
+    {
+      "program": "precheck",
+      "words": [
+        "global entry",
+        "precheck",
+        "trusted traveler"
+      ]
+    },
+    {
+      "program": "clear",
+      "country": "US",
+      "words": [
+        "clear"
+      ]
+    }
+  ],
+  "beAtSecurity": {
+    "bufferMinutes": {
+      "domestic": 60,
+      "transborder": 90,
+      "international": 90
+    },
+    "loungeMinimumMinutes": 120
+  }
+}

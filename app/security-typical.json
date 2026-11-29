@@ -1,0 +1,7 @@
+{
+  "format": "cardwing-security-typical",
+  "version": 1,
+  "updated": "2026-11-28",
+  "note": "Typical security waits by airport, checkpoint and local hour (app 1.6 and later). Built by scripts/build_typical.py from weeks of samples taken by scripts/sample_waits.py; never hand-entered. Empty until samples exist: an airport with no entry shows no typical value. Schema: app/security-typical.schema.json.",
+  "airports": {}
+}

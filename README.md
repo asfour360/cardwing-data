@@ -70,3 +70,27 @@ What each status tier gives, shown when someone taps a status on Cardwing's Stat
 | `tiers` | Lowest first: `{ "name", "nameFR"?, "qualify"?, "qualifyFR"?, "benefits": [ … ], "benefitsFR": [ … ], "keys": [ … ] }`. `keys` has one key per benefit, `topic.name`: topic is `earn`, `upgrades`, `seats`, `bags`, `lounge`, `stay`, `partners` or `other` (its row on the Compare screen). A higher tier's benefit with the same key replaces the lower one (e.g. `earn`: 50% replaces 25%); different keys add up. Use the app's tier names (e.g. `Hilton Honors Gold`) so the person's tier is marked. `benefitsFR` must have one line per English line. |
 
 The data here is public lounge and card information (lounge names, locations and hours; card fees, benefits and earn rates) from the networks' and issuers' own sites. No app code, user data or keys are kept in this repository.
+
+## `app/security-waits.json` (Cardwing 1.6 and later)
+
+Airport security wait times: the switches, sources and airports. A file of its own, so builds before 1.6 never download or read it (nothing was added to `app/data.json`). The app downloads it at most every 30 minutes. A file with the wrong `format` or `version` is ignored whole: nothing is fetched.
+
+| Key | What it does |
+|---|---|
+| `format`, `version`, `updated` | Always `"cardwing-security-waits"`, `1`, and the date of the last change. |
+| `enabled` | Master switch. Missing or `false` = no security waits anywhere. |
+| `countries` | `{ "CA": true, "US": true }`. Only `true` turns a country on. Off = nothing fetched or shown there (not even typical values). |
+| `staleAfterSeconds` | A live value older than this (by the page's own stamp, else the HTTP `Age`) is never shown. Default 900, kept to 120–3600. |
+| `typicalURL` | Where the typical table is (this repo only). |
+| `sources` | `{ "<id>": { "kind", "urlTemplate", "ttlSeconds", "enabled" } }`. `kind` must be a reader built into the app (`catsaTable`, `sfoTable`, `mspBlocks`, `dtwJSON`, `pdxJSON`, `bwiTable`, `phlJSON`, `mwaaJSON` for DCA and IAD, `cleLevels`, `jaxHTML`), at most 16 sources; an unknown kind drops the source and its airports. `urlTemplate` may contain `{slug}` and must be on the app's built-in site list (`catsa-acsta.gc.ca`, `flysfo.com`, `mspairport.com`, `metroairport.com`, `flypdx.com`, `bwiairport.com`, `phl.org`, `flyreagan.com`, `flydulles.com`, `clevelandairport.com`, `flyjacksonville.com`). `ttlSeconds` 60–600 (default 180): how long a fetched page is reused while a screen is open. `"enabled": false` stops fetching that source (typical values still show). |
+| `airports` | `[ { "code", "country", "source", "slug"?, "checkpoints", "lanes"?, "feedKeys"? } ]`, at most 60. `checkpoints[]`: `key` (the source's exact checkpoint name), `terminal` (the lounge list spelling, e.g. `Terminal 1`; left out = the whole airport), `scopes` (`domestic`, `transborder`, `international`; left out = every flight), `hidden` (never shown), `catsaPlus` (`true`: a CATSA Plus line, a lane design open to everyone; the app can say "CATSA Plus line"; not a program). `lanes[]`: faster lanes that exist but have no time from the source (CATSA's `nexus`, the Verified Traveller lane), with optional `terminals` and `scopes`: shown as "available", never as a number. `feedKeys`: for a feed whose rows are not checkpoints (PHL zone ids, CLE letters), `{ "<feed row>": { "checkpoint": "<key>", "lane"?: "<lane>" } }`; with it, rows not listed are ignored. CLE gives a level only (low/med/high): the app shows "Short / Medium / Long line" and no "Be at security by". |
+| `programLanes` | `{ "<program>": { "<country>": ["<lane>"] } }`: the lanes a program the person confirmed in Settings opens (e.g. NEXUS opens the PreCheck lane in the US; Global Entry opens PreCheck in the US and the Verified Traveller (`nexus`) lane in Canada). Programs: `nexus`, `precheck`, `clear`, `globalEntry`. |
+| `programHints` | `[ { "program", "country"?, "words" } ]`: words in a card's trusted-traveler credit title that suggest a program. A hint only: a lane shows only once the person confirms the program. |
+| `beAtSecurity.bufferMinutes` | `{ "domestic", "transborder", "international" }`: minutes before departure to be through security. "Be at security by" = departure − buffer − wait. Approved: 60 / 90 / 90. |
+| `beAtSecurity.loungeMinimumMinutes` | With a lounge the person can use at the departure airport (the Trips page's lounge rule), the buffer is at least this many minutes (120), and the app says "with lounge time". Missing = no lounge rule. Must be a whole number: a string drops the whole `beAtSecurity` section in the app. |
+
+To turn a broken source off without an app update: set its `enabled` to `false` (or its country to `false`, or `enabled` at the top to `false`), run `scripts/validate.py`, push.
+
+## `app/security-typical.json` (Cardwing 1.6 and later)
+
+Typical waits by airport, checkpoint and local hour, shown when no live value can be read. Built by `scripts/build_typical.py` from weeks of samples taken by `scripts/sample_waits.py` on the developer's Mac (see `scripts/README.md`). Never hand-entered: an airport with no entry shows nothing. Schema: [`app/security-typical.schema.json`](app/security-typical.schema.json). Downloaded at most once a day, at most 200 KB.

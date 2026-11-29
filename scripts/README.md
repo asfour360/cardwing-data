@@ -56,3 +56,34 @@ then update the copy at the top of `validate.py` so GitHub Actions uses the new 
 ## GitHub Actions
 
 `.github/workflows/validate.yml` runs the script on every push and pull request (without the app repo).
+
+## Security wait times (app 1.6+)
+
+`validate.py` also checks `app/security-waits.json` (switches, sources on the app's built-in site list, parser kinds,
+airports, checkpoints, lanes, programs, buffers) and `app/security-typical.json` (24 cells per row, cells `[lo, hi]`
+in multiples of 5 from 0 to 240, known time zones, keys that match the config).
+
+### Collect samples (on the Mac, 3–4 weeks, then about 1 week each quarter)
+
+```
+python3 scripts/sample_waits.py selftest <app repo>/Tests/CardwingCoreTests/Fixtures/SecurityWaits   # readers OK?
+python3 scripts/sample_waits.py once                  # one pass: 25 plain GETs, 1 s apart
+python3 scripts/sample_waits.py launchd > ~/Library/LaunchAgents/com.cardwing.sample-waits.plist
+launchctl load ~/Library/LaunchAgents/com.cardwing.sample-waits.plist     # every 10 minutes
+```
+
+- Samples go to `~/cardwing-wait-samples/samples.csv` (not in this repo; never commit it).
+- It reads `app/security-waits.json` and skips what is switched off, exactly like the app.
+- A page that is blocked, changed or older than `staleAfterSeconds` is skipped and noted in `sample_waits.log`.
+- It applies each airport's `feedKeys` (PHL zones, CLE letters) like the app. CLE levels and "open" have no minutes, so they are not written.
+- The readers are a Python copy of the app's (`Sources/CardwingCore/SecurityWaitParsers.swift`). When one changes, change both and run `selftest`.
+
+### Build the table
+
+```
+python3 scripts/build_typical.py            # wkd/sat/sun x 24 hours
+python3 scripts/build_typical.py --days     # one row per weekday, after 8+ weeks
+python3 scripts/validate.py
+```
+
+Each cell is the 25th–75th percentile of the general line, rounded out to 5 minutes; fewer than 6 samples = null.

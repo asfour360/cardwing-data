@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the four data files the Cardwing app downloads, before every "push data".
+"""Check the data files the Cardwing app downloads, before every "push data".
 
 Run from anywhere:  python3 scripts/validate.py [--app-repo PATH] [--base REF] [--data-dir PATH]
 
@@ -27,14 +27,19 @@ FILES = {
     "lounges": "lounges/corrections.json",
     "status": "status/benefits.json",
     "app": "app/data.json",
+    "waits": "app/security-waits.json",      # app 1.6+: security wait times (older builds never read it)
+    "typical": "app/security-typical.json",  # app 1.6+: typical security waits
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
     "lounges": "cardwing-lounge-corrections",  # LoungeCorrections.swift
     "status": "cardwing-status-benefits",      # StatusBenefits.swift
     "app": "cardwing-app-data",                # RemoteAppData.swift
+    "waits": "cardwing-security-waits",        # SecurityWaitConfig.swift
+    "typical": "cardwing-security-typical",    # SecurityWaitConfig.swift (SecurityTypicalTable)
 }
-MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000}
+MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
+             "waits": 200_000, "typical": 200_000}  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 
 # ---------------------------------------------------------------------------------------------
@@ -68,6 +73,12 @@ ENUMS = {
     "Topic": ["earn", "upgrades", "seats", "bags", "lounge", "stay", "partners", "other"],
     "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages"],
     "CreditUnit": ["esim"],
+    # SecurityWaitParsers.swift / SecurityWaits.swift (app 1.6+).
+    "SecurityWaitParserKind": ["catsaTable", "sfoTable", "mspBlocks", "dtwJSON", "pdxJSON", "bwiTable",
+                               "phlJSON", "mwaaJSON", "cleLevels", "jaxHTML"],
+    "SecurityLane": ["general", "precheck", "clear", "nexus", "priority"],
+    "TrustedProgram": ["nexus", "precheck", "clear", "globalEntry"],
+    "FlightScope": ["domestic", "transborder", "international"],
 }
 ENUM_SOURCES = {  # where each enum lives: (file, enum declaration name)
     "Category": ("Sources/CardwingCore/Models.swift", "Category"),
@@ -77,6 +88,10 @@ ENUM_SOURCES = {  # where each enum lives: (file, enum declaration name)
     "Topic": ("Sources/CardwingCore/StatusBenefits.swift", "Topic"),
     "Feature": ("Sources/CardwingCore/RemoteAppData.swift", "Feature"),
     "CreditUnit": ("Sources/CardwingCore/Models.swift", "CreditUnit"),
+    "SecurityWaitParserKind": ("Sources/CardwingCore/SecurityWaitParsers.swift", "SecurityWaitParserKind"),
+    "SecurityLane": ("Sources/CardwingCore/SecurityWaits.swift", "SecurityLane"),
+    "TrustedProgram": ("Sources/CardwingCore/SecurityWaits.swift", "TrustedProgram"),
+    "FlightScope": ("Sources/CardwingCore/SecurityWaits.swift", "FlightScope"),
 }
 # String fields with a fixed set of values. Benefit.kind and LoyaltyProgram.kind are plain
 # Strings in Models.swift; these are the values the code reads (`kind == "protection"`,
@@ -142,6 +157,11 @@ URL_LISTS = {
         "united.mediaroom.com", "d3gpl2rcbhkqw8.cloudfront.net", "images.contentstack.io", "images.ctfassets.net",
         "runway-media-production.global.ssl.fastly.net", "s202.q4cdn.com", "a.storyblok.com", "mma.prnewswire.com",
         "asfour360.github.io", "content.presspage.com", "yow-website.transforms.svdcdn.com",
+    ],
+    # RemoteURLPolicy.securityWaitDomains (app 1.6+): the only sites a security wait source may name.
+    "securityWaitDomains": [
+        "catsa-acsta.gc.ca", "flysfo.com", "mspairport.com", "metroairport.com", "flypdx.com", "bwiairport.com",
+        "phl.org", "flyreagan.com", "flydulles.com", "clevelandairport.com", "flyjacksonville.com",
     ],
 }
 HOST_PATH_PREFIXES = {"asfour360.github.io": "/cardwing-photos/"}  # RemoteURLPolicy.hostPathPrefixes
@@ -458,7 +478,7 @@ class AppRepo:
         t = self._text(rel)
         if t:
             names = ["trackerDomains", "issuerDomains", "referralDomains", "brandDomains", "statusMatchDomains",
-                     "cardHosts", "loungeDomains", "loungeHosts"]
+                     "cardHosts", "loungeDomains", "loungeHosts", "securityWaitDomains"]
             raw = {}
             for n in names:
                 got = swift_string_set(t, n, set(names))
@@ -528,6 +548,7 @@ def build_url_sets():
         "cardHosts": set(L["cardHosts"]),
         "loungeDomains": set(L["loungeDomains"]),
         "loungeHosts": set(L["loungeHosts"]),
+        "securityWaitDomains": set(L["securityWaitDomains"]),
     }
 
 
@@ -547,6 +568,7 @@ def purpose_lists(purpose):
         "referral": (S["referralDomains"], set()),
         "statusMatchPage": (S["statusMatchDomains"], set()),
         "pageLink": (S["brandDomains"] | {"flytrippers.com"}, S["cardHosts"]),
+        "securityWait": (S["securityWaitDomains"], set()),
     }[purpose]
 
 
@@ -1599,6 +1621,335 @@ CURRENT_CARD_IDS = []
 # Pick diff: what changes Free users' 3 picks (compared with the last push)
 # ---------------------------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------------------------
+# app/security-waits.json and app/security-typical.json (app 1.6+; SecurityWaitConfig.swift)
+# ---------------------------------------------------------------------------------------------
+
+SW_LIMITS = {"airports": 60, "checkpoints": 20, "lanes": 20, "sources": 16, "hints": 20, "feedKeys": 40}  # SecurityWaitConfig.max*
+SW_TTL = (60, 600)          # SecurityWaitConfig.ttlRange (the app clamps; outside is a WARN)
+SW_STALE = (120, 3600)      # SecurityWaitConfig.staleRange
+SW_BUFFER = (0, 240)        # SecurityWaitConfig.bufferRange
+SW_COUNTRIES = {"CA", "US"}
+SW_TYPICAL_PREFIX = "https://raw.githubusercontent.com/asfour360/cardwing-data/"
+
+
+def is_int(v):
+    return isinstance(v, int) and not isinstance(v, bool)
+
+
+def check_security_waits(data, app, report):
+    """SecurityWaitConfig.decode: lenient per source and per airport, so most problems drop one
+    entry (ERROR: the airport would silently disappear) rather than the whole file."""
+    W = FILES["waits"]
+    kinds, lanes_known = set(ENUMS["SecurityWaitParserKind"]), set(ENUMS["SecurityLane"])
+    programs, scopes_known = set(ENUMS["TrustedProgram"]), set(ENUMS["FlightScope"])
+
+    if not isinstance(data.get("enabled"), bool):
+        report.error(W, "`enabled` must be true or false (missing = off: nothing is shown)")
+    elif data["enabled"] is False:
+        report.info(W, "`enabled` is false: security waits are off in every app")
+    countries = data.get("countries")
+    if not isinstance(countries, dict):
+        report.error(W, "`countries` must be an object like {\"CA\": true, \"US\": true} (a country missing is off)")
+        countries = {}
+    for c, on in countries.items():
+        if c not in SW_COUNTRIES:
+            report.error(W, f"countries.{c}: only CA and US are known; the app ignores it")
+        elif not isinstance(on, bool):
+            report.error(W, f"countries.{c} must be true or false")
+    st = data.get("staleAfterSeconds")
+    if st is not None and (not is_int(st) or not SW_STALE[0] <= st <= SW_STALE[1]):
+        report.warn(W, f"staleAfterSeconds {st!r}: the app clamps it to {SW_STALE[0]}-{SW_STALE[1]}")
+    tu = data.get("typicalURL")
+    if tu is not None and (not isinstance(tu, str) or not tu.startswith(SW_TYPICAL_PREFIX) or "?" in tu
+                           or ".." in tu[len(SW_TYPICAL_PREFIX):].split("/")):
+        report.error(W, f"typicalURL must be in this repo ({SW_TYPICAL_PREFIX}...); the app uses its built-in URL instead")
+
+    sources = data.get("sources")
+    if not isinstance(sources, dict) or not sources:
+        report.error(W, "`sources` must be a non-empty object")
+        sources = {}
+    if len(sources) > SW_LIMITS["sources"]:
+        report.error(W, f"{len(sources)} sources: the app reads the first {SW_LIMITS['sources']} (by id) only")
+    good_sources = {}
+    for sid, src in sources.items():
+        where = f"{W} sources.{sid}"
+        if not re.fullmatch(r"[a-z0-9_-]{1,32}", sid):
+            report.error(where, "id must be 1-32 lowercase letters, digits, - or _; the app drops it")
+            continue
+        if not isinstance(src, dict):
+            report.error(where, "must be an object; the app drops it")
+            continue
+        ok = True
+        if src.get("kind") not in kinds:
+            report.error(where, f"kind {src.get('kind')!r} is not a reader built into the app ({', '.join(sorted(kinds))}); "
+                                "the source and its airports are dropped (a new page format needs an app update)")
+            ok = False
+        tpl = src.get("urlTemplate")
+        if not isinstance(tpl, str) or len(tpl) > 300:
+            report.error(where, "urlTemplate must be a string of at most 300 characters")
+            ok = False
+        else:
+            sample = tpl.replace("{slug}", "x")
+            if "{" in sample or "}" in sample:
+                report.error(where, "urlTemplate: only {slug} may be filled in")
+                ok = False
+            else:
+                prob = url_problem(sample, "securityWait")
+                if prob:
+                    report.error(where, f"urlTemplate: {prob} (a new site needs an app update and a privacy policy update)")
+                    ok = False
+        ttl = src.get("ttlSeconds")
+        if ttl is not None and (not is_int(ttl) or not SW_TTL[0] <= ttl <= SW_TTL[1]):
+            report.warn(where, f"ttlSeconds {ttl!r}: the app clamps it to {SW_TTL[0]}-{SW_TTL[1]} (default 180)")
+        if "enabled" in src and not isinstance(src["enabled"], bool):
+            report.error(where, "enabled must be true or false; the app drops the source")
+            ok = False
+        if src.get("enabled") is False:
+            report.info(where, "switched off: nothing is fetched for its airports (typical values still show)")
+        if ok:
+            good_sources[sid] = src
+
+    airports = data.get("airports")
+    if not isinstance(airports, list) or not airports:
+        report.error(W, "`airports` must be a non-empty list")
+        airports = []
+    if len(airports) > SW_LIMITS["airports"]:
+        report.error(W, f"{len(airports)} airports: the app reads the first {SW_LIMITS['airports']} only")
+    seen = set()
+    lounge_terminals = {}
+    if app.ok:
+        lounges = app._json("Resources/lounges.json")
+        for e in (lounges or {}).get("lounges", []):
+            if isinstance(e, dict) and isinstance(e.get("terminal"), str):
+                lounge_terminals.setdefault(e.get("airportCode"), set()).add(e["terminal"])
+    for i, a in enumerate(airports):
+        where = f"{W} airports[{i}]"
+        if not isinstance(a, dict):
+            report.error(where, "must be an object; the app drops it")
+            continue
+        code = a.get("code")
+        where = f"{W} airports[{i}] {code}"
+        if not isinstance(code, str) or not re.fullmatch(r"[A-Z]{3}", code):
+            report.error(where, "code must be 3 capital letters; the app drops the airport")
+            continue
+        if code in seen:
+            report.error(where, "duplicate airport: the app uses the first one only")
+            continue
+        seen.add(code)
+        if a.get("country") not in SW_COUNTRIES:
+            report.error(where, "country must be CA or US; the app drops the airport")
+        elif countries.get(a["country"]) is not True:
+            report.info(where, f"country {a['country']} is off: the airport shows nothing")
+        sid = a.get("source")
+        src = good_sources.get(sid)
+        if src is None:
+            report.error(where, f"source {sid!r} is missing or dropped; the app drops the airport")
+        elif "{slug}" in src["urlTemplate"]:
+            slug = a.get("slug")
+            if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9-]{1,100}", slug):
+                report.error(where, "slug must be lowercase letters, digits and hyphens (the source's URL needs it); the app drops the airport")
+        cps = a.get("checkpoints", [])
+        if not isinstance(cps, list):
+            report.error(where, "checkpoints must be a list; the app drops the airport")
+            continue
+        if len(cps) > SW_LIMITS["checkpoints"]:
+            report.error(where, f"{len(cps)} checkpoints: over {SW_LIMITS['checkpoints']}, the app drops the airport")
+        if not cps:
+            report.warn(where, "no checkpoints: every feed row shows airport-wide and Trips show nothing")
+        keys = set()
+        for j, cp in enumerate(cps):
+            cw = f"{where} checkpoints[{j}]"
+            if not isinstance(cp, dict) or not isinstance(cp.get("key"), str) or not cp["key"].strip() or len(cp["key"].strip()) > 80:
+                report.error(cw, "needs a key (the source's exact checkpoint name, 1-80 characters); the app drops it")
+                continue
+            if cp["key"] != cp["key"].strip():
+                report.warn(cw, "key has spaces at an end: the app trims it")
+            if cp["key"].strip() in keys:
+                report.error(cw, f"duplicate key {cp['key']!r}: the app keeps the first")
+            keys.add(cp["key"].strip())
+            sc = cp.get("scopes")
+            if sc is not None and (not isinstance(sc, list) or not sc or any(x not in scopes_known for x in sc)):
+                report.error(cw, f"scopes must be a non-empty list of {sorted(scopes_known)}; the app drops the checkpoint")
+            if "catsaPlus" in cp and not isinstance(cp["catsaPlus"], bool):
+                report.error(cw, "catsaPlus must be true or false; the app drops the checkpoint")
+            if "hidden" in cp and not isinstance(cp["hidden"], bool):
+                report.error(cw, "hidden must be true or false; the app drops the checkpoint")
+            t = cp.get("terminal")
+            if t is not None:
+                if not isinstance(t, str) or not t.strip() or len(t) > 80:
+                    report.error(cw, "terminal must be a short string (or left out for the whole airport)")
+                elif code in lounge_terminals and not any(t.lower() in lt.lower() or lt.lower() in t.lower() for lt in lounge_terminals[code]):
+                    report.info(cw, f"terminal {t!r} matches no lounge terminal at {code} "
+                                    f"({', '.join(sorted(lounge_terminals[code]))}): check the spelling if that terminal has lounges")
+        lns = a.get("lanes", [])
+        if not isinstance(lns, list):
+            report.error(where, "lanes must be a list")
+            lns = []
+        for j, ln in enumerate(lns[:SW_LIMITS["lanes"]]):
+            lw = f"{where} lanes[{j}]"
+            if not isinstance(ln, dict) or ln.get("lane") not in lanes_known or ln.get("lane") == "general":
+                report.error(lw, f"lane must be one of {sorted(lanes_known - {'general'})}; the app drops it")
+                continue
+            sc = ln.get("scopes")
+            if sc is not None and (not isinstance(sc, list) or not sc or any(x not in scopes_known for x in sc)):
+                report.error(lw, "scopes must be a non-empty list of known scopes; the app drops it")
+            ts = ln.get("terminals")
+            if ts is not None and (not isinstance(ts, list) or not all(isinstance(x, str) and x.strip() for x in ts)):
+                report.error(lw, "terminals must be a list of names")
+        if len(lns) > SW_LIMITS["lanes"]:
+            report.error(where, f"over {SW_LIMITS['lanes']} lanes: the app reads the first {SW_LIMITS['lanes']}")
+        fks = a.get("feedKeys")
+        if fks is not None:
+            if not isinstance(fks, dict) or not fks:
+                report.error(where, "feedKeys must be a non-empty object {\"feed row\": {\"checkpoint\": key, \"lane\": lane}}")
+            else:
+                if len(fks) > SW_LIMITS["feedKeys"]:
+                    report.error(where, f"over {SW_LIMITS['feedKeys']} feedKeys: the app reads the first {SW_LIMITS['feedKeys']} (by key)")
+                for fk, target in fks.items():
+                    fw = f"{where} feedKeys.{fk}"
+                    if not isinstance(fk, str) or not fk.strip() or len(fk.strip()) > 80:
+                        report.error(fw, "feed row name must be 1-80 characters; the app drops it")
+                        continue
+                    if not isinstance(target, dict) or not isinstance(target.get("checkpoint"), str) or not target["checkpoint"].strip():
+                        report.error(fw, "needs {\"checkpoint\": key}; the app drops it")
+                        continue
+                    if "lane" in target and target["lane"] not in lanes_known:
+                        report.error(fw, f"lane must be one of {sorted(lanes_known)}; the app drops it")
+                    if target["checkpoint"].strip() not in keys:
+                        report.error(fw, f"checkpoint {target['checkpoint']!r} is not in this airport's checkpoints; its values show airport-wide and never on Trips")
+
+    pl = data.get("programLanes")
+    if not isinstance(pl, dict) or not pl:
+        report.error(W, "programLanes must say which lanes each confirmed program opens; without it no faster lane shows")
+        pl = {}
+    for prog, by_country in pl.items():
+        where = f"{W} programLanes.{prog}"
+        if prog not in programs:
+            report.error(where, f"unknown program (known: {sorted(programs)}); the app ignores it")
+            continue
+        if not isinstance(by_country, dict):
+            report.error(where, "must be an object {\"CA\": [lanes], \"US\": [lanes]}; the app ignores it")
+            continue
+        for c, lst in by_country.items():
+            if c not in SW_COUNTRIES or not isinstance(lst, list) or any(x not in lanes_known or x == "general" for x in lst):
+                report.error(f"{where}.{c}", "must be CA/US with a list of known lanes (not general); the app ignores the program")
+    hints = data.get("programHints", [])
+    if not isinstance(hints, list):
+        report.error(W, "programHints must be a list")
+        hints = []
+    if len(hints) > SW_LIMITS["hints"]:
+        report.error(W, f"over {SW_LIMITS['hints']} programHints: the app reads the first {SW_LIMITS['hints']}")
+    for j, h in enumerate(hints):
+        where = f"{W} programHints[{j}]"
+        if not isinstance(h, dict) or h.get("program") not in programs:
+            report.error(where, "needs a known program; the app drops it")
+            continue
+        if "country" in h and h["country"] not in SW_COUNTRIES:
+            report.error(where, "country must be CA or US (or left out for both); the app drops it")
+        w = h.get("words")
+        if not isinstance(w, list) or not w or not all(isinstance(x, str) and x.strip() for x in w):
+            report.error(where, "words must be a non-empty list of strings; the app drops it")
+    bas = data.get("beAtSecurity")
+    buf = bas.get("bufferMinutes") if isinstance(bas, dict) else None
+    if not isinstance(buf, dict):
+        report.error(W, "beAtSecurity.bufferMinutes is missing: \"Be at security by\" never shows")
+        buf = {}
+    for k, m in buf.items():
+        if k not in scopes_known:
+            report.error(f"{W} beAtSecurity.bufferMinutes.{k}", f"unknown scope (known: {sorted(scopes_known)}); the app ignores it")
+        elif not is_int(m) or not SW_BUFFER[0] <= m <= SW_BUFFER[1]:
+            report.error(f"{W} beAtSecurity.bufferMinutes.{k}", f"must be a whole number of minutes {SW_BUFFER[0]}-{SW_BUFFER[1]}; the app ignores it")
+    for k in ("domestic", "international"):
+        if k not in buf:
+            report.warn(W, f"beAtSecurity.bufferMinutes has no {k} value: \"Be at security by\" does not show for those flights")
+    lm = bas.get("loungeMinimumMinutes") if isinstance(bas, dict) else None
+    if lm is None:
+        report.warn(W, "beAtSecurity.loungeMinimumMinutes is missing: no extra lounge time before a flight with lounge access")
+    elif not is_int(lm):
+        report.error(f"{W} beAtSecurity.loungeMinimumMinutes", "must be a whole number: otherwise the app drops the whole "
+                                                               "beAtSecurity section (no \"Be at security by\" anywhere)")
+    elif not SW_BUFFER[0] <= lm <= SW_BUFFER[1]:
+        report.error(f"{W} beAtSecurity.loungeMinimumMinutes", f"must be {SW_BUFFER[0]}-{SW_BUFFER[1]} minutes; the app ignores it")
+
+
+def check_security_typical(data, waits, report):
+    """SecurityTypicalTable.decode. A bad cell is read as null (no value that hour), a bad row
+    (not 24 cells) or a bad airport is ignored: all ERROR here, since nothing should be lost."""
+    W = FILES["typical"]
+    try:
+        from zoneinfo import ZoneInfo
+    except ImportError:          # Python < 3.9
+        ZoneInfo = None
+    configured = {}
+    if isinstance(waits, dict):
+        for a in waits.get("airports") or []:
+            if isinstance(a, dict) and isinstance(a.get("code"), str):
+                configured[a["code"]] = {c.get("key") for c in a.get("checkpoints") or [] if isinstance(c, dict)}
+    airports = data.get("airports")
+    if not isinstance(airports, dict):
+        report.error(W, "`airports` must be an object (empty until samples exist)")
+        return
+    if not airports:
+        report.info(W, "no typical values yet: airports show live values only (run scripts/sample_waits.py, then scripts/build_typical.py)")
+    if len(airports) > SW_LIMITS["airports"]:
+        report.error(W, f"{len(airports)} airports: over {SW_LIMITS['airports']}")
+    for code, a in airports.items():
+        where = f"{W} airports.{code}"
+        if not re.fullmatch(r"[A-Z]{3}", code) or not isinstance(a, dict):
+            report.error(where, "key must be 3 capital letters and the value an object; the app ignores it")
+            continue
+        tz = a.get("tz")
+        if not isinstance(tz, str):
+            report.error(where, "tz (IANA time zone) is missing; the app ignores the airport")
+        elif ZoneInfo is not None:
+            try:
+                ZoneInfo(tz)
+            except Exception:
+                report.error(where, f"tz {tz!r} is not a known time zone; the app ignores the airport")
+        if code not in configured:
+            report.warn(where, "not in app/security-waits.json: the app never shows it")
+        cps = a.get("checkpoints")
+        if not isinstance(cps, dict) or not cps:
+            report.error(where, "checkpoints must be a non-empty object; the app ignores the airport")
+            continue
+        if len(cps) > SW_LIMITS["checkpoints"]:
+            report.error(where, f"{len(cps)} checkpoints: over {SW_LIMITS['checkpoints']}")
+        for key, week in cps.items():
+            cw = f"{where}.checkpoints[{key!r}]"
+            if code in configured and key not in configured[code]:
+                report.warn(cw, "not a checkpoint key of this airport in app/security-waits.json: shown airport-wide, never on Trips")
+            if not isinstance(week, dict):
+                report.error(cw, "must be an object with wkd/sat/sun (and optional days)")
+                continue
+            rows = [(k, week[k]) for k in ("wkd", "sat", "sun") if k in week]
+            days = week.get("days", {})
+            if not isinstance(days, dict):
+                report.error(cw, "days must be an object keyed mon..sun")
+                days = {}
+            for d, row in days.items():
+                if d not in ("mon", "tue", "wed", "thu", "fri", "sat", "sun"):
+                    report.error(cw, f"days.{d}: unknown day; the app ignores it")
+                else:
+                    rows.append((f"days.{d}", row))
+            for extra in set(week) - {"wkd", "sat", "sun", "days"}:
+                report.error(cw, f"unknown key {extra!r}")
+            if not rows:
+                report.error(cw, "no wkd/sat/sun/days rows; the app ignores it")
+            for name, row in rows:
+                if not isinstance(row, list) or len(row) != 24:
+                    report.error(f"{cw}.{name}", "must be a list of 24 cells (hours 0-23 local); the app ignores the row")
+                    continue
+                for h, cell in enumerate(row):
+                    if cell is None:
+                        continue
+                    if not (isinstance(cell, list) and len(cell) == 2 and all(is_int(x) for x in cell)
+                            and 0 <= cell[0] <= cell[1] <= 240 and cell[0] % 5 == 0 and cell[1] % 5 == 0):
+                        report.error(f"{cw}.{name}[{h}]", f"{json.dumps(cell)}: a cell is [lo, hi] minutes, multiples of 5, "
+                                                          "0-240, lo <= hi, or null; the app reads it as null")
+
+
+
 def pick_diff(cur, base, base_ref, report):
     W = FILES["cards"]
     if base is None:
@@ -1727,6 +2078,10 @@ def main(argv=None):
         check_status(files["status"], app, report)
     if "app" in files:
         check_app(files["app"], app, report)
+    if "waits" in files:
+        check_security_waits(files["waits"], app, report)
+    if "typical" in files:
+        check_security_typical(files["typical"], files.get("waits"), report)
 
     for line in report.errors:
         print(line)
