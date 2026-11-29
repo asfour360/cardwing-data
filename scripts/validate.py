@@ -29,6 +29,7 @@ FILES = {
     "app": "app/data.json",
     "waits": "app/security-waits.json",      # app 1.6+: security wait times (older builds never read it)
     "typical": "app/security-typical.json",  # app 1.6+: typical security waits
+    "levels": "app/security-levels.json",    # app 1.6+: "Usually busy" levels (TSA throughput, US)
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
@@ -37,9 +38,11 @@ FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift
     "app": "cardwing-app-data",                # RemoteAppData.swift
     "waits": "cardwing-security-waits",        # SecurityWaitConfig.swift
     "typical": "cardwing-security-typical",    # SecurityWaitConfig.swift (SecurityTypicalTable)
+    "levels": "cardwing-security-levels",      # SecurityLevels.swift (SecurityLevelTable)
 }
 MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
-             "waits": 200_000, "typical": 200_000}  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
+             "waits": 200_000, "typical": 200_000,  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
+             "levels": 300_000}                     # SecurityLevelTable.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 
 # ---------------------------------------------------------------------------------------------
@@ -1459,15 +1462,31 @@ def check_app(data, app, report):
         if not isinstance(e, dict) or e.get("network") not in ENUMS["LoungeProvider"] or not isinstance(e.get("airlines"), list) \
                 or not e["airlines"] or len(e["airlines"]) > 80 or any(not airline_code(a) for a in e["airlines"]):
             entry_error(where, "needs a known lounge network and 1-80 two-character airline codes")
+    def terminal_list(v):
+        return isinstance(v, list) and v and len(v) <= 12 and all(isinstance(t, str) and t.strip() and len(t.strip()) <= 80 for t in v)
     for i, e in enumerate(typed("airlineTerminals", list) or []):
         where = f"airlineTerminals[{i}]"
+        # `terminals`: lounges (app 1.5+, which drops a row without it). `checkpointTerminals`:
+        # the security card only (app 1.6+). A row needs one or both; a list that is there must be good.
         ok = isinstance(e, dict) and isinstance(e.get("airport"), str) and re.fullmatch(r"[A-Za-z]{3}", e["airport"].strip() or "") \
             and isinstance(e.get("airlines"), list) and e["airlines"] and len(e["airlines"]) <= 60 \
             and (e["airlines"] == ["*"] or all(airline_code(a) for a in e["airlines"])) \
-            and isinstance(e.get("terminals"), list) and e["terminals"] and len(e["terminals"]) <= 12 \
-            and all(isinstance(t, str) and t.strip() and len(t.strip()) <= 80 for t in e["terminals"])
+            and ("terminals" in e or "checkpointTerminals" in e) \
+            and all(terminal_list(e[k]) for k in ("terminals", "checkpointTerminals") if k in e)
         if not ok:
-            entry_error(where, "needs a 3-letter airport, airline codes (or [\"*\"]) and 1-12 terminal names")
+            entry_error(where, "needs a 3-letter airport, airline codes (or [\"*\"]) and 1-12 names in terminals and/or checkpointTerminals")
+    seen_airside = set()
+    for i, e in enumerate(typed("airsideConnectedAirports", list) or []):
+        where = f"airsideConnectedAirports[{i}]"
+        code = e.get("airport") if isinstance(e, dict) else None
+        if not (isinstance(code, str) and re.fullmatch(r"[A-Z]{3}", code)):
+            entry_error(where, "needs a 3-letter upper-case airport (app 1.6+ drops the entry)")
+            continue
+        if code in seen_airside:
+            report.warn(f"{W} {where}", f"{code} is listed twice")
+        seen_airside.add(code)
+        if not isinstance(e.get("url"), str) or not e["url"].startswith("https://"):
+            report.warn(f"{W} {where}", "no https url: name the airport's own page that shows the airside connection")
 
     ac = typed("airlineCityAirports", dict) or {}
     if len(ac) > 300:
@@ -1863,6 +1882,20 @@ def check_security_waits(data, app, report):
     for k in ("domestic", "international"):
         if k not in buf:
             report.warn(W, f"beAtSecurity.bufferMinutes has no {k} value: \"Be at security by\" does not show for those flights")
+    lv = data.get("levels")
+    if lv is not None:
+        if not isinstance(lv, dict):
+            report.error(f"{W} levels", "must be an object {\"enabled\": bool, \"url\": \"...\"}; the app ignores it (levels stay on)")
+        else:
+            if "enabled" in lv and not isinstance(lv["enabled"], bool):
+                report.error(f"{W} levels.enabled", "must be true or false; the app ignores the whole levels section")
+            if lv.get("enabled") is False:
+                report.info(W, "levels.enabled is false: no \"Usually busy\" levels anywhere")
+            u = lv.get("url")
+            if u is not None and (not isinstance(u, str) or not u.startswith(SW_TYPICAL_PREFIX) or "?" in u or ".." in u):
+                report.error(f"{W} levels.url", f"must be a file in {SW_TYPICAL_PREFIX}...; the app uses the default instead")
+            for extra in set(lv) - {"enabled", "url"}:
+                report.warn(f"{W} levels", f"unknown key {extra!r} (the app ignores it)")
     lm = bas.get("loungeMinimumMinutes") if isinstance(bas, dict) else None
     if lm is None:
         report.warn(W, "beAtSecurity.loungeMinimumMinutes is missing: no extra lounge time before a flight with lounge access")
@@ -1948,6 +1981,92 @@ def check_security_typical(data, waits, report):
                         report.error(f"{cw}.{name}[{h}]", f"{json.dumps(cell)}: a cell is [lo, hi] minutes, multiples of 5, "
                                                           "0-240, lo <= hi, or null; the app reads it as null")
 
+
+SL_LIMITS = {"airports": 400, "checkpoints": 30, "text": 80}   # SecurityLevelTable.max*
+
+
+def check_security_levels(data, report):
+    """SecurityLevelTable.decode: lenient per airport and per checkpoint (a bad one is dropped).
+    Everything that would be dropped is an ERROR here. The table must come from
+    scripts/build_levels.py, so `generatedFrom` (source, window, date) is required."""
+    W = FILES["levels"]
+    try:
+        from zoneinfo import ZoneInfo
+    except ImportError:          # Python < 3.9
+        ZoneInfo = None
+    gf = data.get("generatedFrom")
+    if not isinstance(gf, dict):
+        report.error(W, "generatedFrom is missing: say which TSA data and window built it (scripts/build_levels.py writes it)")
+    else:
+        for k in ("source", "via", "window", "generatedOn", "method"):
+            if k not in gf:
+                report.error(f"{W} generatedFrom", f"{k} is missing")
+        win = gf.get("window")
+        if isinstance(win, dict):
+            if not (is_date(win.get("from")) and is_date(win.get("to")) and win["from"] <= win["to"]):
+                report.error(f"{W} generatedFrom.window", "from/to must be yyyy-MM-dd dates, from <= to")
+            elif is_date(data.get("updated")):
+                age = (datetime.date.fromisoformat(data["updated"]) - datetime.date.fromisoformat(win["to"])).days
+                if age > 400:
+                    report.warn(W, f"the newest TSA week is {age} days older than `updated` ({win['to']}): "
+                                   "rebuild with newer weeks when they can be had")
+        elif "window" in gf:
+            report.error(f"{W} generatedFrom.window", "must be an object {from, to, weeks}")
+    airports = data.get("airports")
+    if not isinstance(airports, dict):
+        report.error(W, "`airports` must be an object (empty when no TSA data was built)")
+        return
+    if not airports:
+        report.info(W, "no levels yet: run scripts/build_levels.py download, then build")
+    if len(airports) > SL_LIMITS["airports"]:
+        report.error(W, f"{len(airports)} airports: over {SL_LIMITS['airports']} (the app reads the first ones only)")
+    for code, a in airports.items():
+        where = f"{W} airports.{code}"
+        if not re.fullmatch(r"[A-Z]{3}", code) or not isinstance(a, dict):
+            report.error(where, "key must be 3 capital letters and the value an object; the app ignores it")
+            continue
+        tz = a.get("tz")
+        if not isinstance(tz, str):
+            report.error(where, "tz (IANA time zone) is missing; the app ignores the airport")
+        elif ZoneInfo is not None:
+            try:
+                ZoneInfo(tz)
+            except Exception:
+                report.error(where, f"tz {tz!r} is not a known time zone; the app ignores the airport")
+        for extra in set(a) - {"tz", "checkpoints"}:
+            report.error(where, f"unknown key {extra!r}")
+        cps = a.get("checkpoints")
+        if not isinstance(cps, list) or not cps:
+            report.error(where, "checkpoints must be a non-empty list; the app ignores the airport")
+            continue
+        if len(cps) > SL_LIMITS["checkpoints"]:
+            report.error(where, f"{len(cps)} checkpoints: over {SL_LIMITS['checkpoints']} (the app keeps the first ones)")
+        seen = set()
+        for i, cp in enumerate(cps):
+            cw = f"{where}.checkpoints[{i}]"
+            if not isinstance(cp, dict):
+                report.error(cw, "must be an object {key, name, terminal?, week}")
+                continue
+            key = cp.get("key")
+            if not isinstance(key, str) or not key.strip() or len(key.strip()) > SL_LIMITS["text"]:
+                report.error(cw, f"key must be TSA's checkpoint name, 1-{SL_LIMITS['text']} characters; the app drops it")
+            elif key.strip() in seen:
+                report.error(cw, f"duplicate key {key!r}; the app keeps the first")
+            else:
+                seen.add(key.strip())
+            for f in ("name", "terminal"):
+                v = cp.get(f)
+                if v is not None and (not isinstance(v, str) or len(v.strip()) > SL_LIMITS["text"]):
+                    report.error(f"{cw}.{f}", f"must be text up to {SL_LIMITS['text']} characters")
+            if not isinstance(cp.get("name"), str):
+                report.warn(cw, "no name: the app shows the TSA key")
+            week = cp.get("week")
+            if not isinstance(week, str) or len(week) != 168 or set(week) - set("qmb."):
+                report.error(f"{cw}.week", "must be 168 letters q/m/b/. (Monday 00:00 to Sunday 23:00 local); the app drops it")
+            elif "b" not in week:
+                report.warn(f"{cw}.week", "never busy: no peak time to show")
+            for extra in set(cp) - {"key", "name", "terminal", "week"}:
+                report.error(cw, f"unknown key {extra!r}")
 
 
 def pick_diff(cur, base, base_ref, report):
@@ -2082,6 +2201,8 @@ def main(argv=None):
         check_security_waits(files["waits"], app, report)
     if "typical" in files:
         check_security_typical(files["typical"], files.get("waits"), report)
+    if "levels" in files:
+        check_security_levels(files["levels"], report)
 
     for line in report.errors:
         print(line)

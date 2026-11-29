@@ -87,3 +87,25 @@ python3 scripts/validate.py
 ```
 
 Each cell is the 25th–75th percentile of the general line, rounded out to 5 minutes; fewer than 6 samples = null.
+
+### "Usually busy" levels (`app/security-levels.json`, app 1.6+)
+
+A level (quiet / moderate / busy), never minutes, per US airport, TSA checkpoint and local hour of the week, for
+airports with no live feed (and as the last fallback elsewhere). Built from TSA's public hourly checkpoint
+throughput (TSA FOIA Electronic Reading Room, US government work), as turned into CSV by
+github.com/mikelor/tsathroughput (MIT licence). Runs on the developer's machine only:
+
+```
+python3 scripts/build_levels.py selftest          # on the small committed fixture (3 real weeks of DCA rows)
+python3 scripts/build_levels.py download          # TsaThroughput.<IATA>.csv -> ~/cardwing-tsa-throughput (never commit)
+python3 scripts/build_levels.py build --via "github.com/mikelor/tsathroughput (MIT licence), commit <sha>, ..."
+python3 scripts/validate.py
+```
+
+- Levels use each checkpoint's own percentiles (quiet below P40, busy from P75 of its open hours), so small and large
+  airports both work. A cell needs 8+ reporting weeks; "." = usually closed or too little data.
+- Staff, FIS/IAF re-screening, private/suites lines and checkpoints with too little recent data are left out.
+- A terminal is written only when TSA's own checkpoint name says it ("Terminal 4", "Term 1", "T2"); nothing is hand-entered.
+- Time zones are in `AIRPORT_TZ` at the top of the script (add a line for a new airport).
+- `generatedFrom` records the source, the commit, the date window and the method. `validate.py` warns when the newest
+  TSA week is over 400 days old: the MIT repo ends in May 2025, newer weeks must be turned into CSV from TSA's PDFs.

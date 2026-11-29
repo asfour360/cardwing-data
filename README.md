@@ -88,9 +88,14 @@ Airport security wait times: the switches, sources and airports. A file of its o
 | `programHints` | `[ { "program", "country"?, "words" } ]`: words in a card's trusted-traveler credit title that suggest a program. A hint only: a lane shows only once the person confirms the program. |
 | `beAtSecurity.bufferMinutes` | `{ "domestic", "transborder", "international" }`: minutes before departure to be through security. "Be at security by" = departure − buffer − wait. Approved: 60 / 90 / 90. |
 | `beAtSecurity.loungeMinimumMinutes` | With a lounge the person can use at the departure airport (the Trips page's lounge rule), the buffer is at least this many minutes (120), and the app says "with lounge time". Missing = no lounge rule. Must be a whole number: a string drops the whole `beAtSecurity` section in the app. |
+| `levels` | `{"enabled": true, "url": "…/app/security-levels.json"}`: the "Usually busy" table. `enabled: false` turns it off; missing = on. The URL must be in this repo. |
 
 To turn a broken source off without an app update: set its `enabled` to `false` (or its country to `false`, or `enabled` at the top to `false`), run `scripts/validate.py`, push.
 
 ## `app/security-typical.json` (Cardwing 1.6 and later)
 
 Typical waits by airport, checkpoint and local hour, shown when no live value can be read. Built by `scripts/build_typical.py` from weeks of samples taken by `scripts/sample_waits.py` on the developer's Mac (see `scripts/README.md`). Never hand-entered: an airport with no entry shows nothing. Schema: [`app/security-typical.schema.json`](app/security-typical.schema.json). Downloaded at most once a day, at most 200 KB.
+
+## `app/security-levels.json` (Cardwing 1.6 and later)
+
+"Usually busy" levels (quiet / moderate / busy, never minutes) by US airport, TSA checkpoint and local hour of the week. Built by `scripts/build_levels.py` from TSA's public hourly checkpoint throughput (TSA FOIA reading room, via github.com/mikelor/tsathroughput, MIT); `generatedFrom` says which weeks. Never hand-entered. Turned off with `levels.enabled: false` in `app/security-waits.json` (the master and US switches also apply). Downloaded at most once a day, at most 300 KB. See `scripts/README.md`.
