@@ -2,7 +2,7 @@
   "format": "cardwing-app-data",
   "version": 1,
   "updated": "2026-11-29",
-  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29).",
+  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30).",
   "transferPartners": {
     "citi-us": [
       {
@@ -1371,7 +1371,7 @@
       "checkpointTerminals": [
         "Terminal 1"
       ],
-      "note": "Reagan National airline list (checked 2026-11-28): Air Canada, Frontier and Southwest in Terminal 1.",
+      "note": "Reagan National airline list (checked 2026-11-28, re-checked 2026-11-30): Air Canada, Frontier and Southwest in Terminal 1.",
       "url": "https://www.flyreagan.com/flight-information/airlines-serving-reagan-national"
     },
     {
@@ -1386,7 +1386,7 @@
       "checkpointTerminals": [
         "Terminal 2"
       ],
-      "note": "Reagan National airline list (checked 2026-11-28): Alaska, American, Delta, JetBlue and United in Terminal 2. Security card only (checkpointTerminals): no lounge-list terminals, so Trips list DCA lounges as in 1.5.",
+      "note": "Reagan National airline list (checked 2026-11-28, re-checked 2026-11-30): Alaska, American, Delta, JetBlue and United in Terminal 2. Security card only (checkpointTerminals): no lounge-list terminals, so Trips list DCA lounges as in 1.5.",
       "url": "https://www.flyreagan.com/flight-information/airlines-serving-reagan-national"
     },
     {
@@ -1400,7 +1400,7 @@
         "Terminal C",
         "Terminal F"
       ],
-      "note": "PHL airline list (checked 2026-11-28): American in Terminal A-East and B/C, American Eagle (also AA) in Terminal F (several terminals: the security card needs the flight's own terminal).",
+      "note": "PHL airline list (checked 2026-11-28, re-checked 2026-11-30): American in Terminal A-East and B/C, American Eagle (also AA) in Terminal F (several terminals: the security card needs the flight's own terminal).",
       "url": "https://www.phl.org/about/airlines"
     },
     {
@@ -1415,7 +1415,7 @@
       "checkpointTerminals": [
         "Terminal A"
       ],
-      "note": "PHL airline list (checked 2026-11-28): Aer Lingus, British Airways, Lufthansa/Eurowings Discover (A-West) and Aeromexico (A-East) in Terminal A.",
+      "note": "PHL airline list (checked 2026-11-28, re-checked 2026-11-30): Aer Lingus, British Airways, Lufthansa/Eurowings Discover (A-West) and Aeromexico (A-East) in Terminal A.",
       "url": "https://www.phl.org/about/airlines"
     },
     {
@@ -1430,7 +1430,7 @@
       "checkpointTerminals": [
         "Terminal D/E"
       ],
-      "note": "PHL airline list (checked 2026-11-28): JetBlue and Sun Country (gates D, ticketing E), Frontier, Allegiant and Southwest (Terminal E); D and E share the D/E security checkpoint (PHL's own wait-time feed names it D/E).",
+      "note": "PHL airline list (checked 2026-11-28, re-checked 2026-11-30): JetBlue and Sun Country (gates D, ticketing E), Frontier, Allegiant and Southwest (Terminal E); D and E share the D/E security checkpoint (PHL's own wait-time feed names it D/E).",
       "url": "https://www.phl.org/about/airlines"
     },
     {
@@ -1444,11 +1444,17 @@
       "checkpointTerminals": [
         "Terminal 2"
       ],
-      "note": "MSP airline list, Terminal 2 tab (checked 2026-11-28): Frontier, Icelandair, Southwest and Sun Country in Terminal 2 (Concourse H).",
+      "note": "MSP airline list, Terminal 2 tab (checked 2026-11-28, re-checked 2026-11-30): Frontier, Icelandair, Southwest and Sun Country in Terminal 2 (Concourse H). The page's meta description also names Allegiant, Condor and JetBlue for Terminal 2; its body does not, so they are left out.",
       "url": "https://www.mspairport.com/flights-and-airlines?term_node_tid_depth=61"
     }
   ],
-  "airsideConnectedAirports": [],
+  "airsideConnectedAirports": [
+    {
+      "airport": "PHL",
+      "note": "PHL Getting Around PHL (checked 2026-11-30): \"All terminals are connected past the security checkpoints.\" Exceptions on the page: arriving international passengers and separately booked connections with checked bags are screened again; that does not change which lounges a departing passenger can reach.",
+      "url": "https://www.phl.org/newsroom/phl-transfer"
+    }
+  ],
   "statusMatchCards": [
     {
       "name": "Amex Platinum",
