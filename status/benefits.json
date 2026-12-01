@@ -2,7 +2,7 @@
   "format": "cardwing-status-benefits",
   "version": 1,
   "updated": "2026-12-01",
-  "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds.",
+  "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds. Rove Status (Gold, Platinum, Diamond) added 2026-12-01 from The Points Guy's launch article; qualification thresholds and status length from Rove.",
   "programs": {
     "delta": {
       "sourceName": "Delta",
@@ -4015,6 +4015,111 @@
           "keys": [
             "earn.bonus",
             "upgrades.car"
+          ]
+        }
+      ]
+    },
+    "rove-us": {
+      "sourceName": "The Points Guy (Rove Status)",
+      "sourceURL": "https://thepointsguy.com/news/rove-elite-status",
+      "checked": "2026-12-01",
+      "note": "Rove counts qualifying miles and transactions from all of 2026 retroactively; check your Rove account for your tier. Free nights are worth the stay's average nightly rate, not fees paid at the property. Transfer bonuses add to a promotion; they don't multiply it. Status earned in a calendar year lasts through the end of the next year (2026 status is valid through December 31, 2027). Thresholds and status length are from Rove.",
+      "noteFR": "Rove compte rétroactivement les milles et transactions admissibles de toute l'année 2026; consultez votre compte Rove pour voir votre niveau. Les nuits gratuites valent le tarif moyen par nuit du séjour, sans les frais payés à l'hôtel. Les bonis de transfert s'additionnent à une promotion; ils ne la multiplient pas. Un statut obtenu pendant une année civile est conservé jusqu'à la fin de l'année suivante (le statut 2026 est valide jusqu'au 31 décembre 2027). Seuils et durée du statut tirés de Rove.",
+      "tiers": [
+        {
+          "name": "Rove Gold",
+          "qualify": "50,000 qualifying miles and 5 qualifying transactions in a calendar year.",
+          "qualifyFR": "50 000 milles admissibles et 5 transactions admissibles par année civile.",
+          "benefits": [
+            "Every 5th night free on Rove Rate award stays, more than once per stay",
+            "5% off eligible Rove Rate paid stays",
+            "Shopping bonus: up to 5 extra miles per dollar at select brands",
+            "Miles Boost available for purchase up to 12x (members: 10x)",
+            "Partner transfers from 1,500 miles (members: 2,000)",
+            "Gold-level priority customer support",
+            "Parental pause: extend your status expiration by up to 12 months"
+          ],
+          "benefitsFR": [
+            "Chaque 5e nuit gratuite sur les séjours en milles Rove Rate, plus d'une fois par séjour",
+            "5 % de rabais sur les séjours payés Rove Rate admissibles",
+            "Boni magasinage : jusqu'à 5 milles de plus par dollar chez certaines marques",
+            "Miles Boost offert à l'achat jusqu'à 12x (membres : 10x)",
+            "Transferts vers les partenaires à partir de 1 500 milles (membres : 2 000)",
+            "Soutien prioritaire à la clientèle de niveau Gold",
+            "Pause parentale : prolongez l'échéance de votre statut jusqu'à 12 mois"
+          ],
+          "keys": [
+            "other.freenight",
+            "other.discount",
+            "earn.bonus",
+            "earn.boost",
+            "earn.transfer",
+            "other.support",
+            "other.pause"
+          ]
+        },
+        {
+          "name": "Rove Platinum",
+          "qualify": "125,000 qualifying miles and 10 qualifying transactions in a calendar year.",
+          "qualifyFR": "125 000 milles admissibles et 10 transactions admissibles par année civile.",
+          "benefits": [
+            "Every 4th night free on Rove Rate award stays, more than once per stay",
+            "8% off eligible Rove Rate paid stays",
+            "Shopping bonus: up to 8 extra miles per dollar at select brands",
+            "Miles Boost available for purchase up to 15x",
+            "Partner transfers from 1,000 miles",
+            "Extra 10% added to eligible transfer bonus promotions (40% becomes 50%)",
+            "Platinum-level priority customer support"
+          ],
+          "benefitsFR": [
+            "Chaque 4e nuit gratuite sur les séjours en milles Rove Rate, plus d'une fois par séjour",
+            "8 % de rabais sur les séjours payés Rove Rate admissibles",
+            "Boni magasinage : jusqu'à 8 milles de plus par dollar chez certaines marques",
+            "Miles Boost offert à l'achat jusqu'à 15x",
+            "Transferts vers les partenaires à partir de 1 000 milles",
+            "10 % de plus ajoutés aux promotions de transfert bonifié admissibles (40 % devient 50 %)",
+            "Soutien prioritaire à la clientèle de niveau Platinum"
+          ],
+          "keys": [
+            "other.freenight",
+            "other.discount",
+            "earn.bonus",
+            "earn.boost",
+            "earn.transfer",
+            "earn.transferbonus",
+            "other.support"
+          ]
+        },
+        {
+          "name": "Rove Diamond",
+          "qualify": "250,000 qualifying miles and 20 qualifying transactions in a calendar year.",
+          "qualifyFR": "250 000 milles admissibles et 20 transactions admissibles par année civile.",
+          "benefits": [
+            "Every 3rd night free on Rove Rate award stays, more than once per stay",
+            "10% off eligible Rove Rate paid stays",
+            "Shopping bonus: up to 10 extra miles per dollar at select brands",
+            "Miles Boost available for purchase up to 20x",
+            "Partner transfers with no minimum",
+            "Extra 15% added to eligible transfer bonus promotions (40% becomes 55%)",
+            "Diamond-level priority customer support, including Diamond Desk"
+          ],
+          "benefitsFR": [
+            "Chaque 3e nuit gratuite sur les séjours en milles Rove Rate, plus d'une fois par séjour",
+            "10 % de rabais sur les séjours payés Rove Rate admissibles",
+            "Boni magasinage : jusqu'à 10 milles de plus par dollar chez certaines marques",
+            "Miles Boost offert à l'achat jusqu'à 20x",
+            "Transferts vers les partenaires sans minimum",
+            "15 % de plus ajoutés aux promotions de transfert bonifié admissibles (40 % devient 55 %)",
+            "Soutien prioritaire à la clientèle de niveau Diamond, y compris le Diamond Desk"
+          ],
+          "keys": [
+            "other.freenight",
+            "other.discount",
+            "earn.bonus",
+            "earn.boost",
+            "earn.transfer",
+            "earn.transferbonus",
+            "other.support"
           ]
         }
       ]
