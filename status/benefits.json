@@ -1,8 +1,8 @@
 {
   "format": "cardwing-status-benefits",
   "version": 1,
-  "updated": "2026-11-20",
-  "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page.",
+  "updated": "2026-12-01",
+  "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds.",
   "programs": {
     "delta": {
       "sourceName": "Delta",
@@ -154,6 +154,35 @@
             "partners.hertz",
             "other.clear"
           ]
+        },
+        {
+          "name": "Delta 360°",
+          "qualify": "Invitation only, each year, for a very small share of Diamond Medallion members; Delta publishes no threshold. Medallion status is earned separately.",
+          "qualifyFR": "Sur invitation seulement, chaque année, pour une très faible part des membres Diamond Medallion; Delta ne publie aucun seuil. Le statut Medallion s'obtient séparément.",
+          "benefits": [
+            "Invitation only, renewed each year",
+            "Dedicated 24/7 Delta 360° phone line",
+            "Sky Club Executive Membership, with 2 guests",
+            "Delta One Lounges with a same-day Delta First ticket (not Delta First Basic)",
+            "Porsche tarmac transfers on some tight connections (not guaranteed)",
+            "Free CLEAR+ membership"
+          ],
+          "benefitsFR": [
+            "Sur invitation seulement, renouvelée chaque année",
+            "Ligne Delta 360° dédiée, 24 h sur 24, 7 jours sur 7",
+            "Adhésion Sky Club Executive, avec 2 invités",
+            "Salons Delta One avec un billet Delta First le même jour (sauf Delta First Basic)",
+            "Transferts sur le tarmac en Porsche pour certaines correspondances serrées (non garantis)",
+            "Adhésion CLEAR+ gratuite"
+          ],
+          "keys": [
+            "other.invitation",
+            "other.phone",
+            "lounge.skyclub",
+            "lounge.deltaone",
+            "other.transfers",
+            "other.clear"
+          ]
         }
       ],
       "note": "Status earned with 2026 activity is for 2027. Credit cards can add MQDs (Headstart and Boost).",
@@ -269,6 +298,38 @@
             "seats.boarding",
             "bags",
             "partners.alliance"
+          ]
+        },
+        {
+          "name": "Global Services",
+          "qualify": "Invitation only; United publishes no qualification threshold.",
+          "qualifyFR": "Sur invitation seulement; United ne publie aucun seuil de qualification.",
+          "benefits": [
+            "Invitation only, with all Premier 1K benefits",
+            "Top upgrade priority, from 120 hours before departure",
+            "Boards before First Class and Premier 1K",
+            "Dedicated 24/7 Global Services phone line",
+            "United Club access, no guests",
+            "BMW tarmac transfers on some tight connections (not guaranteed)",
+            "Free CLEAR+ membership"
+          ],
+          "benefitsFR": [
+            "Sur invitation seulement, avec tous les avantages Premier 1K",
+            "Priorité de surclassement la plus élevée, à partir de 120 heures avant le départ",
+            "Embarquement avant la Première classe et les membres Premier 1K",
+            "Ligne Global Services dédiée, 24 h sur 24, 7 jours sur 7",
+            "Accès aux United Club, sans invités",
+            "Transferts sur le tarmac en BMW pour certaines correspondances serrées (non garantis)",
+            "Adhésion CLEAR+ gratuite"
+          ],
+          "keys": [
+            "other.invitation",
+            "upgrades.window",
+            "seats.boarding",
+            "other.phone",
+            "lounge.club",
+            "other.transfers",
+            "other.clear"
           ]
         }
       ],
@@ -401,16 +462,37 @@
           "qualify": "Invitation only; American does not publish a fixed qualification threshold.",
           "qualifyFR": "Sur invitation seulement; American ne publie aucun seuil de qualification fixe.",
           "benefits": [
-            "Invitation-only top-level recognition",
-            "Dedicated customer support and priority handling, with benefits determined by American and subject to current terms"
+            "Invitation only, with all Executive Platinum benefits",
+            "Dedicated ConciergeKey agents 24/7, by phone or email",
+            "Top priority for complimentary upgrades, from as early as 120 hours before departure",
+            "Flagship First Check-In",
+            "Boards before Group 1",
+            "Plane-to-plane ramp transfers at select airports",
+            "Next-flight guarantee after a cancellation or a delay over 3 hours",
+            "Admirals Club access, with 2 guests",
+            "Flagship Lounges, with 2 guests"
           ],
           "benefitsFR": [
-            "Reconnaissance de premier niveau sur invitation",
-            "Soutien dédié et traitement prioritaire; les avantages sont déterminés par American et assujettis aux conditions en vigueur"
+            "Sur invitation seulement, avec tous les avantages Executive Platinum",
+            "Agents ConciergeKey dédiés 24 h sur 24, 7 jours sur 7, par téléphone ou par courriel",
+            "Priorité la plus élevée pour les surclassements gratuits, dès 120 heures avant le départ",
+            "Enregistrement Flagship First",
+            "Embarquement avant le groupe 1",
+            "Transferts d'avion à avion sur l'aire de trafic dans certains aéroports",
+            "Garantie du prochain vol après une annulation ou un retard de plus de 3 heures",
+            "Accès aux salons Admirals Club, avec 2 invités",
+            "Salons Flagship, avec 2 invités"
           ],
           "keys": [
             "other.invitation",
-            "other.priority"
+            "other.priority",
+            "upgrades.window",
+            "seats.checkin",
+            "seats.boarding",
+            "other.transfers",
+            "other.nextflight",
+            "lounge.admirals",
+            "lounge.flagship"
           ]
         }
       ],
@@ -2204,7 +2286,7 @@
           "name": "Atmos Titanium",
           "qualify": "135,000 Status Points in a calendar year.",
           "benefits": [
-            "oneworld Emerald benefits; highest Atmos status tier",
+            "oneworld Emerald benefits; highest published Atmos status tier",
             "Top Atmos priority for eligible complimentary upgrades, subject to availability",
             "Eligible Titanium members may bring one companion and eligible children into Premium Class when space is available (from November 2, 2026)"
           ],
@@ -2214,11 +2296,28 @@
             "seats.companion"
           ],
           "benefitsFR": [
-            "oneworld Emerald et statut Atmos le plus élevé",
+            "oneworld Emerald et statut Atmos publié le plus élevé",
             "Priorité Atmos la plus élevée pour les surclassements gratuits admissibles, sous réserve de disponibilité",
             "À compter du 2 novembre 2026, les membres Titanium admissibles peuvent être accompagnés d’une personne et d’enfants admissibles en Premium Class si des places sont disponibles"
           ],
           "qualifyFR": "135,000 points de statut pendant une année civile."
+        },
+        {
+          "name": "Atmos Global Concierge",
+          "qualify": "Invitation only; Alaska publishes no qualification threshold. Alaska calls it a beta program.",
+          "qualifyFR": "Sur invitation seulement; Alaska ne publie aucun seuil de qualification. Alaska le décrit comme un programme pilote.",
+          "benefits": [
+            "Invitation-only tier above Atmos Titanium",
+            "Dedicated concierge team that monitors trips and helps throughout the journey"
+          ],
+          "benefitsFR": [
+            "Niveau sur invitation au-dessus d'Atmos Titanium",
+            "Équipe de conciergerie dédiée qui suit les voyages et aide tout au long du trajet"
+          ],
+          "keys": [
+            "other.invitation",
+            "other.concierge"
+          ]
         }
       ]
     },
