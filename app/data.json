@@ -2,7 +2,7 @@
   "format": "cardwing-app-data",
   "version": 1,
   "updated": "2026-12-01",
-  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01).",
+  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01).",
   "transferPartners": {
     "citi-us": [
       {
@@ -253,6 +253,186 @@
         "name": "Wyndham Rewards",
         "category": "Hotels",
         "from": 1000,
+        "to": 2000,
+        "unit": "points"
+      }
+    ],
+    "rove-us": [
+      {
+        "id": "aeroplan",
+        "name": "Air Canada Aeroplan",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "flyingblue",
+        "name": "Air France/KLM Flying Blue",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "airindia",
+        "name": "Air India Maharaja Club",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "aeromexico",
+        "name": "Aeromexico Rewards",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "cathay",
+        "name": "Cathay Pacific Asia Miles",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "copa",
+        "name": "Copa Airlines ConnectMiles",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "etihad",
+        "name": "Etihad Guest",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "finnair",
+        "name": "Finnair Plus",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "Avios",
+        "programID": "finnair-avios"
+      },
+      {
+        "id": "frontier",
+        "name": "Frontier Miles",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles",
+        "programID": "frontier"
+      },
+      {
+        "id": "hainan",
+        "name": "Hainan Airlines Fortune Wings Club",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "jal",
+        "name": "Japan Airlines Mileage Bank",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "jetblue",
+        "name": "JetBlue TrueBlue",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "milesandmore",
+        "name": "Miles & More",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "qantas",
+        "name": "Qantas Frequent Flyer",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "qatar",
+        "name": "Qatar Airways Privilege Club",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "Avios"
+      },
+      {
+        "id": "sas",
+        "name": "SAS EuroBonus",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "thai",
+        "name": "Thai Airways Royal Orchid Plus",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "turkish",
+        "name": "Turkish Airlines Miles&Smiles",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "vietnam",
+        "name": "Vietnam Airlines Lotusmiles",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "miles"
+      },
+      {
+        "id": "virgin",
+        "name": "Virgin Atlantic Flying Club",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "virgin-red",
+        "name": "Virgin Red",
+        "category": "Airlines",
+        "from": 1000,
+        "to": 1000,
+        "unit": "points"
+      },
+      {
+        "id": "accor",
+        "name": "ALL Accor",
+        "category": "Hotels",
+        "from": 3000,
         "to": 2000,
         "unit": "points"
       }
@@ -2993,6 +3173,11 @@
       "AAdvantage Platinum Pro",
       "AAdvantage Executive Platinum",
       "AAdvantage ConciergeKey"
+    ],
+    "rove-us": [
+      "Rove Gold",
+      "Rove Platinum",
+      "Rove Diamond"
     ]
   },
   "retiredCards": {},

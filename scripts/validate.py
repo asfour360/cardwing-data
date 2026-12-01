@@ -265,7 +265,7 @@ STRUCTS = {
         "id": ("String", False), "name": ("String", False), "region": ("String", False), "kind": ("String", False),
         "unit": ("String", False), "sourceURL": ("String", False), "logoURL": ("String", True),
         "logoAsset": ("String", True), "logoPageURL": ("String", True), "logoSearchTerms": ("String", True),
-        "airlineCodes": ("[String]", True),
+        "airlineCodes": ("[String]", True), "nameFR": ("String", True),
     },
     "LoungeCatalogEntry": {
         "airportCode": ("String", False), "provider": ("LoungeProvider", False), "name": ("String", False),
@@ -565,6 +565,9 @@ def purpose_lists(purpose):
         "loungeLink": (S["loungeDomains"], S["loungeHosts"]),
         "loungePhoto": (S["loungeDomains"], S["loungeHosts"]),
         "cardLink": (S["brandDomains"], S["cardHosts"]),
+        # App 1.6+: a program's logoURL may also be on Cardwing's website (cardwing-photos only, via HOST_PATH_PREFIXES).
+        # Builds before 1.6 check it as cardLink and drop a website logo (the program keeps its fallback).
+        "programLogo": (S["brandDomains"], set(S["cardHosts"]) | {"asfour360.github.io"}),
         "statusBenefitSource": (S["brandDomains"], set()),
         "bestUseSource": (S["brandDomains"], set()),
         "transferBonusSource": (S["trackerDomains"] | S["issuerDomains"], set()),
@@ -605,7 +608,8 @@ def url_problem(text, purpose):
         return f"host {host} is not on the {purpose} allowlist"
     prefix = HOST_PATH_PREFIXES.get(host)
     if prefix:
-        path = u.path
+        # The app reads URL.path (decoded once) and then removingPercentEncoding (decoded again).
+        path = unquote(u.path)
         decoded = unquote(path)
         if not path.startswith(prefix) or not decoded.startswith(prefix) or "\\" in decoded or \
                 ".." in path.split("/") or ".." in decoded.split("/"):
@@ -844,7 +848,7 @@ def check_cards(data, app, report):
         if p.get("kind") not in PROGRAM_KINDS:
             report.error(where, f"unknown program kind {p.get('kind')!r} (known: {', '.join(sorted(PROGRAM_KINDS))})")
         for f in ["sourceURL", "logoURL", "logoPageURL"]:
-            check_link(p.get(f), "cardLink", report, f"{where}.{f}")
+            check_link(p.get(f), "programLogo" if f == "logoURL" else "cardLink", report, f"{where}.{f}")
         if p.get("id") in file_programs:
             report.error(where, f"duplicate program id {p.get('id')!r}; the whole fix set is dropped")
         file_programs[p.get("id")] = p
