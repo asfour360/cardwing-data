@@ -1,7 +1,7 @@
 {
   "format": "cardwing-status-benefits",
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds. Rove Status (Gold, Platinum, Diamond) added 2026-12-01 from The Points Guy's launch article; qualification thresholds and status length from Rove.",
   "programs": {
     "delta": {
@@ -804,27 +804,27 @@
     "southwest": {
       "sourceName": "Southwest Rapid Rewards",
       "sourceURL": "https://www.southwest.com/rapid-rewards/tiers/",
-      "checked": "2026-11-05",
+      "checked": "2026-12-01",
       "tiers": [
         {
           "name": "A-List",
-          "qualify": "Through December 31, 2026: 20 qualifying one-way flights or 35,000 TQPs. Converts to Silver on January 1, 2027 if earned for 2027.",
-          "qualifyFR": "Jusqu’au 31 décembre 2026 : 20 vols aller simples admissibles ou 35 000 TQP. Devient Silver le 1er janvier 2027 si le statut est obtenu pour 2027.",
+          "qualify": "Through December 31, 2026: 20 qualifying one-way flights or 35,000 TQPs. On January 1, 2027, A-List becomes Silver (25 flights or 35,000 TQPs): 40% bonus, 1 free bag, same-day standby even on Basic fares.",
+          "qualifyFR": "Jusqu’au 31 décembre 2026 : 20 vols aller simple admissibles ou 35 000 TQP. Le 1er janvier 2027, A-List devient Silver (25 vols ou 35 000 TQP) : boni de 40 %, 1 bagage gratuit, liste d’attente le jour même, y compris sur les tarifs Basic.",
           "benefits": [
             "25% earning bonus",
-            "Preferred or Standard seat at booking; Extra Legroom upgrade within 48 hours",
+            "Preferred or Standard seat at booking; Extra Legroom upgrade within 48 hours of departure (up to 9 passengers on the reservation)",
             "Group 1 boarding",
-            "1 free checked bag",
+            "First checked bag free",
             "Same-day standby",
             "Priority and Express Lanes",
             "Priority phone support"
           ],
           "benefitsFR": [
             "Boni de 25 % sur les points",
-            "Siège privilégié ou standard à la réservation; surclassement Extra Legroom dans les 48 heures",
+            "Siège privilégié ou standard à la réservation; surclassement Extra Legroom dans les 48 heures avant le départ (jusqu’à 9 passagers de la même réservation)",
             "Embarquement groupe 1",
-            "1 bagage enregistré gratuit",
-            "Attente le jour même",
+            "Premier bagage enregistré gratuit",
+            "Liste d’attente le jour même",
             "Voies Priority et Express",
             "Soutien téléphonique prioritaire"
           ],
@@ -840,21 +840,21 @@
         },
         {
           "name": "A-List Preferred",
-          "qualify": "Through December 31, 2026: 40 qualifying one-way flights or 70,000 TQPs. Converts to Gold on January 1, 2027 if earned for 2027.",
-          "qualifyFR": "Jusqu’au 31 décembre 2026 : 40 vols aller simples admissibles ou 70 000 TQP. Devient Gold le 1er janvier 2027 si le statut est obtenu pour 2027.",
+          "qualify": "Through December 31, 2026: 40 qualifying one-way flights or 70,000 TQPs. On January 1, 2027, A-List Preferred becomes Gold (50 flights or 65,000 TQPs): up to 2 free bags, any seat at booking.",
+          "qualifyFR": "Jusqu’au 31 décembre 2026 : 40 vols aller simple admissibles ou 70 000 TQP. Le 1er janvier 2027, A-List Preferred devient Gold (50 vols ou 65 000 TQP) : jusqu’à 2 bagages gratuits, tout siège au choix dès la réservation.",
           "benefits": [
             "100% earning bonus",
             "Extra Legroom, Preferred or Standard seat at booking",
             "Boards before Group 1",
             "2 free checked bags",
-            "Up to 2 premium drinks per flight (251+ miles)"
+            "Up to 2 premium drinks per leg on select flights of 251+ miles"
           ],
           "benefitsFR": [
             "Boni de 100 % sur les points",
             "Siège Extra Legroom, privilégié ou standard dès la réservation",
             "Embarquement avant le groupe 1",
             "2 bagages enregistrés gratuits",
-            "Jusqu'à 2 boissons haut de gamme par vol (251 milles et plus)"
+            "Jusqu’à 2 boissons haut de gamme par segment sur certains vols de 251 milles et plus"
           ],
           "keys": [
             "earn",
@@ -863,109 +863,10 @@
             "bags",
             "lounge.drinks"
           ]
-        },
-        {
-          "name": "Rapid Rewards Silver (2027)",
-          "qualify": "35,000 TQPs or 25 qualifying one-way flights in a calendar year, effective January 1, 2027.",
-          "qualifyFR": "35 000 TQP ou 25 vols aller simples admissibles par année civile, à compter du 1er janvier 2027.",
-          "benefits": [
-            "Choose a Standard or Preferred seat at booking when available",
-            "Upgrade to an Extra Legroom seat within 48 hours when available",
-            "Group 1 boarding",
-            "One free checked bag",
-            "40% earning bonus on qualifying flights",
-            "Priority Lane/Express Lane access and member support",
-            "Same-day standby, including on Basic fares"
-          ],
-          "benefitsFR": [
-            "Choisissez un siège Standard ou Preferred à la réservation, selon disponibilité",
-            "Surclassement en siège Extra Legroom dans les 48 heures, selon disponibilité",
-            "Embarquement en groupe 1",
-            "Un bagage enregistré gratuit",
-            "Bonification de 40 % sur les vols admissibles",
-            "Accès aux voies Priority/Express et soutien prioritaire aux membres",
-            "Liste d’attente le jour même, y compris sur les tarifs Basic"
-          ],
-          "keys": [
-            "seats.choice",
-            "seats.upgrade",
-            "seats.boarding",
-            "bags.first",
-            "earn.bonus",
-            "other.priority",
-            "other.standby"
-          ]
-        },
-        {
-          "name": "Rapid Rewards Gold (2027)",
-          "qualify": "65,000 TQPs or 50 qualifying one-way flights in a calendar year, effective January 1, 2027.",
-          "qualifyFR": "65 000 TQP ou 50 vols aller simples admissibles par année civile, à compter du 1er janvier 2027.",
-          "benefits": [
-            "Choose an available seat, including Extra Legroom, at booking",
-            "Board before Group 1",
-            "Up to two free checked bags",
-            "60% earning bonus on qualifying flights",
-            "Priority Lane/Express Lane access and member support",
-            "Same-day standby, including on Basic fares",
-            "Two complimentary premium drinks on eligible flights"
-          ],
-          "benefitsFR": [
-            "Choisissez à la réservation tout siège disponible, y compris Extra Legroom",
-            "Embarquement avant le groupe 1",
-            "Jusqu’à deux bagages enregistrés gratuits",
-            "Bonification de 60 % sur les vols admissibles",
-            "Accès aux voies Priority/Express et soutien prioritaire aux membres",
-            "Liste d’attente le jour même, y compris sur les tarifs Basic",
-            "Deux boissons premium offertes sur les vols admissibles"
-          ],
-          "keys": [
-            "seats.choice",
-            "seats.boarding",
-            "bags",
-            "earn.bonus",
-            "other.priority",
-            "other.standby",
-            "other.drinks"
-          ]
-        },
-        {
-          "name": "Rapid Rewards Platinum (2027)",
-          "qualify": "140,000 TQPs or 100 qualifying one-way flights in a calendar year, effective January 1, 2027.",
-          "qualifyFR": "140 000 TQP ou 100 vols aller simples admissibles par année civile, à compter du 1er janvier 2027.",
-          "benefits": [
-            "Unlimited Companion Pass trips",
-            "Choose an available seat, including Extra Legroom, at booking",
-            "Board before Gold and Group 1",
-            "Up to three free checked bags",
-            "120% earning bonus on qualifying flights",
-            "Priority Lane/Express Lane access and member support",
-            "Same-day standby, including on Basic fares",
-            "Two complimentary premium drinks on eligible flights"
-          ],
-          "benefitsFR": [
-            "Voyages illimités avec le Companion Pass",
-            "Choisissez à la réservation tout siège disponible, y compris Extra Legroom",
-            "Embarquement avant les membres Gold et le groupe 1",
-            "Jusqu’à trois bagages enregistrés gratuits",
-            "Bonification de 120 % sur les vols admissibles",
-            "Accès aux voies Priority/Express et soutien prioritaire aux membres",
-            "Liste d’attente le jour même, y compris sur les tarifs Basic",
-            "Deux boissons premium offertes sur les vols admissibles"
-          ],
-          "keys": [
-            "other.unlimited",
-            "seats.choice",
-            "seats.boarding",
-            "bags",
-            "earn.bonus",
-            "other.priority",
-            "other.standby",
-            "other.drinks"
-          ]
         }
       ],
-      "note": "From January 1, 2027, A-List becomes Silver and A-List Preferred becomes Gold, and a new Platinum tier arrives (140,000 points or 100 flights: 120% bonus, 3 free bags, unlimited Companion Pass trips).",
-      "noteFR": "À partir du 1er janvier 2027, A-List devient Silver, A-List Preferred devient Gold et un nouveau palier Platinum s'ajoute (140 000 points ou 100 vols : boni de 120 %, 3 bagages gratuits, voyages Compagnon illimités)."
+      "note": "Companion Pass in 2026: 100 qualifying one-way flights or 135,000 Companion Pass qualifying points in a calendar year; Southwest credit cardmembers get a 10,000-point boost toward it each year. From January 1, 2027, A-List becomes Silver and A-List Preferred becomes Gold, and a new Platinum tier arrives (140,000 TQPs or 100 flights: 120% bonus, 3 free bags, unlimited Companion Pass trips). A-List Preferred members who reach 140,000 TQPs or 100 flights by December 31, 2026 get Platinum through December 31, 2027. A Companion Pass earned in 2026 is kept through December 31, 2027. Companion Pass qualifying points retire on December 31, 2026, and TQPs reset on January 1, 2027. In 2027, 75 flights or 95,000 TQPs earn 3 Companion Pass trips.",
+      "noteFR": "Companion Pass en 2026 : 100 vols aller simple admissibles ou 135 000 points admissibles au Companion Pass par année civile; les titulaires d’une carte de crédit Southwest reçoivent chaque année un coup de pouce de 10 000 points admissibles au Companion Pass. À partir du 1er janvier 2027, A-List devient Silver, A-List Preferred devient Gold et un nouveau palier Platinum s’ajoute (140 000 TQP ou 100 vols : boni de 120 %, 3 bagages gratuits, voyages illimités avec le Companion Pass). Les membres A-List Preferred qui atteignent 140 000 TQP ou 100 vols d’ici le 31 décembre 2026 obtiennent Platinum jusqu’au 31 décembre 2027. Un Companion Pass obtenu en 2026 est conservé jusqu’au 31 décembre 2027. Les points admissibles au Companion Pass prennent fin le 31 décembre 2026 et les TQP repartent à zéro le 1er janvier 2027. En 2027, 75 vols ou 95 000 TQP donnent droit à 3 voyages avec le Companion Pass."
     },
     "jetblue": {
       "sourceName": "JetBlue TrueBlue",
