@@ -1,9 +1,9 @@
 {
   "format": "cardwing-card-corrections",
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "catalogVersion": "1.8.18",
-  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged.",
+  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged. December 2, 2026: the five Southwest Rapid Rewards cards (Plus, Premier, Priority, Premier Business, Performance Business), whole cards from card list 1.8.18: tier qualifying point (TQP) text written for now and 2027 (2026 rates per $5,000 through December 31, 2026; from January 1, 2027 1 TQP per $1 with no cap on every Rapid Rewards card, the one-time 10,000 TQP boost at 130,000 TQPs in 2027, and the 2026 10,000 Companion Pass qualifying-point boost), no A-List tier name; status-progress label renamed 'Rapid Rewards TQP progress' and its source set to southwest.com/rapid-rewards/2027/credit-cards/; Plus gets a TQP perk row (no status entry, so the Status page is unchanged); the inflight-purchases item (issuer-southwest-inflight-purchases) on Premier, Priority, Premier Business and Performance Business changes kind from credit to benefit (it has no capMinor, so the app already showed it as a perk: no visible change; fixes a validator error). Every other field of these cards is unchanged. Sources: southwest.com/rapid-rewards/tiers/, southwest.com/rapid-rewards/2027/credit-cards/, southwest.com/rapid-rewards/2027/companion-pass-changes/, southwest.com/rapid-rewards/2027/faq/ and the five Chase card pages.",
   "cards": [
     {
       "id": "rbc-business-cash-back-mastercard-can",
@@ -20114,6 +20114,1335 @@
       ],
       "artworkURL": "https://ecm.capitalone.com/WCM/card/products/new-savor-card-art/mobile.png",
       "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-plus-us",
+      "name": "Chase Southwest Rapid Rewards Plus US",
+      "issuer": "Chase",
+      "market": "US",
+      "annualFeeMinor": 9900,
+      "feeNote": "Official standard fee snapshot; intro waivers, supplementary cards and account-specific terms can differ.",
+      "colorHex": "2587B7",
+      "secondaryHex": "122A52",
+      "artworkAsset": "Card-chase-southwest-rapid-rewards-plus-us",
+      "programIDs": [
+        "southwest"
+      ],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "checkedOn": "2026-10-11",
+      "coverageNote": "Directory entry: product identity and linked sources only. Benefits, enrollment conditions, earning caps and eligibility are not yet fully verified or modeled. This entry does not claim the product is open to new applicants.",
+      "benefits": [
+        {
+          "id": "instacart-credit",
+          "title": "Instacart credit",
+          "detail": "Up to US$10/month on direct Instacart purchases with an active Instacart+ membership.",
+          "capMinor": 1000,
+          "reset": "monthly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "priority": 100,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "doordash-quarterly",
+          "title": "DoorDash non-restaurant discount",
+          "detail": "US$10 off one qualifying non-restaurant DoorDash order each calendar quarter after activating the card's DashPass membership.",
+          "capMinor": 1000,
+          "reset": "quarterly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "priority": 100,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "issuer-southwest-tqp-spend",
+          "title": "Tier qualifying points (TQPs) from spend",
+          "detail": "No TQPs on purchases through December 31, 2026. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.southwest.com/rapid-rewards/2027/credit-cards/",
+          "kind": "benefit",
+          "priority": 105
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-plus-us-baggage-delay-insurance",
+          "title": "Baggage delay insurance",
+          "detail": "Reimburses you up to $100 a day for up to 3 days for essential purchases like toiletries and clothing when baggage is delayed over 6 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "kind": "protection",
+          "priority": 200
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-plus-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Provides reimbursement up to $3,000 per covered traveler for the cost to repair or replace checked or carry-on baggage that is lost, damaged or stolen during a covered trip.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "kind": "protection",
+          "priority": 201
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-plus-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Covers your eligible new purchases for 120 days from the date of purchase against damage or theft up to $500 per item.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "kind": "protection",
+          "priority": 202
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-plus-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends the time period of the manufacturer's U.S. warranty by an additional year, on eligible warranties of three years or less, up to four years from the date of purchase.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "kind": "protection",
+          "priority": 203
+        }
+      ],
+      "statuses": [],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X Rapid Rewards",
+          "detail": "Other eligible purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "calculationNote": null
+        },
+        {
+          "id": "southwest",
+          "categories": [
+            "flightsDirect"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "2X Southwest",
+          "detail": "Eligible Southwest Airlines purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "calculationNote": null
+        },
+        {
+          "id": "gas-grocery",
+          "categories": [
+            "gas",
+            "groceries"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X Rapid Rewards",
+          "detail": "First $5,000 per anniversary year in combined gas and grocery purchases.",
+          "countries": [],
+          "capReset": "anniversary",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+          "capMinor": 500000,
+          "capGroup": "sw-plus-2x"
+        }
+      ],
+      "accountType": "personal",
+      "artworkPageURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "artworkSearchTerms": "Chase Southwest Rapid Rewards Plus",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "partial",
+      "availability": "confirm-with-issuer",
+      "artworkURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_plus_card_New.png",
+      "benefitSourceURLs": [
+        "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+      ],
+      "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-premier-us",
+      "name": "Chase Southwest Rapid Rewards Premier US",
+      "issuer": "Chase",
+      "market": "US",
+      "annualFeeMinor": 14900,
+      "feeNote": "Official standard fee snapshot; intro waivers, supplementary cards and account-specific terms can differ.",
+      "colorHex": "2587B7",
+      "secondaryHex": "122A52",
+      "artworkAsset": "Card-chase-southwest-rapid-rewards-premier-us",
+      "programIDs": [
+        "southwest"
+      ],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "checkedOn": "2026-11-05",
+      "coverageNote": "Detailed public issuer benefit review completed 2026-11-05, including current earning terms, credits, enrollment, spend thresholds and public coverage summaries. The cardholder Guide to Benefits/certificate has not been verified; binding eligibility, exclusions, claim deadlines and account-specific terms may differ.",
+      "benefits": [
+        {
+          "id": "doordash-quarterly",
+          "title": "DoorDash non-restaurant discount",
+          "detail": "$10 off one qualifying DoorDash non-restaurant order per period through December 31, 2027 while enrolled in DashPass. First DashPass activation February 1, 2025–August 31, 2026 receives one discount per calendar quarter; first activation September 1, 2026–December 31, 2027 receives one per calendar month. The discount applies to subtotal only, is forfeited if unused at period-end, and requires paying with the card used to enroll.",
+          "capMinor": 1000,
+          "reset": "quarterly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "priority": 20,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "instacart-credit",
+          "title": "Instacart credit",
+          "detail": "$10 credit each calendar month on one eligible $10+ direct Instacart order with one retailer when an active Instacart+ membership is linked and the eligible card is used. Credit expires at month-end; fees, taxes and tips are excluded. The offer runs through December 31, 2027.",
+          "capMinor": 1000,
+          "reset": "monthly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "priority": 20,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "issuer-southwest-inflight-purchases",
+          "title": "25% statement credit on inflight purchases",
+          "detail": "Receive 25% back as a statement credit on eligible drinks and Wi-Fi bought aboard Southwest-operated flights and charged to this card. Credit posts to the card account; exclusions and account eligibility apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 20
+        },
+        {
+          "id": "issuer-southwest-instacart-plus-three-month-membership",
+          "title": "Three months of Instacart+",
+          "detail": "One complimentary three-month Instacart+ membership per eligible card account when first activated between May 1, 2025 and December 31, 2027. It includes $0 delivery fees and reduced service fees on eligible orders. Unless canceled during the trial, it auto-renews at the then-current annual rate (currently $99/year); activate with a U.S. address and pay with the eligible card.",
+          "capMinor": null,
+          "reset": "oneTime",
+          "enrollmentRequired": true,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 40
+        },
+        {
+          "id": "issuer-southwest-dashpass-membership",
+          "title": "12 months of complimentary DashPass",
+          "detail": "Activate this offer for the first time with the eligible card between February 1, 2025 and December 31, 2027 to receive 12 months of DashPass across DoorDash and Caviar. Eligible orders receive $0 delivery fees and reduced service fees; minimum subtotals, service fees, taxes, tips and delivery availability still apply. After the free period it automatically renews monthly at the then-current price until canceled. Activate in the app with the card as default payment and use the eligible card at checkout; U.S. address required.",
+          "capMinor": null,
+          "reset": "oneTime",
+          "enrollmentRequired": true,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 40
+        },
+        {
+          "id": "issuer-southwest-anniversary-flight-discount",
+          "title": "15% flight discount",
+          "detail": "Receive a 15% flight discount promo code each cardmember anniversary year. Basic fares are excluded; promo code and booking terms apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-first-checked-bag",
+          "title": "First checked bag free",
+          "detail": "Primary cardmember and up to eight passengers on the same reservation each receive one standard checked bag free on Southwest-operated flights. Include the primary member’s Rapid Rewards number; allow up to 14 days for account status to update. Partner itineraries, already-free bags, employee cards and authorized users are excluded; size/weight fees may apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-group-five-boarding",
+          "title": "Boarding benefit",
+          "detail": "Primary cardmember and up to eight companions on the same Southwest reservation board with Group 5 (or earlier where fare/status/seat grants earlier access); eligible Southwest-operated flights only.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-no-change-fees",
+          "title": "No change fees",
+          "detail": "Southwest does not charge a change fee for eligible flight changes; any difference in fare remains payable.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-no-foreign-transaction-fees",
+          "title": "No foreign transaction fees",
+          "detail": "No foreign transaction fees on purchases made outside the United States.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-points-do-not-expire",
+          "title": "Rapid Rewards points do not expire",
+          "detail": "Rapid Rewards points do not expire under the current program terms; program rules may change.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-preferred-seat-48-hours",
+          "title": "Complimentary Preferred seat",
+          "detail": "Primary cardmember may select an available Preferred seat within 48 hours before departure at no additional charge; account must remain open and in good standing.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-unlimited-reward-seat-availability",
+          "title": "Unlimited reward seats with no blackout dates",
+          "detail": "Rapid Rewards award seats are not subject to blackout dates or a fixed seat allotment. Seats remain subject to availability and applicable taxes/fees.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-anniversary-points",
+          "title": "6,000 anniversary points",
+          "detail": "Receive 6,000 bonus Rapid Rewards points each cardmember account anniversary year. Points post to the primary member’s Rapid Rewards account after the anniversary; account must be open and in good standing.",
+          "capMinor": null,
+          "reset": "anniversary",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-tqp-spend",
+          "title": "Tier qualifying points (TQPs) from spend",
+          "detail": "Through December 31, 2026: 1,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "benefit",
+          "priority": 105
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-premier-us-baggage-delay-insurance",
+          "title": "Baggage delay insurance",
+          "detail": "Reimburses you up to $100 a day for up to 3 days for essential purchases like toiletries and clothing when baggage is delayed over 6 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "protection",
+          "priority": 200
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-premier-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Provides reimbursement up to $3,000 per covered traveler for the cost to repair or replace checked or carry-on baggage that is lost, damaged or stolen during a covered trip.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "protection",
+          "priority": 201
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-premier-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Covers your eligible new purchases for 120 days from the date of purchase against damage or theft up to $500 per item.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "protection",
+          "priority": 202
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-premier-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends the time period of the manufacturer's U.S. warranty by an additional year, on eligible warranties of three years or less, up to four years from the date of purchase.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "kind": "protection",
+          "priority": 203
+        }
+      ],
+      "statuses": [
+        {
+          "id": "card-status-progress",
+          "programID": "southwest",
+          "tier": "Rapid Rewards TQP progress",
+          "rank": 0,
+          "enrollmentRequired": false,
+          "condition": "Through December 31, 2026: 1,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).",
+          "automatic": false,
+          "sourceURL": "https://www.southwest.com/rapid-rewards/2027/credit-cards/"
+        }
+      ],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X all other purchases",
+          "detail": "All other eligible purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "calculationNote": null
+        },
+        {
+          "id": "southwest",
+          "categories": [
+            "flightsDirect"
+          ],
+          "rate": 3,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "3X Southwest Airlines",
+          "detail": "Southwest Airlines purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "calculationNote": null
+        },
+        {
+          "id": "grocery-dining",
+          "categories": [
+            "groceries",
+            "dining"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "2X bonus categories",
+          "detail": "Southwest purchases earn 3X; grocery stores and restaurants earn 2X on the first $8,000 combined purchases per anniversary year, then 1X.",
+          "countries": [],
+          "capReset": "anniversary",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "capMinor": 800000,
+          "capGroup": "sw-premier-2x"
+        },
+        {
+          "id": "issuer-lyft-points-boost-through-2027",
+          "categories": [
+            "transit"
+          ],
+          "rate": 3,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "3X Lyft through December 31, 2027",
+          "detail": "Earn 3X total Rapid Rewards points on eligible Lyft products and services bought through the Lyft app through December 31, 2027 (base 1X plus 2X bonus). Eligible Lyft rides, bikes/scooters, subscriptions and Lyft Cash are included; gift cards, rentals and some fees are excluded.",
+          "countries": [
+            "US"
+          ],
+          "startsOn": null,
+          "endsBefore": "2028-01-01",
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+          "calculationNote": "Total rate includes the base 1X."
+        }
+      ],
+      "accountType": "personal",
+      "artworkPageURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "artworkSearchTerms": "Chase Southwest Rapid Rewards Premier",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "partial",
+      "availability": "confirm-with-issuer",
+      "artworkURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_premier_card.png",
+      "benefitSourceURLs": [
+        "https://creditcards.chase.com/travel-credit-cards/southwest/premier"
+      ],
+      "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-priority-us",
+      "name": "Chase Southwest Rapid Rewards Priority US",
+      "issuer": "Chase",
+      "market": "US",
+      "annualFeeMinor": 22900,
+      "feeNote": "Official standard fee snapshot; intro waivers, supplementary cards and account-specific terms can differ.",
+      "colorHex": "2587B7",
+      "secondaryHex": "122A52",
+      "artworkAsset": "Card-chase-southwest-rapid-rewards-priority-us",
+      "programIDs": [
+        "southwest"
+      ],
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "checkedOn": "2026-11-05",
+      "coverageNote": "Detailed public issuer benefit review completed 2026-11-05, including current earning terms, credits, enrollment, spend thresholds and public coverage summaries. The cardholder Guide to Benefits/certificate has not been verified; binding eligibility, exclusions, claim deadlines and account-specific terms may differ.",
+      "benefits": [
+        {
+          "id": "doordash-quarterly",
+          "title": "DoorDash non-restaurant discount",
+          "detail": "$10 off one qualifying DoorDash non-restaurant order per period through December 31, 2027 while enrolled in DashPass. First DashPass activation February 1, 2025–August 31, 2026 receives one discount per calendar quarter; first activation September 1, 2026–December 31, 2027 receives one per calendar month. The discount applies to subtotal only, is forfeited if unused at period-end, and requires paying with the card used to enroll.",
+          "capMinor": 1000,
+          "reset": "quarterly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "priority": 20,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "instacart-credit",
+          "title": "Instacart credit",
+          "detail": "$10 credit each calendar month on one eligible $10+ direct Instacart order with one retailer when an active Instacart+ membership is linked and the eligible card is used. Credit expires at month-end; fees, taxes and tips are excluded. The offer runs through December 31, 2027.",
+          "capMinor": 1000,
+          "reset": "monthly",
+          "enrollmentRequired": true,
+          "kind": "credit",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "priority": 20,
+          "endsBefore": "2028-01-01"
+        },
+        {
+          "id": "issuer-southwest-inflight-purchases",
+          "title": "25% statement credit on inflight purchases",
+          "detail": "Receive 25% back as a statement credit on eligible drinks and Wi-Fi bought aboard Southwest-operated flights and charged to this card. Credit posts to the card account; exclusions and account eligibility apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 20
+        },
+        {
+          "id": "issuer-southwest-instacart-plus-three-month-membership",
+          "title": "Three months of Instacart+",
+          "detail": "One complimentary three-month Instacart+ membership per eligible card account when first activated between May 1, 2025 and December 31, 2027. It includes $0 delivery fees and reduced service fees on eligible orders. Unless canceled during the trial, it auto-renews at the then-current annual rate (currently $99/year); activate with a U.S. address and pay with the eligible card.",
+          "capMinor": null,
+          "reset": "oneTime",
+          "enrollmentRequired": true,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 40
+        },
+        {
+          "id": "issuer-southwest-dashpass-membership",
+          "title": "12 months of complimentary DashPass",
+          "detail": "Activate this offer for the first time with the eligible card between February 1, 2025 and December 31, 2027 to receive 12 months of DashPass across DoorDash and Caviar. Eligible orders receive $0 delivery fees and reduced service fees; minimum subtotals, service fees, taxes, tips and delivery availability still apply. After the free period it automatically renews monthly at the then-current price until canceled. Activate in the app with the card as default payment and use the eligible card at checkout; U.S. address required.",
+          "capMinor": null,
+          "reset": "oneTime",
+          "enrollmentRequired": true,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 40
+        },
+        {
+          "id": "issuer-southwest-extra-legroom-upgrade",
+          "title": "Extra Legroom seat upgrades",
+          "detail": "Primary cardmember can upgrade to an available Extra Legroom seat within 48 hours before departure, at no additional charge; account must be open and in good standing.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-first-checked-bag",
+          "title": "First checked bag free",
+          "detail": "Primary cardmember and up to eight passengers on the same reservation each receive one standard checked bag free on Southwest-operated flights. Include the primary member’s Rapid Rewards number; allow up to 14 days for status to update. Partner itineraries, already-free bags, employee cards and authorized users are excluded; size/weight fees may apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-group-five-boarding",
+          "title": "Boarding benefit",
+          "detail": "Primary cardmember and up to eight companions on the same reservation board with Group 5 (or earlier if another fare/status/seat benefit applies) on eligible Southwest-operated flights.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-no-change-fees",
+          "title": "No change fees",
+          "detail": "Southwest does not charge a change fee for eligible flight changes; any difference in fare remains payable.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-no-foreign-transaction-fees",
+          "title": "No foreign transaction fees",
+          "detail": "No foreign transaction fees on purchases made outside the United States.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-points-do-not-expire",
+          "title": "Rapid Rewards points do not expire",
+          "detail": "Rapid Rewards points do not expire under the current program terms; program rules may change.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-preferred-seat-booking",
+          "title": "Complimentary Preferred seat at booking",
+          "detail": "Primary cardmember can select an available Preferred seat at booking at no additional charge. Account must be open and not in default; benefit is not available to authorized users or employee cards.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-unlimited-reward-seat-availability",
+          "title": "Unlimited reward seats with no blackout dates",
+          "detail": "Rapid Rewards award seats are not subject to blackout dates or a fixed seat allotment. Seats remain subject to availability and applicable taxes/fees.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-anniversary-points",
+          "title": "7,500 anniversary points",
+          "detail": "Receive 7,500 bonus Rapid Rewards points each cardmember account anniversary year. Points post to the primary member’s Rapid Rewards account after the anniversary; account must be open and in good standing.",
+          "capMinor": null,
+          "reset": "anniversary",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-tqp-spend",
+          "title": "Tier qualifying points (TQPs) from spend",
+          "detail": "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "benefit",
+          "priority": 105
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-priority-us-baggage-delay-insurance",
+          "title": "Baggage delay insurance",
+          "detail": "Reimburses you up to $100 a day for up to 3 days for essential purchases like toiletries and clothing when baggage is delayed over 6 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "protection",
+          "priority": 200
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-priority-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Provides reimbursement up to $3,000 per covered traveler for the cost to repair or replace checked or carry-on baggage that is lost, damaged or stolen during a covered trip.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "protection",
+          "priority": 201
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-priority-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Covers your eligible new purchases for 120 days from the date of purchase against damage or theft up to $500 per item.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "protection",
+          "priority": 202
+        },
+        {
+          "id": "chase-southwest-rapid-rewards-priority-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends the time period of the manufacturer's U.S. warranty by an additional year, on eligible warranties of three years or less, up to four years from the date of purchase.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "kind": "protection",
+          "priority": 203
+        }
+      ],
+      "statuses": [
+        {
+          "id": "card-status-progress",
+          "programID": "southwest",
+          "tier": "Rapid Rewards TQP progress",
+          "rank": 0,
+          "enrollmentRequired": false,
+          "condition": "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).",
+          "automatic": false,
+          "sourceURL": "https://www.southwest.com/rapid-rewards/2027/credit-cards/"
+        }
+      ],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X all other purchases",
+          "detail": "All other eligible purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "calculationNote": null
+        },
+        {
+          "id": "southwest",
+          "categories": [
+            "flightsDirect"
+          ],
+          "rate": 4,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "4X Southwest Airlines",
+          "detail": "Southwest Airlines purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "calculationNote": null
+        },
+        {
+          "id": "gas-dining",
+          "categories": [
+            "gas",
+            "dining"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "2X gas stations and restaurants",
+          "detail": "Eligible purchases at gas stations and restaurants.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "calculationNote": null
+        },
+        {
+          "id": "issuer-lyft-points-boost-through-2027",
+          "categories": [
+            "transit"
+          ],
+          "rate": 5,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "5X Lyft through December 31, 2027",
+          "detail": "Earn 5X total Rapid Rewards points on eligible Lyft products and services bought through the Lyft app through December 31, 2027 (base 1X plus 4X bonus). Eligible Lyft rides, bikes/scooters, subscriptions and Lyft Cash are included; gift cards, rentals and some fees are excluded.",
+          "countries": [
+            "US"
+          ],
+          "startsOn": null,
+          "endsBefore": "2028-01-01",
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+          "calculationNote": "Total rate includes the base 1X."
+        }
+      ],
+      "accountType": "personal",
+      "artworkPageURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "artworkSearchTerms": "Chase Southwest Rapid Rewards Priority",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "partial",
+      "availability": "confirm-with-issuer",
+      "artworkURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_priority_card-2.png",
+      "benefitSourceURLs": [
+        "https://creditcards.chase.com/travel-credit-cards/southwest/priority"
+      ],
+      "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "chase-southwest-premier-business-us",
+      "name": "Chase Southwest Premier Business US",
+      "issuer": "Chase",
+      "market": "US",
+      "annualFeeMinor": 14900,
+      "feeNote": "Current standard primary-card annual fee; account-specific or promotional terms may differ.",
+      "colorHex": "2587B7",
+      "secondaryHex": "122A52",
+      "artworkAsset": "Card-chase-southwest-premier-business-us",
+      "programIDs": [
+        "southwest"
+      ],
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+      "checkedOn": "2026-11-05",
+      "coverageNote": "Detailed public issuer benefit review completed 2026-11-05, including current earning terms, credits, enrollment, spend thresholds and public coverage summaries. The cardholder Guide to Benefits/certificate has not been verified; binding eligibility, exclusions, claim deadlines and account-specific terms may differ.",
+      "benefits": [
+        {
+          "id": "issuer-southwest-inflight-purchases",
+          "title": "25% statement credit on inflight purchases",
+          "detail": "Receive 25% back as a statement credit on eligible drinks and Wi-Fi bought aboard Southwest-operated flights and charged to this card. Credit posts to the card account; exclusions and account eligibility apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 20
+        },
+        {
+          "id": "issuer-000-anniversary-points-each-year",
+          "title": "6,000 anniversary points",
+          "detail": "Receive 6,000 Rapid Rewards bonus points each cardmember anniversary year; points deposit to the primary cardmember’s Rapid Rewards account.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-no-foreign-transaction-fees",
+          "title": "No foreign transaction fees",
+          "detail": "You pay no foreign transaction fees on purchases made outside the United States.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-anniversary-flight-discount",
+          "title": "Anniversary Flight Discount",
+          "detail": "Receive a 15% flight discount promo code each cardmember anniversary year. Basic fares are excluded; code and eligible booking terms apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-first-checked-bag",
+          "title": "First Checked Bag",
+          "detail": "Primary cardmember and up to eight companions on the same reservation receive one standard checked bag free. Rapid Rewards number must be on the booking; partner-operated itineraries and employee/authorized-user cards are excluded; size/weight fees may apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-group-five-boarding",
+          "title": "Group Five Boarding",
+          "detail": "Primary cardmember and up to eight companions on one reservation board no later than Group 5 on eligible Southwest-operated flights. Member must remain on the reservation; employee cards/authorized users and partner itineraries do not qualify.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-preferred-seat-48-hours",
+          "title": "Preferred Seat 48 Hours",
+          "detail": "Primary cardmember may select an available Standard or Preferred seat within 48 hours before departure at no extra charge; account must be open and in good standing.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-tqp-spend",
+          "title": "Tier qualifying points (TQPs) from spend",
+          "detail": "Through December 31, 2026: 2,000 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "benefit",
+          "priority": 105
+        },
+        {
+          "id": "chase-southwest-premier-business-us-baggage-delay-insurance",
+          "title": "Baggage delay insurance",
+          "detail": "Reimburses you up to $100 a day for up to 3 days for essential purchases like toiletries and clothing when baggage is delayed over 6 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "protection",
+          "priority": 200
+        },
+        {
+          "id": "chase-southwest-premier-business-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Provides reimbursement up to $3,000 per covered traveler for the cost to repair or replace checked or carry-on baggage that is lost, damaged or stolen during a covered trip.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "protection",
+          "priority": 201
+        },
+        {
+          "id": "chase-southwest-premier-business-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Covers your eligible new purchases for 120 days from the date of purchase against damage or theft up to $10,000 per item.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "protection",
+          "priority": 202
+        },
+        {
+          "id": "chase-southwest-premier-business-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends the time period of the manufacturer's U.S. warranty by an additional year, on eligible warranties of three years or less, up to four years from the date of purchase.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "kind": "protection",
+          "priority": 203
+        }
+      ],
+      "statuses": [
+        {
+          "id": "card-status-progress",
+          "programID": "southwest",
+          "tier": "Rapid Rewards TQP progress",
+          "rank": 0,
+          "enrollmentRequired": false,
+          "condition": "Through December 31, 2026: 2,000 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).",
+          "automatic": false,
+          "sourceURL": "https://www.southwest.com/rapid-rewards/2027/credit-cards/"
+        }
+      ],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X all other purchases",
+          "detail": "All other eligible purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "calculationNote": null
+        },
+        {
+          "id": "southwest",
+          "categories": [
+            "flightsDirect"
+          ],
+          "rate": 3,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "3X Southwest Airlines",
+          "detail": "Southwest Airlines purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "calculationNote": null
+        },
+        {
+          "id": "gas-dining",
+          "categories": [
+            "gas",
+            "dining"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "2X bonus categories",
+          "detail": "Southwest purchases earn 3X; gas and restaurants earn 2X on the first $8,000 combined purchases per anniversary year, then 1X.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": "sw-premier-biz",
+          "capMinor": 800000,
+          "capReset": "anniversary",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+          "calculationNote": null
+        }
+      ],
+      "accountType": "business",
+      "artworkPageURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+      "artworkSearchTerms": "Chase Southwest Premier Business",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "partial",
+      "availability": "confirm-with-issuer",
+      "artworkURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_premier_biz_card.png",
+      "benefitSourceURLs": [
+        "https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
+      ],
+      "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "chase-southwest-performance-business-us",
+      "name": "Chase Southwest Performance Business US",
+      "issuer": "Chase",
+      "market": "US",
+      "annualFeeMinor": 29900,
+      "feeNote": "Official standard fee snapshot; intro waivers, supplementary cards and account-specific terms can differ.",
+      "colorHex": "2587B7",
+      "secondaryHex": "122A52",
+      "artworkAsset": "Card-chase-southwest-performance-business-us",
+      "programIDs": [
+        "southwest"
+      ],
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "checkedOn": "2026-11-05",
+      "coverageNote": "Detailed public issuer benefit review completed 2026-11-05, including current earning terms, credits, enrollment, spend thresholds and public coverage summaries. The cardholder Guide to Benefits/certificate has not been verified; binding eligibility, exclusions, claim deadlines and account-specific terms may differ.",
+      "benefits": [
+        {
+          "id": "global-entry-credit",
+          "title": "Global Entry, TSA PreCheck or NEXUS credit",
+          "detail": "One statement credit up to $120 every four years for Global Entry, TSA PreCheck or NEXUS application fees charged to the card; eligible government/authorized providers only.",
+          "capMinor": 12000,
+          "reset": "oneTime",
+          "enrollmentRequired": false,
+          "kind": "credit",
+          "intervalYears": 4,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "priority": 20
+        },
+        {
+          "id": "issuer-southwest-inflight-purchases",
+          "title": "25% statement credit on inflight purchases",
+          "detail": "Receive 25% back as a statement credit on eligible drinks and Wi-Fi bought aboard Southwest-operated flights and charged to this card. Credit posts to the card account; exclusions and account eligibility apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 20
+        },
+        {
+          "id": "issuer-000-anniversary-points-each-year",
+          "title": "9,000 anniversary points",
+          "detail": "Receive 9,000 Rapid Rewards bonus points each cardmember anniversary year; points deposit to the primary cardmember’s Rapid Rewards account.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-no-foreign-transaction-fees",
+          "title": "No foreign transaction fees",
+          "detail": "You pay no foreign transaction fees on purchases made outside the United States.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-employee-cards",
+          "title": "Employee cards at no additional cost",
+          "detail": "Employee cards are available at no additional annual card fee; employee purchases earn Rapid Rewards points for the business account.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-extra-legroom-upgrade",
+          "title": "Extra Legroom seat upgrades",
+          "detail": "Unlimited upgrades to available Extra Legroom seats within 48 hours before departure, at no additional charge, for the primary cardmember. Account must be open and in good standing.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-first-checked-bag",
+          "title": "First checked bag free",
+          "detail": "Primary cardmember and up to eight companions on the same Southwest reservation each receive one standard checked bag free. The Rapid Rewards number must be on the reservation; partner flights, already-free bags, employee cards and authorized users are excluded. Oversize/overweight fees may apply.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-group-five-boarding",
+          "title": "Boarding benefit",
+          "detail": "Primary cardmember and up to eight companions on the same Southwest reservation board no later than Group 5 (or earlier if another fare/status benefit grants an earlier group). Cardmember must remain on the booking; not for employee cards/authorized users or partner itineraries.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-southwest-preferred-seat-booking",
+          "title": "Complimentary Preferred seat at booking",
+          "detail": "Primary cardmember can select an available Preferred seat at booking at no additional charge; account must be open and in good standing and the member must remain on the reservation.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "chase-southwest-performance-business-us-baggage-delay-insurance",
+          "title": "Baggage delay insurance",
+          "detail": "Reimburses you up to $100 a day for up to 3 days for essential purchases like toiletries and clothing when baggage is delayed over 6 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "protection",
+          "priority": 200
+        },
+        {
+          "id": "chase-southwest-performance-business-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Provides reimbursement up to $3,000 per covered traveler for the cost to repair or replace checked or carry-on baggage that is lost, damaged or stolen during a covered trip.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "protection",
+          "priority": 201
+        },
+        {
+          "id": "chase-southwest-performance-business-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Covers your eligible new purchases for 120 days from the date of purchase against damage or theft up to $10,000 per item.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "protection",
+          "priority": 202
+        },
+        {
+          "id": "chase-southwest-performance-business-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends the time period of the manufacturer's U.S. warranty by an additional year, on eligible warranties of three years or less, up to four years from the date of purchase.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "kind": "protection",
+          "priority": 203
+        }
+      ],
+      "statuses": [
+        {
+          "id": "card-status-progress",
+          "programID": "southwest",
+          "tier": "Rapid Rewards TQP progress",
+          "rank": 0,
+          "enrollmentRequired": false,
+          "condition": "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).",
+          "automatic": false,
+          "sourceURL": "https://www.southwest.com/rapid-rewards/2027/credit-cards/"
+        }
+      ],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "1X all other purchases",
+          "detail": "All other eligible purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "calculationNote": null
+        },
+        {
+          "id": "southwest",
+          "categories": [
+            "flightsDirect"
+          ],
+          "rate": 4,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "4X Southwest Airlines",
+          "detail": "Southwest Airlines purchases.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "calculationNote": null
+        },
+        {
+          "id": "bonus",
+          "categories": [
+            "hotelsDirect",
+            "gas",
+            "dining",
+            "transit"
+          ],
+          "rate": 2,
+          "rewardKind": "points",
+          "programID": "southwest",
+          "label": "2X hotels, gas, dining, local transit and commuting",
+          "detail": "Hotels booked directly, gas stations, restaurants and local transit/commuting including rideshare each earn 2X.",
+          "countries": [],
+          "startsOn": null,
+          "endsBefore": null,
+          "activationID": null,
+          "capGroup": null,
+          "capMinor": null,
+          "capReset": "none",
+          "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+          "calculationNote": null
+        }
+      ],
+      "accountType": "business",
+      "artworkPageURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "artworkSearchTerms": "Chase Southwest Performance Business",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "partial",
+      "availability": "confirm-with-issuer",
+      "artworkURL": "https://creditcards.chase.com/content/dam/jpmc-marketplace/card-art/swa_performance_biz_card.png",
+      "benefitSourceURLs": [
+        "https://creditcards.chase.com/business-credit-cards/southwest/performance-business"
+      ],
+      "foreignTransactionFeePercent": 0
     }
   ],
   "removeCards": [],
@@ -20158,5 +21487,16 @@
       "logoURL": "https://asfour360.github.io/cardwing-photos/programs/rove-us.png"
     }
   ],
-  "french": {}
+  "french": {
+    "Rapid Rewards TQP progress": "Progression TQP Rapid Rewards",
+    "Tier qualifying points (TQPs) from spend": "Points de qualification de palier (TQP) sur les achats",
+    "No TQPs on purchases through December 31, 2026. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).": "Aucun TQP sur les achats jusqu’au 31 décembre 2026. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles sur toutes les cartes Rapid Rewards, sans plafond, plus un bonus unique de 10 000 TQP en atteignant 130 000 TQP en 2027 (titulaire principal, un compte par membre). Les TQP sont versés après chaque cycle de facturation; la carte seule ne donne aucun statut. En 2026 seulement : un bonus de 10 000 points admissibles au Companion Pass (ces points prennent fin le 31 décembre 2026).",
+    "Through December 31, 2026: 1,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).": "Jusqu’au 31 décembre 2026 : 1 500 TQP par tranche de 5 000 $ d’achats par année. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles sur toutes les cartes Rapid Rewards, sans plafond, plus un bonus unique de 10 000 TQP en atteignant 130 000 TQP en 2027 (titulaire principal, un compte par membre). Les TQP sont versés après chaque cycle de facturation; la carte seule ne donne aucun statut. En 2026 seulement : un bonus de 10 000 points admissibles au Companion Pass (ces points prennent fin le 31 décembre 2026).",
+    "Through December 31, 2026: 1,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.": "Jusqu’au 31 décembre 2026 : 1 500 TQP par tranche de 5 000 $ d’achats par année. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles, sans plafond. Les TQP comptent pour le statut; la carte seule ne donne aucun statut.",
+    "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).": "Jusqu’au 31 décembre 2026 : 2 500 TQP par tranche de 5 000 $ d’achats par année. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles sur toutes les cartes Rapid Rewards, sans plafond, plus un bonus unique de 10 000 TQP en atteignant 130 000 TQP en 2027 (titulaire principal, un compte par membre). Les TQP sont versés après chaque cycle de facturation; la carte seule ne donne aucun statut. En 2026 seulement : un bonus de 10 000 points admissibles au Companion Pass (ces points prennent fin le 31 décembre 2026).",
+    "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases annually. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.": "Jusqu’au 31 décembre 2026 : 2 500 TQP par tranche de 5 000 $ d’achats par année. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles, sans plafond. Les TQP comptent pour le statut; la carte seule ne donne aucun statut.",
+    "Through December 31, 2026: 2,000 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).": "Jusqu’au 31 décembre 2026 : 2 000 TQP par tranche de 5 000 $ d’achats portés au compte d’ici là. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles sur toutes les cartes Rapid Rewards, sans plafond, plus un bonus unique de 10 000 TQP en atteignant 130 000 TQP en 2027 (titulaire principal, un compte par membre). Les TQP sont versés après chaque cycle de facturation; la carte seule ne donne aucun statut. En 2026 seulement : un bonus de 10 000 points admissibles au Companion Pass (ces points prennent fin le 31 décembre 2026).",
+    "Through December 31, 2026: 2,000 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases, no cap. TQPs count toward status; the card alone gives no status.": "Jusqu’au 31 décembre 2026 : 2 000 TQP par tranche de 5 000 $ d’achats portés au compte d’ici là. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles, sans plafond. Les TQP comptent pour le statut; la carte seule ne donne aucun statut.",
+    "Through December 31, 2026: 2,500 TQPs per $5,000 in purchases posted by then. From January 1, 2027: 1 TQP per $1 in qualifying purchases on every Rapid Rewards card, no cap, plus a one-time 10,000 TQP boost on reaching 130,000 TQPs in 2027 (primary cardmember, one account per member). TQPs post after each billing cycle; the card alone gives no status. 2026 only: a 10,000 Companion Pass qualifying-point boost (these points end December 31, 2026).": "Jusqu’au 31 décembre 2026 : 2 500 TQP par tranche de 5 000 $ d’achats portés au compte d’ici là. À partir du 1er janvier 2027 : 1 TQP par dollar d’achats admissibles sur toutes les cartes Rapid Rewards, sans plafond, plus un bonus unique de 10 000 TQP en atteignant 130 000 TQP en 2027 (titulaire principal, un compte par membre). Les TQP sont versés après chaque cycle de facturation; la carte seule ne donne aucun statut. En 2026 seulement : un bonus de 10 000 points admissibles au Companion Pass (ces points prennent fin le 31 décembre 2026)."
+  }
 }
