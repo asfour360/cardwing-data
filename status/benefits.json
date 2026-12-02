@@ -1218,8 +1218,8 @@
     },
     "marriott": {
       "sourceName": "Marriott Bonvoy",
-      "sourceURL": "https://www.marriott.com/loyalty/member-benefits/platinum.mi",
-      "checked": "2026-11-03",
+      "sourceURL": "https://www.marriott.com/loyalty/member-benefits.mi",
+      "checked": "2026-12-02",
       "tiers": [
         {
           "name": "Marriott Bonvoy Member",
@@ -1293,19 +1293,23 @@
           "qualifyFR": "50 nuits par année",
           "benefits": [
             "50% bonus points",
-            "Guaranteed 4 p.m. late checkout (resort and convention hotels excepted)",
+            "Guaranteed 4 p.m. late checkout (when available at resort and convention hotels)",
             "Upgrades including select suites",
             "Lounge access and breakfast at participating brands",
             "Welcome gift: points, breakfast or an amenity",
-            "Annual Choice Benefit"
+            "Annual Choice Benefit at 50 nights (e.g. 5 Nightly Upgrade Awards)",
+            "Dedicated elite support, 24/7",
+            "Guaranteed room type (participating brands)"
           ],
           "benefitsFR": [
             "50 % de points bonis",
-            "Départ tardif garanti à 16 h (sauf centres de villégiature et de congrès)",
+            "Départ tardif garanti à 16 h (selon la disponibilité aux hôtels de villégiature et de congrès)",
             "Surclassements, y compris certaines suites",
             "Accès aux salons et petit-déjeuner dans les marques participantes",
             "Cadeau de bienvenue : points, petit-déjeuner ou commodité",
-            "Avantage annuel au choix"
+            "Avantage annuel au choix à 50 nuits (p. ex. 5 Nightly Upgrade Awards)",
+            "Service Élite dédié, 24 h sur 24, 7 jours sur 7",
+            "Type de chambre garanti (marques participantes)"
           ],
           "keys": [
             "earn",
@@ -1313,7 +1317,9 @@
             "upgrades.room",
             "lounge.access",
             "lounge.welcome",
-            "other.choice"
+            "other.choice",
+            "other.support",
+            "stay.roomtype"
           ]
         },
         {
@@ -1323,43 +1329,46 @@
           "benefits": [
             "75% bonus points",
             "48-hour booking guarantee",
-            "A second Annual Choice Benefit",
-            "United MileagePlus Premier Silver"
+            "Annual Choice Benefits at 50 and 75 nights (Free Night option at 75)",
+            "United MileagePlus Premier Silver",
+            "Complimentary Hertz Gold Plus Rewards Five Star status"
           ],
           "benefitsFR": [
             "75 % de points bonis",
             "Garantie de réservation de 48 heures",
-            "Un deuxième avantage annuel au choix",
-            "United MileagePlus Premier Silver"
+            "Avantages annuels au choix à 50 et 75 nuits (nuit gratuite possible à 75)",
+            "United MileagePlus Premier Silver",
+            "Statut Hertz Gold Plus Rewards Five Star gratuit"
           ],
           "keys": [
             "earn",
-            "stay.guarantee",
+            "stay.guarantee48",
             "other.choice",
-            "partners.airline"
+            "partners.airline",
+            "other.hertz"
           ]
         },
         {
           "name": "Marriott Bonvoy Ambassador Elite",
-          "qualify": "100 nights and $23,000 qualifying spend a year",
-          "qualifyFR": "100 nuits et 23 000 $ de dépenses admissibles par année",
+          "qualify": "100 nights and US$23,000 qualifying spend a year",
+          "qualifyFR": "100 nuits et 23 000 $ US de dépenses admissibles par année",
           "benefits": [
-            "75% bonus points",
             "Your24: choose your check-in time and keep the room 24 hours",
             "Personal Ambassador service",
-            "Guaranteed 4 p.m. late checkout (resort and convention hotels excepted)"
+            "Complimentary Hertz Gold Plus Rewards President's Circle status",
+            "Ambassador Plus One: gift Ambassador status to your partner at US$40,000 spend"
           ],
           "benefitsFR": [
-            "75 % de points bonis",
             "Your24 : choisissez l'heure d'arrivée et gardez la chambre 24 heures",
             "Service Ambassador personnel",
-            "Départ tardif garanti à 16 h (sauf centres de villégiature et de congrès)"
+            "Statut Hertz Gold Plus Rewards President's Circle gratuit",
+            "Ambassador Plus One : offrez le statut Ambassador à votre conjoint(e) dès 40 000 $ US de dépenses"
           ],
           "keys": [
-            "earn",
             "stay.your24",
             "other.phone",
-            "stay.checkout"
+            "other.hertz",
+            "other.plusone"
           ]
         }
       ]
