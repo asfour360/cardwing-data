@@ -1976,6 +1976,23 @@
       "url": "https://www.phl.org/newsroom/phl-transfer"
     }
   ],
+  "airportAreas": {
+    "YUL": [
+      "domestic",
+      "transborder",
+      "international"
+    ],
+    "YVR": [
+      "domestic",
+      "transborder",
+      "international"
+    ],
+    "YYC": [
+      "domestic",
+      "transborder",
+      "international"
+    ]
+  },
   "statusMatchCards": [
     {
       "name": "Amex Platinum",

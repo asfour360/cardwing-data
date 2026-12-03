@@ -21441,5 +21441,168 @@
       "sourceURL": "https://www.prioritypass.com/en-GB/lounges/canada/montreal-trudeau-international/yul9-aspire-domestic-lounge-yul",
       "checked": "2026-11-06"
     }
+  ],
+  "loungeAreas": [
+    {
+      "airport": "YUL",
+      "provider": "Priority Pass",
+      "name": "Air France Lounge operated by Plaza Premium Group",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "Priority Pass",
+      "name": "Aspire Amex Lounge",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "Priority Pass",
+      "name": "National Bank Lounge",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "Plaza Premium",
+      "name": "Air France Lounge operated by Plaza Premium Group (Departures)",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "Plaza Premium",
+      "name": "Desjardins Odyssey Lounge (Transborder)",
+      "areas": [
+        "transborder"
+      ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "American Express",
+      "name": "Aspire Amex Lounge",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Priority Pass",
+      "name": "Plaza Premium Lounge (Domestic Departures, Pier B)",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Priority Pass",
+      "name": "Plaza Premium Lounge (Domestic Departures, Pier C)",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Priority Pass",
+      "name": "Plaza Premium Lounge (International Departures)",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Priority Pass",
+      "name": "Plaza Premium Lounge (USA Departures)",
+      "areas": [
+        "transborder"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Priority Pass",
+      "name": "SkyTeam Lounge (International Departures)",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Plaza Premium",
+      "name": "Plaza Premium Lounge (Domestic Departures)",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Plaza Premium",
+      "name": "Plaza Premium Lounge (Domestic Departures, Pier C)",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Plaza Premium",
+      "name": "Plaza Premium Lounge (International Departures, Pier D)",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YVR",
+      "provider": "Plaza Premium",
+      "name": "Plaza Premium Lounge (US Departures)",
+      "areas": [
+        "transborder"
+      ]
+    },
+    {
+      "airport": "YYC",
+      "provider": "Priority Pass",
+      "name": "Aspire Amex Lounge",
+      "areas": [
+        "domestic"
+      ]
+    },
+    {
+      "airport": "YYC",
+      "provider": "Priority Pass",
+      "name": "Aspire Lounge International Departures",
+      "areas": [
+        "international"
+      ]
+    },
+    {
+      "airport": "YYC",
+      "provider": "Priority Pass",
+      "name": "Aspire Lounge Transborder Departures",
+      "areas": [
+        "transborder"
+      ]
+    },
+    {
+      "airport": "YYC",
+      "provider": "Priority Pass",
+      "name": "Elevation Lounge",
+      "areas": [
+        "domestic",
+        "international"
+      ]
+    },
+    {
+      "airport": "YYC",
+      "provider": "American Express",
+      "name": "Aspire Amex Lounge",
+      "areas": [
+        "domestic"
+      ]
+    }
   ]
 }
