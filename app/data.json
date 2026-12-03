@@ -3733,7 +3733,8 @@
     "SG": "https://asfour360.github.io/cardwing-photos/countries/sg.jpg",
     "TH": "https://asfour360.github.io/cardwing-photos/countries/th.jpg",
     "AU": "https://asfour360.github.io/cardwing-photos/countries/au.jpg",
-    "NZ": "https://asfour360.github.io/cardwing-photos/countries/nz.jpg"
+    "NZ": "https://asfour360.github.io/cardwing-photos/countries/nz.jpg",
+    "IL": "https://asfour360.github.io/cardwing-photos/countries/il.jpg"
   },
   "tripPhotosTall": {
     "US": "https://asfour360.github.io/cardwing-photos/countries/us-tall.jpg",
@@ -3778,7 +3779,8 @@
     "SG": "https://asfour360.github.io/cardwing-photos/countries/sg-tall.jpg",
     "TH": "https://asfour360.github.io/cardwing-photos/countries/th-tall.jpg",
     "AU": "https://asfour360.github.io/cardwing-photos/countries/au-tall.jpg",
-    "NZ": "https://asfour360.github.io/cardwing-photos/countries/nz-tall.jpg"
+    "NZ": "https://asfour360.github.io/cardwing-photos/countries/nz-tall.jpg",
+    "IL": "https://asfour360.github.io/cardwing-photos/countries/il-tall.jpg"
   },
   "flightStatus": {
     "enabled": true,
