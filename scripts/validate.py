@@ -1505,6 +1505,28 @@ def check_app(data, app, report):
     for k, v in al.items():
         if not airline_code(k) or blank(v) or len(v) > 60 or "\n" in v:
             section_error("airlines", f"airlines.{k}", "2-character airline code -> name (max 60, one line)")
+    # 1.6: flight status (the app also checks its built-in airline sites and Google hosts).
+    fs = typed("flightStatus", dict)
+    if fs is not None:
+        def link_ok(v, google):
+            if not isinstance(v, dict) or not isinstance(v.get("url"), str):
+                return False
+            for u in (v.get("url"), v.get("urlFR")):
+                if u is None:
+                    continue
+                if not isinstance(u, str) or not u.startswith("https://") or "wikipedia" in u.lower():
+                    return False
+                if google and (not u.startswith(("https://google.com/", "https://www.google.com/", "https://www.google.ca/")) or "{flight}" not in u):
+                    return False
+            return True
+        if not isinstance(fs.get("enabled"), bool):
+            section_error("flightStatus", "flightStatus.enabled", "true or false")
+        if "google" in fs and not link_ok(fs["google"], True):
+            section_error("flightStatus", "flightStatus.google", "{ url, urlFR? } on Google with {flight}")
+        al = fs.get("airlines", {})
+        for k, v in (al.items() if isinstance(al, dict) else []):
+            if not airline_code(k) or not link_ok(v, False):
+                section_error("flightStatus", f"flightStatus.airlines.{k}", "airline code -> { url (https), urlFR? }")
 
     for i, s in enumerate(typed("pointsGuySources", list) or []):
         if not isinstance(s, dict) or any(blank(s.get(f)) for f in ("match", "id", "name")):

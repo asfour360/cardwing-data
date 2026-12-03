@@ -3739,5 +3739,42 @@
     "HK": "https://asfour360.github.io/cardwing-photos/countries/hk-tall.jpg",
     "MX": "https://asfour360.github.io/cardwing-photos/countries/mx-tall.jpg",
     "IT": "https://asfour360.github.io/cardwing-photos/countries/it-tall.jpg"
+  },
+  "flightStatus": {
+    "enabled": true,
+    "google": {
+      "url": "https://www.google.com/search?q={flight}+flight+status",
+      "urlFR": "https://www.google.com/search?q={flight}+statut+du+vol&hl=fr-CA"
+    },
+    "airlines": {
+      "AA": {
+        "url": "https://www.aa.com/travelInformation/flights/status"
+      },
+      "AC": {
+        "url": "https://www.aircanada.com/flifo"
+      },
+      "AS": {
+        "url": "https://www.alaskaair.com/flightstatus"
+      },
+      "CX": {
+        "url": "https://www.cathaypacific.com/cx/en_US/prepare-trip/flight-status.html"
+      },
+      "DL": {
+        "url": "https://www.delta.com/flightstatus/search"
+      },
+      "PD": {
+        "url": "https://www.flyporter.com/en-ca/manage-flights/flight-status"
+      },
+      "UA": {
+        "url": "https://www.united.com/en/us/flightstatus"
+      },
+      "WN": {
+        "url": "https://www.southwest.com/air/flight-status/"
+      },
+      "WS": {
+        "url": "https://www.westjet.com/en-ca/flights/status",
+        "urlFR": "https://www.westjet.com/fr-ca/flights/status"
+      }
+    }
   }
 }
