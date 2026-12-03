@@ -21603,6 +21603,780 @@
       "areas": [
         "domestic"
       ]
+    },
+    {
+      "airport": "YUL",
+      "provider": "American Express",
+      "name": "Aspire Amex Lounge — Transborder",
+      "areas": [
+        "transborder"
+      ]
+    }
+  ],
+  "addSince16": [
+    {
+      "airportCode": "LAX",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 6",
+      "location": "Terminal 6",
+      "hours": [
+        "Daily 05:30 – 22:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "LGA",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal B, Eastern Concourse, Level 3, after security",
+      "location": "Terminal B, Eastern Concourse, Level 3, after security",
+      "hours": [
+        "Daily 04:30 – 19:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "SFO",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 2, Sector 4, 4th floor (with an outdoor terrace)",
+      "location": "Terminal 2, Sector 4, 4th floor (with an outdoor terrace)",
+      "hours": [
+        "Daily 05:00 – 22:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "FRA",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, Concourse B, Level 3",
+      "location": "Terminal 1, Concourse B, Level 3",
+      "hours": [
+        "Daily 06:00 – 17:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "CDG",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — Temporarily Closed",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Level 1",
+      "location": "Level 1",
+      "hours": [
+        "Closed during airport construction"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada lists the Paris Maple Leaf Lounge as closed for airport construction and sends eligible Signature Class and Aeroplan Elite customers to the Primeclass Lounge between Terminals 2A and 2C (after security and duty free, upper level). Premium Aeroplan credit cards don't grant access outside Canada and the U.S. under the current card terms."
+      ],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "LHR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 2B (Queen's Terminal), Level 1",
+      "location": "Terminal 2B (Queen's Terminal), Level 1",
+      "hours": [
+        "Daily 06:00 – 17:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYC",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Concourse C (domestic and international flights)",
+      "location": "Concourse C (domestic and international flights)",
+      "hours": [
+        "Daily 04:30 – 01:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YEG",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "South Terminal (domestic and international flights)",
+      "location": "South Terminal (domestic and international flights)",
+      "hours": [
+        "Daily 04:30 – 00:45"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada doesn't offer lounge access here for flights to the United States."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YOW",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Level 2 (domestic and international flights)",
+      "location": "Level 2 (domestic and international flights)",
+      "hours": [
+        "Daily 04:00 – 21:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YQR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Level 1",
+      "location": "Level 1",
+      "hours": [
+        "Daily 04:00 – 13:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YYT",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "St. John's International Airport",
+      "location": "St. John's International Airport",
+      "hours": [
+        "Daily 04:00 – 19:15"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YXE",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Saskatoon John G. Diefenbaker International Airport",
+      "location": "Saskatoon John G. Diefenbaker International Airport",
+      "hours": [
+        "Daily 04:00 – 19:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YWG",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Winnipeg Richardson International Airport (domestic and international flights)",
+      "location": "Winnipeg Richardson International Airport (domestic and international flights)",
+      "hours": [
+        "Daily 05:00 – 19:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada doesn't offer lounge access here for flights to the United States."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — Domestic",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, domestic departures",
+      "location": "Terminal 1, domestic departures",
+      "hours": [
+        "Daily 05:00 – 00:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café — Domestic",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, domestic departures near Gate D20",
+      "location": "Terminal 1, domestic departures near Gate D20",
+      "hours": [
+        "Daily 05:00 – 21:30"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "The Air Canada Café is for Business Class customers and Aeroplan 50K, 75K and Super Elite members on domestic Air Canada flights, plus the cards Air Canada lists."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — U.S. departures",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, Level 4, Node F",
+      "location": "Terminal 1, Level 4, Node F",
+      "hours": [
+        "Daily 04:30 – 20:45"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge Express — U.S. departures",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, commuter area (193), Gates F84–F99",
+      "location": "Terminal 1, commuter area (193), Gates F84–F99",
+      "hours": [
+        "Daily 05:00 – 20:45"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YYZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — International",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal 1, Level 3, Node F",
+      "location": "Terminal 1, Level 3, Node F",
+      "hours": [
+        "Daily 04:15 – 23:00 (23:15 Tue, Thu, Sat)"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada Signature Suite is a separate product and is not included in this card-lounge result."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YTZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Aspire Air Canada Café",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic Terminal, Gate 1",
+      "location": "Domestic Terminal, Gate 1",
+      "hours": [
+        "Daily 06:00 – 21:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YVR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — Domestic",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic Terminal",
+      "location": "Domestic Terminal",
+      "hours": [
+        "See Air Canada for current hours"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YVR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — U.S. departures",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Transborder Terminal",
+      "location": "Transborder Terminal",
+      "hours": [
+        "Daily 07:00 – 23:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YVR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — International",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "International Terminal",
+      "location": "International Terminal",
+      "hours": [
+        "Daily 07:15 – 01:00 (00:15 Wed, Fri, Sun)"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada Signature Suite is a separate product and is not included in this card-lounge result."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YHZ",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — Temporarily Closed",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Halifax Stanfield International departures",
+      "location": "Halifax Stanfield International departures",
+      "hours": [
+        "Temporarily closed (usual hours daily 04:00 – 21:30)"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada lists the Halifax Maple Leaf Lounge as temporarily closed.",
+        "Air Canada doesn't offer lounge access here for flights to the United States."
+      ],
+      "photoURLs": []
+    },
+    {
+      "airportCode": "YUL",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — Domestic",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic Terminal",
+      "location": "Domestic Terminal",
+      "hours": [
+        "Daily 04:15 – 21:15"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YUL",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café — Domestic",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic Terminal, below the Maple Leaf Lounge",
+      "location": "Domestic Terminal, below the Maple Leaf Lounge",
+      "hours": [
+        "Daily 05:00 – 20:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YUL",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — U.S. departures",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Transborder Terminal",
+      "location": "Transborder Terminal",
+      "hours": [
+        "Daily 05:00 – 20:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YUL",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café — U.S. departures",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Transborder Terminal, near Gate 73",
+      "location": "Transborder Terminal, near Gate 73",
+      "hours": [
+        "Daily 06:00 – 19:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YUL",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge — International",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "International Terminal",
+      "location": "International Terminal",
+      "hours": [
+        "Daily from 06:00; closes 21:30–23:30 depending on the day"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YQB",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Main terminal, second floor, between Gates 28 and 29",
+      "location": "Main terminal, second floor, between Gates 28 and 29",
+      "hours": [
+        "Daily 04:00 – 21:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "EWR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Maple Leaf Lounge (inside the United Club)",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Terminal A, United Club near Gate A27, 2nd floor",
+      "location": "Terminal A, United Club near Gate A27, 2nd floor",
+      "hours": [
+        "Daily 05:00 – 21:15"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [
+        "Air Canada shares the United Club here, with its usual Maple Leaf Lounge access rules."
+      ],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YVR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café — Domestic (near Gate C50)",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic terminal, near Gate C50",
+      "location": "Domestic terminal, near Gate C50",
+      "hours": [
+        "Daily 05:00 – 00:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
+    },
+    {
+      "airportCode": "YVR",
+      "provider": "Air Canada Maple Leaf Lounge",
+      "name": "Air Canada Café — Domestic, Petit Café (Gates C46/C47)",
+      "officialURL": "https://www.aircanada.com/ca/en/aco/home/fly/premium-services/maple-leaf-lounges.html",
+      "description": "",
+      "terminal": "Domestic terminal, across from the food court between Gates C46 and C47",
+      "location": "Domestic terminal, across from the food court between Gates C46 and C47",
+      "hours": [
+        "Daily 05:00 – 22:00"
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Complimentary snacks",
+        "Beverages",
+        "Power outlets",
+        "Quiet areas (where available)",
+        "Work areas (where available)",
+        "Showers (select lounges only)"
+      ],
+      "restrictions": [],
+      "photoURLs": [],
+      "chasePartner": false
     }
   ]
 }

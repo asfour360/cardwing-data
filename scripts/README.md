@@ -10,7 +10,7 @@ python3 scripts/validate.py
 ```
 
 - Needs only Python 3. No packages to install.
-- It looks for the app repo at `../stackjet-app` (next to this repo). Use `--app-repo PATH` if it is somewhere else.
+- It looks for the app repo at `../cardwing-app` (next to this repo). Use `--app-repo PATH` if it is somewhere else.
   Without the app repo it still runs, but skips a few checks (it prints a WARN for each one).
 - It compares with `origin/main` for the "pick diff". Use `--base <ref>` to compare with something else.
   Run `git fetch` first so `origin/main` is the version people have now.

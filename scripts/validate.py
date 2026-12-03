@@ -7,7 +7,7 @@ Prints ERROR lines (the app would ignore or drop something, or a Free/Pro rule i
 WARN lines (a person should look). Exits 1 when there is at least one ERROR, else 0.
 
 Python 3 standard library only. The rules mirror the app's Swift code (paths below are in the
-app repo). When the app repo is found (--app-repo, default ../stackjet-app next to this repo),
+app repo). When the app repo is found (--app-repo, default ../cardwing-app next to this repo),
 the lists (enums, URL allowlists, struct fields, built-in tiers) are read from the Swift source
 and the bundled data; otherwise the copies in this file are used and the checks that need
 bundled data are skipped with a WARN.
@@ -1215,6 +1215,44 @@ def check_lounges(data, app, report):
                 report.error(where, f"sourceURL {u!r} is not HTTPS; the app skips this rating")
             elif url_problem(u, "loungeLink"):
                 report.warn(where, f"sourceURL {u!r}: {url_problem(u, 'loungeLink')}")
+    # 1.6 `addSince16` (1.5 ignores it): the app skips a bad row on its own, so each is an ERROR here.
+    rows16 = data.get("addSince16", [])
+    if not isinstance(rows16, list):
+        report.error(f"{W} addSince16", "must be a list; 1.6 uses its built-in Air Canada rows instead")
+        rows16 = []
+    seen16 = set()
+    for i, e in enumerate(rows16):
+        where = f"{W} addSince16[{i}] ({e.get('airportCode') if isinstance(e, dict) else ''} {e.get('name') if isinstance(e, dict) else ''})"
+        skip = "; 1.6 skips this row"
+        for pr in check_struct(e, "LoungeCatalogEntry", "entry"):
+            report.error(where, pr + skip)
+        if not isinstance(e, dict):
+            continue
+        code, name = e.get("airportCode"), e.get("name")
+        if not isinstance(code, str) or not airport_re.fullmatch(code):
+            report.error(where, f"airport code {code!r} is not 3 upper-case letters" + skip)
+        if blank(name):
+            report.error(where, "empty name" + skip)
+        u = e.get("officialURL")
+        if not isinstance(u, str) or urlsplit(u).scheme != "https" or not urlsplit(u).hostname:
+            report.error(where, f"link {u!r} is not HTTPS" + skip)
+        elif url_problem(u, "loungeLink"):
+            report.error(where, f"link {u!r}: {url_problem(u, 'loungeLink')}; the app swaps in the network's page")
+        for j, ph in enumerate(e.get("photoURLs") or []):
+            if not isinstance(ph, str) or url_problem(ph, "loungePhoto"):
+                report.error(f"{where}.photoURLs[{j}]", f"photo {ph!r} not allowed; the app drops it")
+        if "chasePartner" in e and not isinstance(e["chasePartner"], bool):
+            report.error(where, "chasePartner must be true or false; the app reads it as true")
+        hours(e.get("hours"), where)
+        if isinstance(code, str) and isinstance(name, str):
+            # Same match as the app's nameKey: case, spacing, dashes and a trailing airport code don't count.
+            k = re.sub(r"\s+", " ", re.sub(r"[-\u2013\u2014\u00b7|]", " ", name.lower())).strip()
+            if k.endswith(" " + code.lower()):
+                k = k[: -len(code) - 1]
+            key = (code, e.get("provider"), k)
+            if key in seen16:
+                report.error(where, "same airport, network and name as an earlier row; the app keeps only the first")
+            seen16.add(key)
     if app.lounge_airports is None:
         report.warn(W, "app repo not found: airport codes checked for format only")
     elif unknown_airports:
@@ -2154,14 +2192,14 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Validate the Cardwing data files before a push.")
     ap.add_argument("--data-dir", default=os.path.dirname(here), help="data repo folder (default: this repo)")
     ap.add_argument("--app-repo", default=None,
-                    help="app repo folder (default: ../stackjet-app next to the data repo; skipped with a WARN if missing)")
+                    help="app repo folder (default: ../cardwing-app next to the data repo; skipped with a WARN if missing)")
     ap.add_argument("--base", default="origin/main", help="git ref to compare with for the pick diff (default origin/main)")
     ap.add_argument("--quiet", action="store_true", help="hide INFO lines")
     args = ap.parse_args(argv)
 
     report = Report()
     data_dir = os.path.abspath(args.data_dir)
-    app_path = args.app_repo or os.path.join(os.path.dirname(data_dir), "stackjet-app")
+    app_path = args.app_repo or os.path.join(os.path.dirname(data_dir), "cardwing-app")
     app = AppRepo(os.path.abspath(app_path), report)
     if not app.ok:
         report.warn("app repo", f"not found at {app_path}: running every check that does not need it "
