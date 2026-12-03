@@ -1554,6 +1554,10 @@ def check_app(data, app, report):
                     continue
                 if not isinstance(u, str) or not u.startswith("https://") or "wikipedia" in u.lower():
                     return False
+                # The app fills only these; any other {...} drops the link (1.6: {number}, {yyyymmdd} added).
+                rest = re.sub(r"\{(flight|number|date|yyyymmdd)\}", "", u)
+                if "{" in rest or "}" in rest:
+                    return False
                 if google and (not u.startswith(("https://google.com/", "https://www.google.com/", "https://www.google.ca/")) or "{flight}" not in u):
                     return False
             return True
@@ -1564,7 +1568,7 @@ def check_app(data, app, report):
         al = fs.get("airlines", {})
         for k, v in (al.items() if isinstance(al, dict) else []):
             if not airline_code(k) or not link_ok(v, False):
-                section_error("flightStatus", f"flightStatus.airlines.{k}", "airline code -> { url (https), urlFR? }")
+                section_error("flightStatus", f"flightStatus.airlines.{k}", "airline code -> { url (https), urlFR? }; placeholders {flight} {number} {date} {yyyymmdd} only")
 
     for i, s in enumerate(typed("pointsGuySources", list) or []):
         if not isinstance(s, dict) or any(blank(s.get(f)) for f in ("match", "id", "name")):

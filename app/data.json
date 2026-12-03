@@ -3747,33 +3747,22 @@
       "urlFR": "https://www.google.com/search?q={flight}+statut+du+vol&hl=fr-CA"
     },
     "airlines": {
-      "AA": {
-        "url": "https://www.aa.com/travelInformation/flights/status"
-      },
       "AC": {
-        "url": "https://www.aircanada.com/flifo"
+        "url": "https://www.aircanada.com/flifo/search?f={number}&t={yyyymmdd}&c=AC&l=en",
+        "urlFR": "https://www.aircanada.com/flifo/search?f={number}&t={yyyymmdd}&c=AC&l=fr"
       },
       "AS": {
-        "url": "https://www.alaskaair.com/flightstatus"
+        "url": "https://www.alaskaair.com/status/{number}/{date}"
       },
       "CX": {
-        "url": "https://www.cathaypacific.com/cx/en_US/prepare-trip/flight-status.html"
+        "url": "https://www.cathaypacific.com/cx/en_CA/prepare-trip/flight-status.html?carrierCode=CX&flightNumber={number}&departDate={date}",
+        "urlFR": "https://www.cathaypacific.com/cx/fr_CA/prepare-trip/flight-status.html?carrierCode=CX&flightNumber={number}&departDate={date}"
       },
       "DL": {
-        "url": "https://www.delta.com/flightstatus/search"
-      },
-      "PD": {
-        "url": "https://www.flyporter.com/en-ca/manage-flights/flight-status"
-      },
-      "UA": {
-        "url": "https://www.united.com/en/us/flightstatus"
+        "url": "https://www.delta.com/flightstatus/1/{number}/{date}/w"
       },
       "WN": {
-        "url": "https://www.southwest.com/air/flight-status/"
-      },
-      "WS": {
-        "url": "https://www.westjet.com/en-ca/flights/status",
-        "urlFR": "https://www.westjet.com/fr-ca/flights/status"
+        "url": "https://www.southwest.com/air/flight-status/results?departureDate={date}&flightNumber={number}"
       }
     }
   }
