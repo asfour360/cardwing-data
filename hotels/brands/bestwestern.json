@@ -1,0 +1,67 @@
+{
+  "id": "bestwestern",
+  "name": "Best Western Rewards",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.bestwestern.com/en_US/hotels/brands.html"
+  ],
+  "brands": [
+    {
+      "name": "WorldHotels Collection"
+    },
+    {
+      "name": "Backdrop"
+    },
+    {
+      "name": "Aiden"
+    },
+    {
+      "name": "Best Western Premier"
+    },
+    {
+      "name": "BW Premier Collection"
+    },
+    {
+      "name": "Best Western Plus"
+    },
+    {
+      "name": "Best Western"
+    },
+    {
+      "name": "Best Western Signature Collection"
+    },
+    {
+      "name": "Glo"
+    },
+    {
+      "name": "Executive Residency"
+    },
+    {
+      "name": "SureStay Master"
+    },
+    {
+      "name": "WorldHotels Luxury"
+    },
+    {
+      "name": "WorldHotels Elite"
+    },
+    {
+      "name": "WorldHotels Crafted"
+    },
+    {
+      "name": "WorldHotels Distinctive"
+    },
+    {
+      "name": "SureStay Hotels"
+    },
+    {
+      "name": "SureStay Collection"
+    },
+    {
+      "name": "SureStay Studio"
+    },
+    {
+      "name": "Best Western Hotels & Resorts"
+    }
+  ]
+}

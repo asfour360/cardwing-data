@@ -1,0 +1,82 @@
+{
+  "id": "wyndham",
+  "name": "Wyndham Rewards",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.wyndhamhotels.com/en-ca/wyndham-rewards/our-brands"
+  ],
+  "brands": [
+    {
+      "name": "Registry Collection Hotels",
+      "match": [
+        "Registry Collection"
+      ]
+    },
+    {
+      "name": "Wyndham Grand"
+    },
+    {
+      "name": "Dolce Hotels & Resorts"
+    },
+    {
+      "name": "Esplendor"
+    },
+    {
+      "name": "Dazzler"
+    },
+    {
+      "name": "Vienna House"
+    },
+    {
+      "name": "TRYP"
+    },
+    {
+      "name": "Trademark Collection"
+    },
+    {
+      "name": "Wyndham Alltra"
+    },
+    {
+      "name": "Wyndham Garden"
+    },
+    {
+      "name": "La Quinta"
+    },
+    {
+      "name": "Wingate"
+    },
+    {
+      "name": "Hawthorn Extended Stay"
+    },
+    {
+      "name": "WaterWalk Extended Stay"
+    },
+    {
+      "name": "AmericInn"
+    },
+    {
+      "name": "Baymont"
+    },
+    {
+      "name": "Ramada"
+    },
+    {
+      "name": "Ramada Encore"
+    },
+    {
+      "name": "Microtel"
+    },
+    {
+      "name": "Days Inn"
+    },
+    {
+      "name": "Super 8"
+    },
+    {
+      "name": "Howard Johnson"
+    },
+    {
+      "name": "Travelodge"
+    }
+  ]
+}

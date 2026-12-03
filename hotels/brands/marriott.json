@@ -1,0 +1,152 @@
+{
+  "id": "marriott",
+  "name": "Marriott Bonvoy",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.marriott.com/marriott-brands.mi"
+  ],
+  "brands": [
+    {
+      "name": "The Ritz-Carlton"
+    },
+    {
+      "name": "St. Regis"
+    },
+    {
+      "name": "JW Marriott"
+    },
+    {
+      "name": "The Luxury Collection"
+    },
+    {
+      "name": "EDITION"
+    },
+    {
+      "name": "W Hotels"
+    },
+    {
+      "name": "Lefay"
+    },
+    {
+      "name": "Marriott Hotels"
+    },
+    {
+      "name": "Sheraton"
+    },
+    {
+      "name": "The Marriott Vacation Clubs"
+    },
+    {
+      "name": "Delta Hotels by Marriott",
+      "match": [
+        "Delta Hotels"
+      ]
+    },
+    {
+      "name": "Westin"
+    },
+    {
+      "name": "Le Méridien"
+    },
+    {
+      "name": "Renaissance Hotels",
+      "match": [
+        "Renaissance"
+      ]
+    },
+    {
+      "name": "Gaylord Hotels",
+      "match": [
+        "Gaylord"
+      ]
+    },
+    {
+      "name": "Courtyard"
+    },
+    {
+      "name": "Four Points"
+    },
+    {
+      "name": "SpringHill Suites"
+    },
+    {
+      "name": "Fairfield by Marriott",
+      "match": [
+        "Fairfield Inn",
+        "Fairfield by Marriott"
+      ]
+    },
+    {
+      "name": "AC Hotels"
+    },
+    {
+      "name": "citizenM"
+    },
+    {
+      "name": "Aloft Hotels",
+      "match": [
+        "Aloft"
+      ]
+    },
+    {
+      "name": "Moxy Hotels",
+      "match": [
+        "Moxy"
+      ]
+    },
+    {
+      "name": "Protea Hotels",
+      "match": [
+        "Protea"
+      ]
+    },
+    {
+      "name": "City Express"
+    },
+    {
+      "name": "Four Points Flex by Sheraton"
+    },
+    {
+      "name": "Series by Marriott"
+    },
+    {
+      "name": "Residence Inn"
+    },
+    {
+      "name": "TownePlace Suites"
+    },
+    {
+      "name": "Element Hotels",
+      "match": [
+        "Element"
+      ]
+    },
+    {
+      "name": "StudioRes"
+    },
+    {
+      "name": "Homes & Villas by Marriott Bonvoy"
+    },
+    {
+      "name": "Apartments by Marriott Bonvoy"
+    },
+    {
+      "name": "Marriott Executive Apartments"
+    },
+    {
+      "name": "Autograph Collection"
+    },
+    {
+      "name": "Design Hotels"
+    },
+    {
+      "name": "Tribute Portfolio"
+    },
+    {
+      "name": "MGM Collection with Marriott Bonvoy"
+    },
+    {
+      "name": "Outdoor Collection by Marriott Bonvoy"
+    }
+  ]
+}

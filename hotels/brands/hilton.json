@@ -1,0 +1,128 @@
+{
+  "id": "hilton",
+  "name": "Hilton Honors",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.hilton.com/en/brands/"
+  ],
+  "brands": [
+    {
+      "name": "Waldorf Astoria Hotels & Resorts",
+      "match": [
+        "Waldorf Astoria"
+      ]
+    },
+    {
+      "name": "LXR Hotels & Resorts"
+    },
+    {
+      "name": "Conrad Hotels & Resorts",
+      "match": [
+        "Conrad"
+      ]
+    },
+    {
+      "name": "Signia Hilton"
+    },
+    {
+      "name": "NoMad"
+    },
+    {
+      "name": "Canopy Hotels",
+      "match": [
+        "Canopy by Hilton"
+      ]
+    },
+    {
+      "name": "Graduate by Hilton"
+    },
+    {
+      "name": "Tempo by Hilton"
+    },
+    {
+      "name": "Motto by Hilton"
+    },
+    {
+      "name": "Undergraduate by Hilton"
+    },
+    {
+      "name": "Hilton Hotels & Resorts"
+    },
+    {
+      "name": "DoubleTree by Hilton",
+      "match": [
+        "DoubleTree"
+      ]
+    },
+    {
+      "name": "Curio Collection by Hilton",
+      "match": [
+        "Curio Collection"
+      ]
+    },
+    {
+      "name": "Tapestry Collection by Hilton",
+      "match": [
+        "Tapestry Collection"
+      ]
+    },
+    {
+      "name": "Outset Collection by Hilton"
+    },
+    {
+      "name": "Apartment Collection by Hilton"
+    },
+    {
+      "name": "Embassy Suites by Hilton",
+      "match": [
+        "Embassy Suites"
+      ]
+    },
+    {
+      "name": "Homewood Suites by Hilton",
+      "match": [
+        "Homewood Suites"
+      ]
+    },
+    {
+      "name": "Home2 Suites by Hilton",
+      "match": [
+        "Home2 Suites"
+      ]
+    },
+    {
+      "name": "LivSmart Studios by Hilton",
+      "match": [
+        "LivSmart"
+      ]
+    },
+    {
+      "name": "Hilton Garden Inn"
+    },
+    {
+      "name": "Hampton by Hilton",
+      "match": [
+        "Hampton Inn",
+        "Hampton by Hilton"
+      ]
+    },
+    {
+      "name": "Tru by Hilton"
+    },
+    {
+      "name": "Spark by Hilton"
+    },
+    {
+      "name": "YOTEL"
+    },
+    {
+      "name": "Hilton Grand Vacations"
+    },
+    {
+      "name": "Small Luxury Hotels of the World"
+    },
+    {
+      "name": "AutoCamp"
+    }
+  ]
+}

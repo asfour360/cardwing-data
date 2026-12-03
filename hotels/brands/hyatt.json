@@ -1,0 +1,124 @@
+{
+  "id": "hyatt",
+  "name": "World of Hyatt",
+  "updated": "2026-12-03",
+  "source": [
+    "https://newsroom.hyatt.com/2025-01-27-Hyatt-Evolves-Brand-Portfolios,-Continues-Growth-Momentum-with-Record-Pipeline-of-Approximately-138,000-Rooms"
+  ],
+  "brands": [
+    {
+      "name": "Park Hyatt"
+    },
+    {
+      "name": "Alila"
+    },
+    {
+      "name": "Miraval"
+    },
+    {
+      "name": "Impression by Secrets"
+    },
+    {
+      "name": "The Unbound Collection by Hyatt",
+      "match": [
+        "Unbound Collection"
+      ]
+    },
+    {
+      "name": "Andaz"
+    },
+    {
+      "name": "Thompson Hotels"
+    },
+    {
+      "name": "The Standard"
+    },
+    {
+      "name": "Dream Hotels"
+    },
+    {
+      "name": "The StandardX"
+    },
+    {
+      "name": "Breathless Resorts & Spas"
+    },
+    {
+      "name": "JdV by Hyatt"
+    },
+    {
+      "name": "Bunkhouse Hotels",
+      "match": [
+        "Bunkhouse"
+      ]
+    },
+    {
+      "name": "Me and All Hotels"
+    },
+    {
+      "name": "Zoëtry Wellness & Spa Resorts",
+      "match": [
+        "Zoëtry"
+      ]
+    },
+    {
+      "name": "Hyatt Ziva"
+    },
+    {
+      "name": "Hyatt Zilara"
+    },
+    {
+      "name": "Secrets Resorts & Spas"
+    },
+    {
+      "name": "Dreams Resorts & Spas"
+    },
+    {
+      "name": "Hyatt Vivid Hotels & Resorts",
+      "match": [
+        "Hyatt Vivid"
+      ]
+    },
+    {
+      "name": "Sunscape Resorts & Spas",
+      "match": [
+        "Sunscape"
+      ]
+    },
+    {
+      "name": "Alua Hotels & Resorts",
+      "match": [
+        "Alua"
+      ]
+    },
+    {
+      "name": "Grand Hyatt"
+    },
+    {
+      "name": "Hyatt Regency"
+    },
+    {
+      "name": "Destination by Hyatt"
+    },
+    {
+      "name": "Hyatt Centric"
+    },
+    {
+      "name": "Hyatt Vacation Club"
+    },
+    {
+      "name": "Caption by Hyatt"
+    },
+    {
+      "name": "Hyatt Place"
+    },
+    {
+      "name": "Hyatt House"
+    },
+    {
+      "name": "Hyatt Studios"
+    },
+    {
+      "name": "UrCove"
+    }
+  ]
+}

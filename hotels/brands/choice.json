@@ -1,0 +1,90 @@
+{
+  "id": "choice",
+  "name": "Choice Privileges",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.choicehotels.com/brands"
+  ],
+  "brands": [
+    {
+      "name": "Cambria Hotels",
+      "match": [
+        "Cambria"
+      ]
+    },
+    {
+      "name": "Ascend Collection"
+    },
+    {
+      "name": "Comfort",
+      "match": [
+        "Comfort Inn",
+        "Comfort Suites"
+      ]
+    },
+    {
+      "name": "Quality Inn"
+    },
+    {
+      "name": "Sleep Inn"
+    },
+    {
+      "name": "Clarion"
+    },
+    {
+      "name": "Clarion Pointe"
+    },
+    {
+      "name": "Radisson Inn & Suites"
+    },
+    {
+      "name": "Everhome Suites"
+    },
+    {
+      "name": "WoodSpring Suites"
+    },
+    {
+      "name": "MainStay Suites"
+    },
+    {
+      "name": "Suburban Studios"
+    },
+    {
+      "name": "Econo Lodge"
+    },
+    {
+      "name": "Rodeway Inn"
+    },
+    {
+      "name": "Radisson Blu"
+    },
+    {
+      "name": "Radisson"
+    },
+    {
+      "name": "Radisson RED"
+    },
+    {
+      "name": "Radisson Collection"
+    },
+    {
+      "name": "Radisson Individuals"
+    },
+    {
+      "name": "Park Plaza"
+    },
+    {
+      "name": "Country Inn and Suites by Radisson",
+      "match": [
+        "Country Inn & Suites",
+        "Country Inn and Suites"
+      ]
+    },
+    {
+      "name": "Park Inn by Radisson",
+      "match": [
+        "Park Inn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "accor",
+  "name": "ALL Accor",
+  "updated": "2026-12-03",
+  "source": [
+    "https://all.accor.com/a/en/brands.html"
+  ],
+  "brands": [
+    {
+      "name": "21C"
+    },
+    {
+      "name": "25hours"
+    },
+    {
+      "name": "Delano"
+    },
+    {
+      "name": "Mama Shelter"
+    },
+    {
+      "name": "Mondrian"
+    },
+    {
+      "name": "SLS"
+    },
+    {
+      "name": "The Hoxton"
+    },
+    {
+      "name": "Morgans Originals"
+    },
+    {
+      "name": "Paris Society Collection"
+    },
+    {
+      "name": "Our Habitas"
+    },
+    {
+      "name": "Cassia"
+    },
+    {
+      "name": "Dhawa"
+    },
+    {
+      "name": "Homm"
+    },
+    {
+      "name": "Mantra"
+    },
+    {
+      "name": "Mercure"
+    },
+    {
+      "name": "Novotel"
+    },
+    {
+      "name": "TRIBE"
+    },
+    {
+      "name": "Handwritten Collection"
+    },
+    {
+      "name": "Adagio"
+    },
+    {
+      "name": "Folio"
+    },
+    {
+      "name": "GREET"
+    },
+    {
+      "name": "ibis"
+    },
+    {
+      "name": "ibis Budget"
+    },
+    {
+      "name": "ibis Styles"
+    },
+    {
+      "name": "JO&JOE"
+    },
+    {
+      "name": "HotelF1"
+    },
+    {
+      "name": "Adagio access"
+    },
+    {
+      "name": "BreakFree"
+    },
+    {
+      "name": "Angsana"
+    },
+    {
+      "name": "Garrya"
+    },
+    {
+      "name": "Mantis"
+    },
+    {
+      "name": "Mövenpick"
+    },
+    {
+      "name": "Peppers"
+    },
+    {
+      "name": "Pullman Hotels & Resorts",
+      "match": [
+        "Pullman"
+      ]
+    },
+    {
+      "name": "Sebel"
+    },
+    {
+      "name": "Swissôtel"
+    },
+    {
+      "name": "Thalassa"
+    },
+    {
+      "name": "Art Series"
+    },
+    {
+      "name": "Adagio Premium"
+    },
+    {
+      "name": "Grand Mercure"
+    },
+    {
+      "name": "Banyan Tree"
+    },
+    {
+      "name": "Emblems"
+    },
+    {
+      "name": "Fairmont"
+    },
+    {
+      "name": "MGallery Collection",
+      "match": [
+        "MGallery"
+      ]
+    },
+    {
+      "name": "Onefinestay"
+    },
+    {
+      "name": "Orient Express"
+    },
+    {
+      "name": "Raffles"
+    },
+    {
+      "name": "Rixos hotels",
+      "match": [
+        "Rixos"
+      ]
+    },
+    {
+      "name": "Sofitel"
+    },
+    {
+      "name": "Sofitel Legend"
+    },
+    {
+      "name": "The Purist"
+    },
+    {
+      "name": "Faena"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "radisson",
+  "name": "Radisson Rewards",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.radissonhotels.com/en-us/brand"
+  ],
+  "brands": [
+    {
+      "name": "art'otel"
+    },
+    {
+      "name": "Prize by Radisson"
+    },
+    {
+      "name": "Jin Jiang"
+    },
+    {
+      "name": "Kunlun"
+    },
+    {
+      "name": "Golden Tulip"
+    }
+  ]
+}

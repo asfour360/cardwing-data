@@ -1,0 +1,85 @@
+{
+  "id": "ihg",
+  "name": "IHG One Rewards",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.ihg.com/content/us/en/about/brands"
+  ],
+  "brands": [
+    {
+      "name": "Six Senses"
+    },
+    {
+      "name": "Regent"
+    },
+    {
+      "name": "InterContinental Hotels and Resorts",
+      "match": [
+        "InterContinental"
+      ]
+    },
+    {
+      "name": "Vignette Collection"
+    },
+    {
+      "name": "Kimpton"
+    },
+    {
+      "name": "Hotel Indigo"
+    },
+    {
+      "name": "voco"
+    },
+    {
+      "name": "Crowne Plaza"
+    },
+    {
+      "name": "Ruby"
+    },
+    {
+      "name": "EVEN Hotels"
+    },
+    {
+      "name": "Hualuxe Hotels & Resorts",
+      "match": [
+        "Hualuxe"
+      ]
+    },
+    {
+      "name": "Holiday Inn"
+    },
+    {
+      "name": "Holiday Inn Resort"
+    },
+    {
+      "name": "Holiday Inn Express"
+    },
+    {
+      "name": "Holiday Inn - the niu"
+    },
+    {
+      "name": "Garner"
+    },
+    {
+      "name": "avid hotels"
+    },
+    {
+      "name": "Atwell Suites"
+    },
+    {
+      "name": "Staybridge Suites"
+    },
+    {
+      "name": "Holiday Inn Club Vacations"
+    },
+    {
+      "name": "Candlewood Suites"
+    },
+    {
+      "name": "Iberostar Beachfront Resorts"
+    },
+    {
+      "name": "Noted Collection"
+    }
+  ]
+}

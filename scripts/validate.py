@@ -30,6 +30,7 @@ FILES = {
     "waits": "app/security-waits.json",      # app 1.6+: security wait times (older builds never read it)
     "typical": "app/security-typical.json",  # app 1.6+: typical security waits
     "levels": "app/security-levels.json",    # app 1.6+: "Usually busy" levels (TSA throughput, US)
+    "hotelbrands": "hotels/brands.json",     # app 1.6+: hotel brands (built by scripts/build_hotel_brands.py)
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
@@ -37,12 +38,14 @@ FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift
     "status": "cardwing-status-benefits",      # StatusBenefits.swift
     "app": "cardwing-app-data",                # RemoteAppData.swift
     "waits": "cardwing-security-waits",        # SecurityWaitConfig.swift
+    "hotelbrands": "cardwing-hotel-brands",    # TripBookings.swift (HotelBrands)
     "typical": "cardwing-security-typical",    # SecurityWaitConfig.swift (SecurityTypicalTable)
     "levels": "cardwing-security-levels",      # SecurityLevels.swift (SecurityLevelTable)
 }
 MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
              "waits": 200_000, "typical": 200_000,  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
-             "levels": 300_000}                     # SecurityLevelTable.maxBytes
+             "levels": 300_000,                    # SecurityLevelTable.maxBytes
+             "hotelbrands": 500_000}               # HotelBrands.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 
 # ---------------------------------------------------------------------------------------------
@@ -2188,6 +2191,67 @@ def pick_diff(cur, base, base_ref, report):
 
 
 # ---------------------------------------------------------------------------------------------
+# Hotel brands (hotels/brands.json, from hotels/brands/<id>.json)
+# ---------------------------------------------------------------------------------------------
+
+def check_hotel_brands(data, data_dir, app, report):
+    W = FILES["hotelbrands"]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    sys.dont_write_bytecode = True
+    import build_hotel_brands
+    try:
+        expected = build_hotel_brands.combined(data_dir)
+    except (ValueError, KeyError, OSError) as e:
+        report.error(W, f"hotels/brands/*.json can't be read: {e}")
+        return
+    if data != expected:
+        report.error(W, "does not match hotels/brands/*.json: run python3 scripts/build_hotel_brands.py")
+    hotel_ids = None
+    if app.ok and isinstance(app.catalog, dict):
+        hotel_ids = {p.get("id") for p in app.catalog.get("programs", []) if isinstance(p, dict) and p.get("kind") == "hotel"}
+    seen = {}
+    for prog in data.get("programs", []) if isinstance(data.get("programs"), list) else []:
+        pid = prog.get("id") if isinstance(prog, dict) else None
+        where = f"{W} {pid!r}"
+        if hotel_ids is not None and pid not in hotel_ids:
+            report.error(where, "not a hotel program id in the app's catalog")
+        src = os.path.join(data_dir, "hotels", "brands", f"{pid}.json")
+        try:
+            with open(src, encoding="utf-8") as f:
+                urls = json.load(f).get("source") or []
+        except (OSError, ValueError):
+            urls = []
+        if prog.get("brands") and not urls:
+            report.error(where, "brands without `source` URLs (official brand pages only)")
+        for u in urls:
+            if not isinstance(u, str) or not u.startswith("https://") or "wikipedia.org" in u:
+                report.error(where, f"source {u!r}: must be an official https page, never Wikipedia")
+        for b in prog.get("brands", []):
+            name = b.get("name") if isinstance(b, dict) else None
+            if not isinstance(name, str) or not norm_words(name):
+                report.error(where, f"brand without a name: {b!r}")
+                continue
+            match = b.get("match")
+            if match is not None and (not isinstance(match, list) or not match
+                                      or not all(isinstance(m, str) and norm_words(m) for m in match)):
+                report.error(where, f"brand {name!r}: `match` must be a list of non-empty strings")
+                match = None
+            for text in (match or [name]) + ([name] if match else []):
+                key = norm_words(text)
+                if key in seen and seen[key] != pid:
+                    report.error(where, f"{text!r} (brand {name!r}) is also under {seen[key]!r}: a brand belongs to one program")
+                seen[key] = pid
+            site = b.get("website")
+            if site is not None and (not isinstance(site, str) or not site.startswith("https://")):
+                report.error(where, f"brand {name!r}: website must be https")
+    if hotel_ids is not None:
+        missing = sorted(hotel_ids - {p.get("id") for p in data.get("programs", []) if isinstance(p, dict)})
+        if missing:
+            report.warn(W, f"no brands file for hotel program(s): {', '.join(missing)}")
+    report.info(W, f"{sum(len(p.get('brands', [])) for p in data.get('programs', []))} brand(s) in {len(data.get('programs', []))} program(s)")
+
+
+# ---------------------------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------------------------
 
@@ -2271,6 +2335,8 @@ def main(argv=None):
         check_security_typical(files["typical"], files.get("waits"), report)
     if "levels" in files:
         check_security_levels(files["levels"], report)
+    if "hotelbrands" in files:
+        check_hotel_brands(files["hotelbrands"], data_dir, app, report)
 
     for line in report.errors:
         print(line)

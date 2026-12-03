@@ -1,0 +1,16 @@
+{
+  "id": "omni",
+  "name": "Omni Select Guest",
+  "updated": "2026-12-03",
+  "source": [
+    "https://www.omnihotels.com/"
+  ],
+  "brands": [
+    {
+      "name": "Omni Hotels & Resorts",
+      "match": [
+        "Omni"
+      ]
+    }
+  ]
+}
