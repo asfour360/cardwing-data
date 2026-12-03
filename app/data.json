@@ -1,8 +1,8 @@
 {
   "format": "cardwing-app-data",
   "version": 1,
-  "updated": "2026-12-01",
-  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01).",
+  "updated": "2026-12-03",
+  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01). airlineTerminals (app 1.6+ security card, checkpointTerminals only, so 1.5 and Trips lounge lists are unchanged): rows added for YYZ and JFK (the rest of each airport's airline list), SFO (Airlines at SFO, flysfo.com, now readable: every airline on it), MSP Terminal 1 (Denver Air Connection, Discover), LAS, RDU, STL and CVG (one terminal, \"*\" row), from each airport's own airline page; only airports whose security data names terminals need rows. FLL, LAX, ONT and OAK left out: their airline pages could not be read or do not give terminals (2026-12-03).",
   "transferPartners": {
     "citi-us": [
       {
@@ -1530,6 +1530,428 @@
       ],
       "note": "MSP airline list, Terminal 2 tab (checked 2026-11-28, re-checked 2026-11-30): Frontier, Icelandair, Southwest and Sun Country in Terminal 2 (Concourse H). The page's meta description also names Allegiant, Condor and JetBlue for Terminal 2; its body does not, so they are left out.",
       "url": "https://www.mspairport.com/flights-and-airlines?term_node_tid_depth=61"
+    },
+    {
+      "airport": "YYZ",
+      "airlines": [
+        "CA",
+        "AI",
+        "4N",
+        "AV",
+        "CM",
+        "MS",
+        "EK",
+        "ET",
+        "EY",
+        "BR",
+        "AZ",
+        "LO",
+        "LH",
+        "AT",
+        "LX",
+        "TP",
+        "TK"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "Toronto Pearson airline list (checked 2026-12-03): these airlines in Terminal 1 (the page's IATA codes). Security card only (checkpointTerminals).",
+      "url": "https://www.torontopearson.com/en/airlines"
+    },
+    {
+      "airport": "YYZ",
+      "airlines": [
+        "EI",
+        "AM",
+        "JU",
+        "TS",
+        "DM",
+        "S4",
+        "2T",
+        "BG",
+        "BA",
+        "BW",
+        "CX",
+        "MU",
+        "CZ",
+        "DE",
+        "AY",
+        "F8",
+        "HU",
+        "IB",
+        "FI",
+        "KE",
+        "PK",
+        "PR",
+        "PD",
+        "QR",
+        "RJ",
+        "SV",
+        "SK",
+        "SY",
+        "VS"
+      ],
+      "checkpointTerminals": [
+        "Terminal 3"
+      ],
+      "note": "Toronto Pearson airline list (checked 2026-12-03): these airlines in Terminal 3 (the page's IATA codes). Security card only (checkpointTerminals).",
+      "url": "https://www.torontopearson.com/en/airlines"
+    },
+    {
+      "airport": "JFK",
+      "airlines": [
+        "CA",
+        "NZ",
+        "JU",
+        "OZ",
+        "OS",
+        "SN",
+        "MU",
+        "MS",
+        "BR",
+        "GF",
+        "H4",
+        "AZ",
+        "LO",
+        "LH",
+        "NO",
+        "PR",
+        "AT",
+        "S4",
+        "SK",
+        "SV",
+        "LX",
+        "TP",
+        "TK",
+        "VB"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "JFK airline list (checked 2026-12-03): these airlines in Terminal 1 (the page's IATA codes). Security card only (checkpointTerminals).",
+      "url": "https://www.jfkairport.com/flights/airlines"
+    },
+    {
+      "airport": "JFK",
+      "airlines": [
+        "AM",
+        "UX",
+        "IZ",
+        "AV",
+        "BW",
+        "CI",
+        "CM",
+        "LY",
+        "EK",
+        "EY",
+        "KQ",
+        "LA",
+        "SQ",
+        "S6",
+        "HY",
+        "WL",
+        "MF"
+      ],
+      "checkpointTerminals": [
+        "Terminal 4"
+      ],
+      "note": "JFK airline list (checked 2026-12-03): these airlines in Terminal 4 (the page's IATA codes). Security card only (checkpointTerminals).",
+      "url": "https://www.jfkairport.com/flights/airlines"
+    },
+    {
+      "airport": "JFK",
+      "airlines": [
+        "9K",
+        "SY"
+      ],
+      "checkpointTerminals": [
+        "Terminal 5"
+      ],
+      "note": "JFK airline list (checked 2026-12-03): Cape Air and Sun Country in Terminal 5. Security card only (checkpointTerminals).",
+      "url": "https://www.jfkairport.com/flights/airlines"
+    },
+    {
+      "airport": "JFK",
+      "airlines": [
+        "EI",
+        "NH",
+        "DE",
+        "ET",
+        "FI"
+      ],
+      "checkpointTerminals": [
+        "Terminal 6"
+      ],
+      "note": "JFK airline list (checked 2026-12-03): Aer Lingus, ANA, Condor, Ethiopian and Icelandair in Terminal 6 (the TSA levels table has no Terminal 6 checkpoint yet, so no card for now). Security card only (checkpointTerminals).",
+      "url": "https://www.jfkairport.com/flights/airlines"
+    },
+    {
+      "airport": "JFK",
+      "airlines": [
+        "CX",
+        "CZ",
+        "AY",
+        "G3",
+        "HA",
+        "IB",
+        "6H",
+        "LL",
+        "QR",
+        "RJ"
+      ],
+      "checkpointTerminals": [
+        "Terminal 8"
+      ],
+      "note": "JFK airline list (checked 2026-12-03): these airlines in Terminal 8 (the page's IATA codes). Security card only (checkpointTerminals).",
+      "url": "https://www.jfkairport.com/flights/airlines"
+    },
+    {
+      "airport": "SFO",
+      "airlines": [
+        "EI",
+        "AS",
+        "HA",
+        "AA",
+        "F9",
+        "B6",
+        "SY"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "Airlines at SFO (checked 2026-12-03): Aer Lingus, Alaska & Hawaiian, American, Frontier, JetBlue and Sun Country in Harvey Milk Terminal 1. Security card only (checkpointTerminals).",
+      "url": "https://www.flysfo.com/passengers/flight-info/airlines-sfo"
+    },
+    {
+      "airport": "SFO",
+      "airlines": [
+        "AC",
+        "MX",
+        "WN",
+        "WS"
+      ],
+      "checkpointTerminals": [
+        "Terminal 2"
+      ],
+      "note": "Airlines at SFO (checked 2026-12-03): Air Canada, Breeze, Southwest and WestJet in Terminal 2. Security card only (checkpointTerminals).",
+      "url": "https://www.flysfo.com/passengers/flight-info/airlines-sfo"
+    },
+    {
+      "airport": "SFO",
+      "airlines": [
+        "UA"
+      ],
+      "checkpointTerminals": [
+        "Terminal 2",
+        "Terminal 3",
+        "International Terminal G"
+      ],
+      "note": "Airlines at SFO (checked 2026-12-03): United domestic flights in Terminals 2 and 3, international in Dianne Feinstein International Terminal G (several terminals: the security card needs the flight's own terminal). Security card only (checkpointTerminals).",
+      "url": "https://www.flysfo.com/passengers/flight-info/airlines-sfo"
+    },
+    {
+      "airport": "SFO",
+      "airlines": [
+        "AM",
+        "AF",
+        "AI",
+        "YP",
+        "OZ",
+        "AV",
+        "BA",
+        "CX",
+        "CI",
+        "MU",
+        "CZ",
+        "DE",
+        "CM",
+        "LY",
+        "EK",
+        "BR",
+        "FJ",
+        "F8",
+        "BF",
+        "IB",
+        "AZ",
+        "JL",
+        "KL",
+        "KE",
+        "LO",
+        "PR",
+        "QF",
+        "QR",
+        "SK",
+        "SQ",
+        "JX",
+        "TP",
+        "TK",
+        "VN",
+        "VS",
+        "ZG"
+      ],
+      "checkpointTerminals": [
+        "International Terminal A"
+      ],
+      "note": "Airlines at SFO (checked 2026-12-03): these airlines in Dianne Feinstein International Terminal A. Security card only (checkpointTerminals).",
+      "url": "https://www.flysfo.com/passengers/flight-info/airlines-sfo"
+    },
+    {
+      "airport": "SFO",
+      "airlines": [
+        "CA",
+        "NZ",
+        "NH",
+        "LH",
+        "LX"
+      ],
+      "checkpointTerminals": [
+        "International Terminal G"
+      ],
+      "note": "Airlines at SFO (checked 2026-12-03): Air China, Air New Zealand, ANA, Lufthansa and SWISS in Dianne Feinstein International Terminal G. Security card only (checkpointTerminals).",
+      "url": "https://www.flysfo.com/passengers/flight-info/airlines-sfo"
+    },
+    {
+      "airport": "MSP",
+      "airlines": [
+        "KS",
+        "4Y"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "MSP airline list, Terminal 1 tab (checked 2026-12-03): Denver Air Connection (Concourse B) and Discover Airlines (Concourse G) in Terminal 1. Security card only (checkpointTerminals).",
+      "url": "https://www.mspairport.com/flights-and-airlines"
+    },
+    {
+      "airport": "LAS",
+      "airlines": [
+        "G4",
+        "AA",
+        "DL",
+        "WN",
+        "SY"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "Harry Reid airline list (checked 2026-12-03): Allegiant, American, Delta, Southwest and Sun Country in Terminal 1. Security card only (checkpointTerminals).",
+      "url": "https://www.harryreidairport.com/flights/airlines"
+    },
+    {
+      "airport": "LAS",
+      "airlines": [
+        "EI",
+        "AM",
+        "AC",
+        "AF",
+        "AS",
+        "XP",
+        "AV",
+        "MX",
+        "BA",
+        "DE",
+        "LF",
+        "CM",
+        "4Y",
+        "WK",
+        "F8",
+        "F9",
+        "HA",
+        "B6",
+        "KL",
+        "KE",
+        "PD",
+        "UA",
+        "VS",
+        "VB",
+        "Y4",
+        "WS"
+      ],
+      "checkpointTerminals": [
+        "Terminal 3"
+      ],
+      "note": "Harry Reid airline list (checked 2026-12-03): these airlines in Terminal 3. Security card only (checkpointTerminals).",
+      "url": "https://www.harryreidairport.com/flights/airlines"
+    },
+    {
+      "airport": "RDU",
+      "airlines": [
+        "AS",
+        "XP",
+        "MX",
+        "WN",
+        "SY"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "Airlines Serving RDU (checked 2026-12-03): Alaska, Avelo, Breeze, Southwest and Sun Country in Terminal 1. Security card only (checkpointTerminals).",
+      "url": "https://www.rdu.com/flights/airlines"
+    },
+    {
+      "airport": "RDU",
+      "airlines": [
+        "EI",
+        "AM",
+        "AC",
+        "AF",
+        "AA",
+        "2T",
+        "CM",
+        "DL",
+        "F9",
+        "FI",
+        "B6",
+        "LH",
+        "UA",
+        "Y4"
+      ],
+      "checkpointTerminals": [
+        "Terminal 2"
+      ],
+      "note": "Airlines Serving RDU (checked 2026-12-03): these airlines in Terminal 2. Security card only (checkpointTerminals).",
+      "url": "https://www.rdu.com/flights/airlines"
+    },
+    {
+      "airport": "STL",
+      "airlines": [
+        "AC",
+        "AS",
+        "AA",
+        "DL",
+        "F9",
+        "9X",
+        "UA"
+      ],
+      "checkpointTerminals": [
+        "Terminal 1"
+      ],
+      "note": "STL Our Airlines (checked 2026-12-03): Air Canada, Alaska, American, Delta, Frontier (departures; Terminal 2 only for international arrivals), Southern Airways Express and United gates in Terminal 1. Security card only (checkpointTerminals).",
+      "url": "https://www.flystl.com/flights-airlines/"
+    },
+    {
+      "airport": "STL",
+      "airlines": [
+        "BA",
+        "LH",
+        "WN"
+      ],
+      "checkpointTerminals": [
+        "Terminal 2"
+      ],
+      "note": "STL Our Airlines (checked 2026-12-03): British Airways, Lufthansa and Southwest gates in Terminal 2. Security card only (checkpointTerminals).",
+      "url": "https://www.flystl.com/flights-airlines/"
+    },
+    {
+      "airport": "CVG",
+      "airlines": [
+        "*"
+      ],
+      "checkpointTerminals": [
+        "Terminal 3"
+      ],
+      "note": "CVG Step-by-Step Directions (checked 2026-12-03): all airline check-in is in the one Terminal and every passenger uses its one security checkpoint before the concourse trains; \"Terminal 3\" is how TSA names that checkpoint (T3-MCP) in security-levels.json, the only CVG checkpoint there. Security card only (checkpointTerminals).",
+      "url": "https://www.cvgairport.com/accessibility/step-by-step-directions/"
     }
   ],
   "airsideConnectedAirports": [
