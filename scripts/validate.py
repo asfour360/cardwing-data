@@ -77,7 +77,9 @@ ENUMS = {
         "Air Canada Maple Leaf Lounge", "United Club", "Admirals Club", "Alaska Lounge", "Qantas Club", "ANA Lounges",
     ],
     "Topic": ["earn", "upgrades", "seats", "bags", "lounge", "stay", "partners", "other"],
-    "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages"],
+    "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages", "aiImport"],
+    # Off unless set to true (app 1.6+; 1.5 ignores them).
+    "OptInFeature": ["calendarScan"],
     "CreditUnit": ["esim"],
     # SecurityWaitParsers.swift / SecurityWaits.swift (app 1.6+).
     "SecurityWaitParserKind": ["catsaTable", "sfoTable", "mspBlocks", "dtwJSON", "pdxJSON", "bwiTable",
@@ -1631,8 +1633,11 @@ def check_app(data, app, report):
             section_error("liveLounges", f"liveLounges.{k}", "unknown lounge network or not true/false")
     feats = typed("features", dict) or {}
     for k, v in feats.items():
-        if k not in ENUMS["Feature"]:
-            report.warn(f"{W} features.{k}", f"unknown switch (ignored). Known: {', '.join(ENUMS['Feature'])}")
+        if k in ENUMS["OptInFeature"]:
+            if not isinstance(v, bool):
+                report.warn(f"{W} features.{k}", "only `true` turns this on; anything else leaves it off")
+        elif k not in ENUMS["Feature"]:
+            report.warn(f"{W} features.{k}", f"unknown switch (ignored). Known: {', '.join(ENUMS['Feature'] + ENUMS['OptInFeature'])}")
         elif v is not False:
             report.warn(f"{W} features.{k}", "only `false` does anything (switches can only turn a feature off)")
     tb = typed("transferBonuses", dict)
