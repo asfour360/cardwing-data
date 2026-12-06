@@ -633,7 +633,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier, outright. A 2026 approval runs through Dec 31, 2027. Not always Diamond Select.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "marriott",
@@ -643,7 +643,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier through Dec 31, 2027 if approved in 2026.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "hyatt",
@@ -653,7 +653,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "ihg",
@@ -663,7 +663,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "wyndham",
@@ -673,7 +673,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "choice",
@@ -683,7 +683,7 @@
       "dest": "Best Western Rewards",
       "instant": true,
       "detail": "Comparable tier.",
-      "url": "https://www.bestwestern.com/en_US/best-western-rewards/status-match.html"
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "hilton",
@@ -692,7 +692,8 @@
       "destRank": 1,
       "dest": "WorldHotels Rewards",
       "instant": true,
-      "detail": "Ask with the Best Western request."
+      "detail": "Ask with the Best Western request.",
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "marriott",
@@ -701,7 +702,8 @@
       "destRank": 1,
       "dest": "WorldHotels Rewards",
       "instant": true,
-      "detail": "Ask with the Best Western request."
+      "detail": "Ask with the Best Western request.",
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "hyatt",
@@ -710,7 +712,8 @@
       "destRank": 1,
       "dest": "WorldHotels Rewards",
       "instant": true,
-      "detail": ""
+      "detail": "Ask with the Best Western request.",
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "ihg",
@@ -719,7 +722,8 @@
       "destRank": 1,
       "dest": "WorldHotels Rewards",
       "instant": true,
-      "detail": ""
+      "detail": "Ask with the Best Western request.",
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "wyndham",
@@ -728,7 +732,8 @@
       "destRank": 1,
       "dest": "WorldHotels Rewards",
       "instant": true,
-      "detail": ""
+      "detail": "Ask with the Best Western request.",
+      "url": "https://www.bestwestern.com/en-us/rewards/status-match"
     },
     {
       "source": "hilton",
@@ -1101,7 +1106,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "aeroplan",
@@ -1111,7 +1117,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "aeroplan",
@@ -1121,7 +1128,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "atmos",
@@ -1131,7 +1139,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "atmos",
@@ -1141,7 +1150,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "atmos",
@@ -1151,7 +1161,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "american",
@@ -1161,7 +1172,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "american",
@@ -1171,7 +1183,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "american",
@@ -1181,7 +1194,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "ba-avios",
@@ -1191,7 +1205,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "ba-avios",
@@ -1201,7 +1216,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "ba-avios",
@@ -1211,7 +1227,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "jetblue",
@@ -1221,7 +1238,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "jetblue",
@@ -1231,7 +1249,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "southwest",
@@ -1241,7 +1260,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "southwest",
@@ -1251,7 +1271,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "united",
@@ -1261,7 +1282,8 @@
       "dest": "Silver Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "united",
@@ -1271,7 +1293,8 @@
       "dest": "Gold Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "united",
@@ -1281,7 +1304,8 @@
       "dest": "Platinum Medallion",
       "instant": false,
       "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
-      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge",
+      "endsBefore": "2027-01-01"
     },
     {
       "source": "delta",
@@ -1291,7 +1315,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "delta",
@@ -1301,7 +1326,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "delta",
@@ -1311,7 +1337,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "delta",
@@ -1321,7 +1348,8 @@
       "dest": "Premier 1K",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "american",
@@ -1331,7 +1359,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "american",
@@ -1341,7 +1370,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "american",
@@ -1351,7 +1381,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "american",
@@ -1361,7 +1392,8 @@
       "dest": "Premier 1K",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "atmos",
@@ -1371,7 +1403,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "atmos",
@@ -1381,7 +1414,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "atmos",
@@ -1391,7 +1425,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "southwest",
@@ -1401,7 +1436,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "southwest",
@@ -1411,7 +1447,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "ba-avios",
@@ -1421,7 +1458,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "ba-avios",
@@ -1431,7 +1469,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "ba-avios",
@@ -1441,7 +1480,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "flying-blue",
@@ -1451,7 +1491,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "flying-blue",
@@ -1461,7 +1502,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "flying-blue",
@@ -1471,7 +1513,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "emirates",
@@ -1481,7 +1524,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "emirates",
@@ -1491,7 +1535,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "iberia-avios",
@@ -1501,7 +1546,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "iberia-avios",
@@ -1511,7 +1557,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "iberia-avios",
@@ -1521,7 +1568,8 @@
       "dest": "Premier Platinum",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "aerclub-avios",
@@ -1531,7 +1579,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "aerclub-avios",
@@ -1541,7 +1590,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "frontier",
@@ -1551,7 +1601,8 @@
       "dest": "Premier Silver",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "frontier",
@@ -1561,7 +1612,8 @@
       "dest": "Premier Gold",
       "instant": false,
       "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
-      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html",
+      "endsBefore": "2026-12-22"
     },
     {
       "source": "atmos",
@@ -1811,7 +1863,8 @@
       "dest": "A-List",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "american",
@@ -1821,7 +1874,8 @@
       "dest": "A-List Preferred",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "delta",
@@ -1831,7 +1885,8 @@
       "dest": "A-List",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "delta",
@@ -1841,7 +1896,8 @@
       "dest": "A-List Preferred",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "united",
@@ -1851,7 +1907,8 @@
       "dest": "A-List",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "united",
@@ -1861,7 +1918,8 @@
       "dest": "A-List Preferred",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "atmos",
@@ -1871,7 +1929,8 @@
       "dest": "A-List",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "atmos",
@@ -1881,7 +1940,8 @@
       "dest": "A-List Preferred",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "jetblue",
@@ -1891,7 +1951,8 @@
       "dest": "A-List",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "jetblue",
@@ -1901,7 +1962,8 @@
       "dest": "A-List Preferred",
       "instant": false,
       "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
-      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/",
+      "endsBefore": "2026-12-31"
     },
     {
       "source": "aeroplan",
