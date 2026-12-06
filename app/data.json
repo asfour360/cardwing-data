@@ -1,8 +1,8 @@
 {
   "format": "cardwing-app-data",
   "version": 1,
-  "updated": "2026-12-04",
-  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01). airlineTerminals (app 1.6+ security card, checkpointTerminals only, so 1.5 and Trips lounge lists are unchanged): rows added for YYZ and JFK (the rest of each airport's airline list), SFO (Airlines at SFO, flysfo.com, now readable: every airline on it), MSP Terminal 1 (Denver Air Connection, Discover), LAS, RDU, STL and CVG (one terminal, \"*\" row), from each airport's own airline page; only airports whose security data names terminals need rows. FLL, LAX, ONT and OAK left out: their airline pages could not be read or do not give terminals (2026-12-03). airlineTerminals: the other YYZ airlines (Terminal 1 and Terminal 3 rows) now use terminals, so Trips in 1.5 and 1.6 show only their terminal's lounges (torontopearson.com/en/airlines, user decision, 2026-12-03). DTW: every SkyTeam member code (skyteam.com/en/about/our-members) added to the McNamara row, so a SkyTeam flight number from DTW shows McNamara lounges (user rule, 2026-12-03).",
+  "updated": "2026-12-06",
+  "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01). airlineTerminals (app 1.6+ security card, checkpointTerminals only, so 1.5 and Trips lounge lists are unchanged): rows added for YYZ and JFK (the rest of each airport's airline list), SFO (Airlines at SFO, flysfo.com, now readable: every airline on it), MSP Terminal 1 (Denver Air Connection, Discover), LAS, RDU, STL and CVG (one terminal, \"*\" row), from each airport's own airline page; only airports whose security data names terminals need rows. FLL, LAX, ONT and OAK left out: their airline pages could not be read or do not give terminals (2026-12-03). airlineTerminals: the other YYZ airlines (Terminal 1 and Terminal 3 rows) now use terminals, so Trips in 1.5 and 1.6 show only their terminal's lounges (torontopearson.com/en/airlines, user decision, 2026-12-03). DTW: every SkyTeam member code (skyteam.com/en/about/our-members) added to the McNamara row, so a SkyTeam flight number from DTW shows McNamara lounges (user rule, 2026-12-03). statusMatchRules: Virgin Atlantic Flying Club Silver and Gold matches from Aeroplan, British Airways, AAdvantage, Cathay, Emirates, Iberia and United (virginatlantic.com/en-US/flying-club/status-match, 2026-12-06); United, JetBlue, Delta, American, Southwest and Atmos status match tier maps from each airline's own status match page (read in a browser 2026-12-06): only source programs the app has a status program for. Left out: Southwest A-List Preferred plus Companion Pass to Atmos Platinum (needs both); Frontier to Atmos (the page's Frontier 20K/50K/100K names differ from the app's Elite Silver/Gold/Platinum/Diamond tiers); Emirates Platinum to United (the app has no Emirates Platinum tier); Air Canada to United (not accepted). statusProgramNames: Status matches page names for the new airline destinations (American AAdvantage, Atmos Rewards, Delta SkyMiles, JetBlue TrueBlue, Southwest Rapid Rewards, Virgin Atlantic Flying Club), the catalog's own program names (2026-12-06).",
   "transferPartners": {
     "citi-us": [
       {
@@ -952,6 +952,1124 @@
         "CA"
       ],
       "url": "https://www.nationalcar.ca/en/support/car-rental-faqs/higher-status-with-competitor-match.html"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 1,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 2,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "american",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "american",
+      "minRank": 4,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "cathay",
+      "minRank": 2,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "cathay",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "emirates",
+      "minRank": 1,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "emirates",
+      "minRank": 2,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "iberia-avios",
+      "minRank": 2,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "iberia-avios",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "united",
+      "minRank": 3,
+      "destProgram": "virgin",
+      "destRank": 1,
+      "dest": "Flying Club Silver",
+      "instant": false,
+      "detail": "Silver needs a future Virgin Atlantic flight (or VS-numbered codeshare) in any cabin, Flying Club number on the booking. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "united",
+      "minRank": 4,
+      "destProgram": "virgin",
+      "destRank": 2,
+      "dest": "Flying Club Gold",
+      "instant": false,
+      "detail": "Gold needs a future Virgin Atlantic Premium or Upper Class flight (or VS-numbered codeshare); in Economy you get Silver. Not if you got Flying Club status by match in the last 5 years or hold any SkyTeam airline membership. Status lasts 12 months.",
+      "url": "https://www.virginatlantic.com/en-US/flying-club/status-match"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 3,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 4,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "atmos",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "atmos",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "atmos",
+      "minRank": 3,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "american",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "american",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "american",
+      "minRank": 3,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 3,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "southwest",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "southwest",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "united",
+      "minRank": 1,
+      "destProgram": "delta",
+      "destRank": 1,
+      "dest": "Silver Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "united",
+      "minRank": 2,
+      "destProgram": "delta",
+      "destRank": 2,
+      "dest": "Gold Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "united",
+      "minRank": 3,
+      "destProgram": "delta",
+      "destRank": 3,
+      "dest": "Platinum Medallion",
+      "instant": false,
+      "detail": "Medallion Status Match Challenge: 90 days of status, max Platinum. Keep it through Jan 31, 2028 with MQDs on Delta flights within 3 months: Silver $1,250, Gold $2,500, Platinum $3,750. Enrol by Dec 31, 2026. Not if you had a matched, promo or comp Medallion in 2023–2026; needs one past Delta flight above Main Basic.",
+      "url": "https://www.delta.com/us/en/skymiles/medallion-program/status-match-challenge"
+    },
+    {
+      "source": "delta",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 4,
+      "destProgram": "united",
+      "destRank": 4,
+      "dest": "Premier 1K",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "american",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "american",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "american",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "american",
+      "minRank": 4,
+      "destProgram": "united",
+      "destRank": 4,
+      "dest": "Premier 1K",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "atmos",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "atmos",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "atmos",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "southwest",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "southwest",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "flying-blue",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "flying-blue",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "flying-blue",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "emirates",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "emirates",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "iberia-avios",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "iberia-avios",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "iberia-avios",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 3,
+      "dest": "Premier Platinum",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "aerclub-avios",
+      "minRank": 1,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "aerclub-avios",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "frontier",
+      "minRank": 2,
+      "destProgram": "united",
+      "destRank": 1,
+      "dest": "Premier Silver",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "frontier",
+      "minRank": 3,
+      "destProgram": "united",
+      "destRank": 2,
+      "dest": "Premier Gold",
+      "instant": false,
+      "detail": "Premier Status Match Challenge: apply by Dec 21, 2026; approval within 14 business days. Take a United or United Express flight within 90 days of approval. Premier status for 120 days; keep it by earning the challenge's PQF and PQP.",
+      "url": "https://www.united.com/en/us/fly/mileageplus/premier/status-match.html"
+    },
+    {
+      "source": "atmos",
+      "minRank": 1,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "atmos",
+      "minRank": 3,
+      "destProgram": "jetblue",
+      "destRank": 2,
+      "dest": "Mosaic 2",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "american",
+      "minRank": 1,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "american",
+      "minRank": 3,
+      "destProgram": "jetblue",
+      "destRank": 2,
+      "dest": "Mosaic 2",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 2,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "ba-avios",
+      "minRank": 3,
+      "destProgram": "jetblue",
+      "destRank": 2,
+      "dest": "Mosaic 2",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "delta",
+      "minRank": 1,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "delta",
+      "minRank": 3,
+      "destProgram": "jetblue",
+      "destRank": 2,
+      "dest": "Mosaic 2",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "frontier",
+      "minRank": 3,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "southwest",
+      "minRank": 1,
+      "destProgram": "jetblue",
+      "destRank": 1,
+      "dest": "Mosaic 1",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "southwest",
+      "minRank": 2,
+      "destProgram": "jetblue",
+      "destRank": 2,
+      "dest": "Mosaic 2",
+      "instant": false,
+      "detail": "Match to Mosaic: Mosaic for 3 months. Keep it with tiles in those 3 months: 10 for Mosaic 1, 25 for Mosaic 2 (40 earns Mosaic 3). Up to 4 weeks to process. One challenge per 24 months; needs a TrueBlue account.",
+      "url": "https://www.jetblue.com/trueblue/mosaic/match-to-mosaic"
+    },
+    {
+      "source": "southwest",
+      "minRank": 1,
+      "destProgram": "american",
+      "destRank": 1,
+      "dest": "AAdvantage Gold",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "southwest",
+      "minRank": 2,
+      "destProgram": "american",
+      "destRank": 2,
+      "dest": "AAdvantage Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 1,
+      "destProgram": "american",
+      "destRank": 1,
+      "dest": "AAdvantage Gold",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 2,
+      "destProgram": "american",
+      "destRank": 2,
+      "dest": "AAdvantage Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 3,
+      "destProgram": "american",
+      "destRank": 3,
+      "dest": "AAdvantage Platinum Pro",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 1,
+      "destProgram": "american",
+      "destRank": 1,
+      "dest": "AAdvantage Gold",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 2,
+      "destProgram": "american",
+      "destRank": 2,
+      "dest": "AAdvantage Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 3,
+      "destProgram": "american",
+      "destRank": 3,
+      "dest": "AAdvantage Platinum Pro",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "delta",
+      "minRank": 4,
+      "destProgram": "american",
+      "destRank": 4,
+      "dest": "AAdvantage Executive Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "united",
+      "minRank": 1,
+      "destProgram": "american",
+      "destRank": 1,
+      "dest": "AAdvantage Gold",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "united",
+      "minRank": 2,
+      "destProgram": "american",
+      "destRank": 2,
+      "dest": "AAdvantage Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "united",
+      "minRank": 3,
+      "destProgram": "american",
+      "destRank": 3,
+      "dest": "AAdvantage Platinum Pro",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "united",
+      "minRank": 4,
+      "destProgram": "american",
+      "destRank": 4,
+      "dest": "AAdvantage Executive Platinum",
+      "instant": false,
+      "detail": "Instant Status Pass: matched status for 4 months; meet Loyalty Point goals every 4 months (3 phases) to keep it for the rest of the membership year. Accepts only Delta, United, JetBlue and Southwest. Review takes at least 4 weeks. One pass per 2 years.",
+      "url": "https://www.aa.com/web/i18n/aadvantage-program/aadvantage-status/aadvantage-status-match.html"
+    },
+    {
+      "source": "american",
+      "minRank": 1,
+      "destProgram": "southwest",
+      "destRank": 1,
+      "dest": "A-List",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "american",
+      "minRank": 2,
+      "destProgram": "southwest",
+      "destRank": 2,
+      "dest": "A-List Preferred",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "delta",
+      "minRank": 1,
+      "destProgram": "southwest",
+      "destRank": 1,
+      "dest": "A-List",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "delta",
+      "minRank": 2,
+      "destProgram": "southwest",
+      "destRank": 2,
+      "dest": "A-List Preferred",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "united",
+      "minRank": 1,
+      "destProgram": "southwest",
+      "destRank": 1,
+      "dest": "A-List",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "united",
+      "minRank": 2,
+      "destProgram": "southwest",
+      "destRank": 2,
+      "dest": "A-List Preferred",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "atmos",
+      "minRank": 1,
+      "destProgram": "southwest",
+      "destRank": 1,
+      "dest": "A-List",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "atmos",
+      "minRank": 2,
+      "destProgram": "southwest",
+      "destRank": 2,
+      "dest": "A-List Preferred",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 1,
+      "destProgram": "southwest",
+      "destRank": 1,
+      "dest": "A-List",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 2,
+      "destProgram": "southwest",
+      "destRank": 2,
+      "dest": "A-List Preferred",
+      "instant": false,
+      "detail": "Free status match for 120 days; register by Dec 30, 2026. Once per 12 months; up to 12 business days to process. Keep it 12 months: A-List 3 round trips or 11,500 TQP, A-List Preferred 6 round trips or 23,000 TQP.",
+      "url": "https://www.southwest.com/rapid-rewards/promotions/status-match/"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 1,
+      "destProgram": "atmos",
+      "destRank": 1,
+      "dest": "Atmos Silver",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 3,
+      "destProgram": "atmos",
+      "destRank": 2,
+      "dest": "Atmos Gold",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "aeroplan",
+      "minRank": 4,
+      "destProgram": "atmos",
+      "destRank": 3,
+      "dest": "Atmos Platinum",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "delta",
+      "minRank": 1,
+      "destProgram": "atmos",
+      "destRank": 1,
+      "dest": "Atmos Silver",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "delta",
+      "minRank": 2,
+      "destProgram": "atmos",
+      "destRank": 2,
+      "dest": "Atmos Gold",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "delta",
+      "minRank": 3,
+      "destProgram": "atmos",
+      "destRank": 3,
+      "dest": "Atmos Platinum",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "jetblue",
+      "minRank": 1,
+      "destProgram": "atmos",
+      "destRank": 1,
+      "dest": "Atmos Silver",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "southwest",
+      "minRank": 1,
+      "destProgram": "atmos",
+      "destRank": 1,
+      "dest": "Atmos Silver",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "southwest",
+      "minRank": 2,
+      "destProgram": "atmos",
+      "destRank": 2,
+      "dest": "Atmos Gold",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "united",
+      "minRank": 1,
+      "destProgram": "atmos",
+      "destRank": 1,
+      "dest": "Atmos Silver",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "united",
+      "minRank": 2,
+      "destProgram": "atmos",
+      "destRank": 2,
+      "dest": "Atmos Gold",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
+    },
+    {
+      "source": "united",
+      "minRank": 3,
+      "destProgram": "atmos",
+      "destRank": 3,
+      "dest": "Atmos Platinum",
+      "instant": false,
+      "detail": "Status for 90 days; keep it with base points on Alaska or Hawaiian flights within 90 days: Silver 5,000, Gold 10,000, Platinum 20,000. US and Canada residents only, once per account. Up to 4 weeks to approve. Not if you already hold Atmos Platinum or Titanium.",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "url": "https://www.alaskaair.com/atmosrewards/content/benefits/status-match"
     }
   ],
   "partnerStatuses": [
@@ -3531,7 +4649,14 @@
       ]
     }
   ],
-  "statusProgramNames": {},
+  "statusProgramNames": {
+    "american": "American AAdvantage",
+    "atmos": "Atmos Rewards",
+    "delta": "Delta SkyMiles",
+    "jetblue": "JetBlue TrueBlue",
+    "southwest": "Southwest Rapid Rewards",
+    "virgin": "Virgin Atlantic Flying Club"
+  },
   "pointValueNames": [],
   "statusTiers": {
     "westjet": [
