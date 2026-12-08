@@ -1,0 +1,8 @@
+{
+  "format": "cardwing-signup-offers",
+  "version": 1,
+  "updated": "2026-12-08",
+  "enabled": true,
+  "maxAgeDays": 45,
+  "offers": []
+}

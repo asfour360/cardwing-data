@@ -100,3 +100,37 @@ Typical waits by airport, checkpoint and local hour, shown when no live value ca
 ## `app/security-levels.json` (Cardwing 1.6 and later)
 
 "Usually busy" levels (quiet / moderate / busy, never minutes) by US airport, TSA checkpoint and local hour of the week. Built by `scripts/build_levels.py` from TSA's public hourly checkpoint throughput (TSA FOIA reading room, via github.com/mikelor/tsathroughput, MIT); `generatedFrom` says which weeks. Never hand-entered. Turned off with `levels.enabled: false` in `app/security-waits.json` (the master and US switches also apply). Downloaded at most once a day, at most 300 KB. See `scripts/README.md`.
+
+## `offers/signup-offers.json` (Cardwing 1.6 and later)
+
+Sign-up offers for "Next Cards for You" (bottom of the Profile page). A file of its own, so builds before 1.6 never download or read it (nothing was added to `app/data.json`). The app only downloads it, at most once a day, and keeps the last valid copy; every match with the person's wallet is made on the iPhone and nothing is sent anywhere. A file with the wrong `format` or `version` is ignored whole. No file, no current offer or no connection on a new install = no section.
+
+| Key | What it does |
+|---|---|
+| `format`, `version`, `updated` | Always `"cardwing-signup-offers"`, `1`, and the date of the last change. |
+| `enabled` | The off switch: `false` hides the section for everyone. Missing = on. |
+| `maxAgeDays` | An offer whose `checkedOn` is older than this is hidden (default 45, kept to 7–365). An offer nobody confirms goes away by itself. |
+| `disclosure` | Optional `{ "en": "…", "fr": "…" }` (both needed, max 300 characters): replaces the app's own referral-link disclosure sentence. Missing = the app's text. |
+| `offers` | The list below, at most 300. An offer that can't be read is skipped alone. Empty = no section. |
+
+Each offer:
+
+| Key | What it does |
+|---|---|
+| `id` | Unique, e.g. `<card id>-2026-12`. |
+| `cardID` | The card's id in the app's card list (or `cards/corrections.json`). The name, art, annual fee and benefits come from there; do not repeat them here. |
+| `country` | `"US"` or `"CA"`. Must be the card's own country. |
+| `bonus` | `{ "unit": "points" or "miles", "amount": 60000, "programID": "<one of the card's program ids>" }`, or `{ "unit": "cash", "amountMinor": 20000 }` (cents, in the card's currency). |
+| `spend` | `{ "minor": 400000, "currency": "USD", "months": 3 }`: spending needed in cents (0 = none), in the card's currency, and the months to do it (1–24). |
+| `firstYearFeeWaived` | `true` when the first year's fee is waived. Missing = `false`. |
+| `url` | The bank's own page for the offer (HTTPS, on the app's built-in bank site list). Opened when there is no referral link for the card. |
+| `sourceURL` | The official page the offer was confirmed on (same rule). Never a news site. |
+| `checkedOn` | The day the offer was last confirmed on the bank's page, `yyyy-MM-dd`. Never a future day (the offer is skipped). |
+| `startsOn`, `endsBefore` | Optional. Hidden before `startsOn` and from `endsBefore` on. |
+| `noteKey` | Optional key of a short note built into the app; an unknown key shows nothing. |
+| `useReferral` | Optional. `false` = always open `url`, never the referral link (for when the referral gives a different offer). Missing = `true`; a value that is not `true`/`false` reads as `false`. |
+| `bonusRestrictions` | Optional, at most 6. Bonus rules that may block the offer, shown as warnings: `{ "kind": "heldCard", "cards": ["<card id>", …], "months": 48 }` (warns only someone who has one of these cards, or closed one in the last `months`; no `months` = ever), `{ "kind": "newCardLimit", "count": 5, "months": 24 }` (always shown), `{ "kind": "note", "en": "…", "fr": "…" }` (always shown, both languages needed). |
+
+"Apply" opens the referral link listed for that same card id in `app/data.json` `referralLinks` when there is one (a family member's link is never used here, so the page is always the offered card's); otherwise `url`. Cards in `cardSuggestions.excludedCards` are never suggested. Links are never kept here twice.
+
+To add an offer: confirm it on the bank's own page, add the entry with today's `checkedOn`, bump `updated`, run `scripts/validate.py`, push. To turn the section off: `"enabled": false`.

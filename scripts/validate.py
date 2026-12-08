@@ -31,6 +31,7 @@ FILES = {
     "typical": "app/security-typical.json",  # app 1.6+: typical security waits
     "levels": "app/security-levels.json",    # app 1.6+: "Usually busy" levels (TSA throughput, US)
     "hotelbrands": "hotels/brands.json",     # app 1.6+: hotel brands (built by scripts/build_hotel_brands.py)
+    "offers": "offers/signup-offers.json",   # app 1.6+: sign-up offers for "Next Cards for You"
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
@@ -41,11 +42,13 @@ FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift
     "hotelbrands": "cardwing-hotel-brands",    # TripBookings.swift (HotelBrands)
     "typical": "cardwing-security-typical",    # SecurityWaitConfig.swift (SecurityTypicalTable)
     "levels": "cardwing-security-levels",      # SecurityLevels.swift (SecurityLevelTable)
+    "offers": "cardwing-signup-offers",        # NextCards.swift (SignupOffers)
 }
 MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
              "waits": 200_000, "typical": 200_000,  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
              "levels": 300_000,                    # SecurityLevelTable.maxBytes
-             "hotelbrands": 500_000}               # HotelBrands.maxBytes
+             "hotelbrands": 500_000,               # HotelBrands.maxBytes
+             "offers": 300_000}                    # SignupOffers.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 
 # ---------------------------------------------------------------------------------------------
@@ -608,6 +611,15 @@ def url_problem(text, purpose):
     host = u.hostname.lower()
     if not host.isascii():
         return "non-ASCII host"
+    # RemoteURLPolicy.isPlainHost / writtenHost: letters, digits, "-" and "." only, no empty label,
+    # and the host as written is the host parsed ("evil.io%2F.chase.com", "evil.io\\.chase.com" fail).
+    if not re.fullmatch(r"[a-z0-9-]+(\.[a-z0-9-]+)*", host):
+        return f"host {host!r} has characters other than letters, digits, - and ."
+    written = re.split(r"[/?#\\]", text.split("://", 1)[1], maxsplit=1)[0].lower()
+    if written.endswith(":443"):
+        written = written[:-4]
+    if written != host:
+        return f"host is written {written!r} but read as {host!r}"
     domains, hosts = purpose_lists(purpose)
     if not (host in hosts or any(host == d or host.endswith("." + d) for d in domains)):
         return f"host {host} is not on the {purpose} allowlist"
@@ -2310,6 +2322,198 @@ def check_hotel_brands(data, data_dir, app, report):
 
 
 # ---------------------------------------------------------------------------------------------
+# Sign-up offers (offers/signup-offers.json; app 1.6+; NextCards.swift)
+# ---------------------------------------------------------------------------------------------
+
+OFFER_COUNTRIES = {"US": ("US", "USD"), "CA": ("CAN", "CAD")}  # file country -> (card market, currency)
+OFFER_KEYS = {"id", "cardID", "country", "bonus", "spend", "firstYearFeeWaived", "url", "sourceURL", "checkedOn",
+              "startsOn", "endsBefore", "noteKey", "useReferral", "bonusRestrictions"}
+OFFER_MAX = 300          # SignupOffers.maxOffers
+OFFER_TEXT_MAX = 200     # SignupOffer.maxTextLength
+OFFER_CLOSED = ("discontinued", "existing-cardholders", "invitation")  # CardSuggestions.isOpenForApplications
+
+
+def check_signup_offers(data, files, app, report):
+    W = FILES["offers"]
+    today = datetime.date.today()
+    if "enabled" in data and not isinstance(data["enabled"], bool):
+        report.error(W, "`enabled` must be true or false")
+    max_age = data.get("maxAgeDays", 45)
+    if not is_int(max_age) or not 7 <= max_age <= 365:
+        report.error(W, "`maxAgeDays` must be a whole number from 7 to 365")
+        max_age = 45
+    d = data.get("disclosure")
+    if d is not None and not (isinstance(d, dict) and all(isinstance(d.get(k), str) and d[k].strip() and len(d[k]) <= 300 for k in ("en", "fr"))):
+        report.error(W, "`disclosure` must be `{\"en\", \"fr\"}`, both non-empty, max 300 characters; the app shows its own text")
+    offers = data.get("offers")
+    if not isinstance(offers, list):
+        report.error(W, "`offers` must be a list (empty = no section in the app)")
+        return
+    if len(offers) > OFFER_MAX:
+        report.error(W, f"more than {OFFER_MAX} offers: the app keeps the first {OFFER_MAX}")
+
+    # The card list the app has: bundled cards with cards/corrections.json on top.
+    cards, programs = None, None
+    if app.catalog:
+        cards = {c.get("id"): c for c in app.catalog.get("cards", []) if isinstance(c, dict)}
+        programs = {p.get("id") for p in app.catalog.get("programs", []) if isinstance(p, dict)}
+        fixes = files.get("cards", {})
+        for c in fixes.get("cards") or []:
+            if isinstance(c, dict):
+                cards[c.get("id")] = c
+        for cid in fixes.get("removeCards") or []:
+            cards.pop(cid, None)
+        programs |= {p.get("id") for p in (fixes.get("programs") or []) if isinstance(p, dict)}
+    elif offers:
+        report.warn(W, "app repo not found: card ids, card countries and program ids not checked")
+
+    def short_text(v):
+        return isinstance(v, str) and v.strip() and len(v.strip()) <= OFFER_TEXT_MAX
+
+    seen = set()
+    live = 0
+    for i, o in enumerate(offers):
+        if not isinstance(o, dict):
+            report.error(f"{W} offers[{i}]", "must be an object; the app skips it")
+            continue
+        oid = o.get("id")
+        where = f"{W} offers[{i}] {oid!r}"
+
+        skipped = []
+
+        def bad(msg):
+            skipped.append(msg)
+            report.error(where, msg + "; the app skips the offer")
+
+        if not short_text(oid):
+            bad("`id` is missing")
+        elif oid in seen:
+            bad("`id` is used twice (the app keeps the first)")
+        seen.add(oid)
+        for k in sorted(set(o) - OFFER_KEYS):
+            report.warn(where, f"unknown key `{k}` (the app ignores it): a typo?")
+
+        country = o.get("country")
+        market, currency = OFFER_COUNTRIES.get(country, (None, None))
+        if market is None:
+            bad(f"`country` must be \"US\" or \"CA\" (is {country!r})")
+        card = None
+        cid = o.get("cardID")
+        if not short_text(cid) or not re.fullmatch(r"[A-Za-z0-9._-]{1,120}", cid):
+            bad("`cardID` is missing or not a card id")
+        elif cards is not None:
+            card = cards.get(cid)
+            if card is None:
+                bad(f"card {cid!r} is not in the app's card list or cards/corrections.json")
+            else:
+                if market and card.get("market") != market:
+                    bad(f"`country` {country!r} does not match the card's market {card.get('market')!r}")
+                avail = (card.get("availability") or "").lower()
+                if card.get("catalogLevel") == "directory" or avail.startswith(OFFER_CLOSED):
+                    skipped.append("closed")
+                    report.error(where, f"card {cid!r} is not open for applications ({card.get('availability') or 'directory only'}); the app never shows the offer")
+                elif avail.startswith("launching-") and is_date(avail[10:]) and avail[10:] > today.isoformat():
+                    skipped.append("not launched")
+                    report.warn(where, f"card {cid!r} launches on {avail[10:]}: hidden until then")
+
+        b = o.get("bonus")
+        if not isinstance(b, dict) or b.get("unit") not in ("points", "miles", "cash"):
+            bad("`bonus.unit` must be points, miles or cash")
+        elif b["unit"] == "cash":
+            if not is_int(b.get("amountMinor")) or not 1 <= b["amountMinor"] <= 100_000_000:
+                bad("a cash bonus needs `bonus.amountMinor` (cents, in the card's currency)")
+            if "amount" in b or "programID" in b:
+                report.warn(where, "a cash bonus ignores `amount` and `programID`")
+        else:
+            if not is_int(b.get("amount")) or not 1 <= b["amount"] <= 100_000_000:
+                bad("`bonus.amount` must be a whole number of points or miles")
+            if blank(b.get("programID")):
+                bad("a points or miles bonus needs `bonus.programID`")
+            elif programs is not None and b["programID"] not in programs:
+                bad(f"program {b['programID']!r} is not in the app's program list or cards/corrections.json")
+            elif card is not None and b["programID"] not in (card.get("programIDs") or []):
+                report.error(where, f"program {b['programID']!r} is not a program of card {cid!r} ({', '.join(card.get('programIDs') or []) or 'none'})")
+            if "amountMinor" in b:
+                report.warn(where, "`bonus.amountMinor` is for cash only (ignored)")
+
+        sp = o.get("spend")
+        if not isinstance(sp, dict):
+            bad("`spend` is missing (`{\"minor\", \"currency\", \"months\"}`)")
+        else:
+            if not is_int(sp.get("minor")) or not 0 <= sp["minor"] <= 1_000_000_000:
+                bad("`spend.minor` must be cents (0 = no spending needed)")
+            if currency and sp.get("currency") != currency:
+                bad(f"`spend.currency` must be {currency} for a {country} card (is {sp.get('currency')!r})")
+            if not is_int(sp.get("months")) or not 1 <= sp["months"] <= 24:
+                bad("`spend.months` must be 1 to 24")
+
+        for k in ("url", "sourceURL"):
+            why = url_problem(o.get(k), "referral")
+            if why:
+                bad(f"`{k}` {o.get(k)!r}: {why} (the bank's own site only, never a news site)")
+        for k in ("firstYearFeeWaived", "useReferral"):
+            if k in o and not isinstance(o[k], bool):
+                report.error(where, f"`{k}` must be true or false (the app reads it as false)")
+        if "noteKey" in o and not short_text(o["noteKey"]):
+            report.error(where, "`noteKey` must be a short text")
+
+        ended = False
+        checked = o.get("checkedOn")
+        if not is_date(checked):
+            bad("`checkedOn` must be a yyyy-MM-dd date")
+        else:
+            day = datetime.date.fromisoformat(checked)
+            if day > today:
+                bad(f"`checkedOn` {checked} is in the future")
+            elif (today - day).days > max_age:
+                report.warn(where, f"`checkedOn` {checked} is more than {max_age} days ago: hidden in the app. Confirm it again or remove it")
+                ended = True
+        for k in ("startsOn", "endsBefore"):
+            if o.get(k) is not None and not is_date(o[k]):
+                bad(f"`{k}` must be a yyyy-MM-dd date")
+        if is_date(o.get("startsOn")) and is_date(o.get("endsBefore")) and o["startsOn"] >= o["endsBefore"]:
+            bad("`startsOn` must be before `endsBefore`")
+        if is_date(o.get("endsBefore")) and o["endsBefore"] <= today.isoformat():
+            report.warn(where, f"ended ({o['endsBefore']}): hidden in the app. Remove it")
+            ended = True
+
+        rules = o.get("bonusRestrictions", [])
+        if not isinstance(rules, list):
+            report.error(where, "`bonusRestrictions` must be a list; the app shows no warning")
+            rules = []
+        if len(rules) > 6:
+            report.warn(where, "more than 6 `bonusRestrictions`: the app keeps the first 6")
+        for j, r in enumerate(rules):
+            rw = f"{where} bonusRestrictions[{j}]"
+            kind = r.get("kind") if isinstance(r, dict) else None
+            months = r.get("months") if isinstance(r, dict) else None
+            if months is not None and (not is_int(months) or not 1 <= months <= 600):
+                report.error(rw, "`months` must be 1 to 600; the app drops the rule")
+            if kind == "heldCard":
+                ids = r.get("cards")
+                if not isinstance(ids, list) or not ids or len(ids) > 60 or not all(isinstance(x, str) for x in ids):
+                    report.error(rw, "`cards` must be a list of 1 to 60 card ids; the app drops the rule")
+                elif cards is not None:
+                    for x in ids:
+                        if x not in cards:
+                            report.warn(rw, f"card {x!r} is not in the app's card list (nobody can have it: no warning)")
+            elif kind == "newCardLimit":
+                if not is_int(r.get("count")) or not 1 <= r["count"] <= 50 or months is None:
+                    report.error(rw, "needs `count` (1 to 50) and `months`; the app drops the rule")
+            elif kind == "note":
+                if not short_text(r.get("en")) or not short_text(r.get("fr")):
+                    report.error(rw, f"needs `en` and `fr` text (max {OFFER_TEXT_MAX}); the app drops the rule")
+            else:
+                report.error(rw, f"`kind` must be heldCard, newCardLimit or note (is {kind!r}); the app drops the rule")
+        if is_date(o.get("startsOn")) and o["startsOn"] > today.isoformat():
+            ended = True  # not started yet
+        if not ended and not skipped:
+            live += 1
+    state = "on" if data.get("enabled", True) is True else "OFF (`enabled` is false: no section in the app)"
+    report.info(W, f"{len(offers)} offer(s), {live} valid and current; section {state}")
+
+
+# ---------------------------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------------------------
 
@@ -2395,6 +2599,8 @@ def main(argv=None):
         check_security_levels(files["levels"], report)
     if "hotelbrands" in files:
         check_hotel_brands(files["hotelbrands"], data_dir, app, report)
+    if "offers" in files:
+        check_signup_offers(files["offers"], files, app, report)
 
     for line in report.errors:
         print(line)

@@ -48,6 +48,10 @@ python3 scripts/validate.py
 - App data: every section with the app's own rules. A section that the app drops whole for one bad entry
   is reported as ERROR on that entry. Status match `dest`/`tier` names must be the app's tier at that rank;
   countries only `US`/`CA`; all links on the right allowlist.
+- Sign-up offers (`offers/signup-offers.json`, app 1.6+): every offer's card is in the app's card list (or `cards/corrections.json`),
+  open for applications and of the offer's `country`; program known; bonus and spend amounts, spend currency = the card's;
+  `url` and `sourceURL` HTTPS on the app's bank site list (a news site is an ERROR); dates valid; bonus rules well formed.
+  WARN for an ended offer, one not confirmed for `maxAgeDays`, or an unknown key. Card and program checks need the app repo.
 
 The lists (categories, networks, allowlists, built-in tiers, card fields) are copied from the app's Swift code.
 When the app repo is found, the script reads them from the Swift files and prints a WARN if its copy is out of date:
