@@ -814,6 +814,57 @@ def check_link(value, purpose, report, where, allow_empty=True):
         report.error(where, f"link {value!r}: {why}; the app drops it")
 
 
+def rotating_rules(card):
+    """The card's rotating earn rules that need activation, by activationID: the facts the issuer's
+    calendar fixes (not the rate: a card can add its own standing rate on top)."""
+    out = {}
+    for r in card.get("earningRules") or []:
+        if isinstance(r, dict) and r.get("activationID") and r.get("startsOn") and r.get("endsBefore"):
+            out.setdefault(r["activationID"], set()).add((
+                r.get("id"), tuple(r.get("categories") or []), r.get("startsOn"), r.get("endsBefore"),
+                r.get("capGroup"), r.get("capMinor")))
+    return out
+
+
+def check_shared_rotation(cards, app, report):
+    """Cards of one issuer and country whose rotating rules use the same activationID follow the same
+    issuer calendar (Chase's 5% calendar covers Freedom and Freedom Flex): their rotating rules must be
+    equal in id, categories, dates, activationID, capGroup and capMinor, and their `rotation` perk must
+    have the same text. Checked over the card list each build ends up with: the bundled cards with this
+    file's cards put over them."""
+    W = FILES["cards"]
+    merged = {}
+    if app.catalog:
+        for c in app.catalog.get("cards", []):
+            if isinstance(c, dict):
+                merged[c.get("id")] = c
+    in_file = set()
+    for c in cards:
+        if isinstance(c, dict):
+            merged[c.get("id")] = c
+            in_file.add(c.get("id"))
+    groups = {}
+    for cid, c in merged.items():
+        for activation, rules in rotating_rules(c).items():
+            groups.setdefault((c.get("issuer"), c.get("market"), activation), []).append((cid, c, rules))
+    for (issuer, market, activation), members in sorted(groups.items(), key=lambda kv: tuple(str(x) for x in kv[0])):
+        if len(members) < 2 or not any(cid in in_file for cid, _, _ in members):
+            continue
+        members.sort(key=lambda m: str(m[0]))
+        first_id, first_card, first_rules = members[0]
+        def perk(c):
+            return next(((b.get("title"), b.get("detail")) for b in c.get("benefits") or []
+                         if isinstance(b, dict) and b.get("id") == "rotation"), None)
+        for cid, c, rules in members[1:]:
+            where = f"{W} cards ({first_id}, {cid})"
+            if rules != first_rules:
+                diff = sorted(str(r[0]) for r in rules ^ first_rules)
+                report.error(where, f"{issuer} cards sharing activation {activation!r} must have the same rotating rules "
+                                    f"(id, categories, dates, capGroup, capMinor); they differ in: {', '.join(diff)}")
+            if perk(c) != perk(first_card):
+                report.error(where, f"{issuer} cards sharing activation {activation!r} must have the same `rotation` perk title and text")
+
+
 def check_cards(data, app, report):
     W = FILES["cards"]
     cv = data.get("catalogVersion")
@@ -1043,6 +1094,8 @@ def check_cards(data, app, report):
             t = g.get("finderURLTemplate")
             if isinstance(t, str):
                 check_link(t.replace("{IATA}", "XXX"), "cardLink", report, f"{gw}.finderURLTemplate")
+
+    check_shared_rotation(cards, app, report)
 
     if not app.catalog:
         report.warn(W, "app repo not found: card programIDs / status programs not checked against the bundled program list")
