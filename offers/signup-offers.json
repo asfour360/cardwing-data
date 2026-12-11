@@ -1,8 +1,813 @@
 {
   "format": "cardwing-signup-offers",
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "enabled": true,
   "maxAgeDays": 45,
-  "offers": []
+  "offers": [
+    {
+      "id": "chase-aer-lingus-visa-signature-us-2026-12",
+      "cardID": "chase-aer-lingus-visa-signature-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "aerclub-avios"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-aer-lingus-visa-signature-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-aeroplan-us-2026-12",
+      "cardID": "chase-aeroplan-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-aeroplan-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase also gives up to 20,000 more points through 1.5x earning in the first 2 months, for people who never had an Aeroplan card.",
+          "fr": "Premier palier seulement. Chase offre aussi jusqu'à 20 000 points de plus (1,5x les 2 premiers mois) à qui n'a jamais eu de carte Aéroplan."
+        }
+      ]
+    },
+    {
+      "id": "chase-british-airways-visa-signature-us-2026-12",
+      "cardID": "chase-british-airways-visa-signature-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "ba-avios"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-british-airways-visa-signature-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-freedom-unlimited-us-2026-12",
+      "cardID": "chase-freedom-unlimited-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-freedom-unlimited-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-iberia-visa-signature-us-2026-12",
+      "cardID": "chase-iberia-visa-signature-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "iberia-avios"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-iberia-visa-signature-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-one-rewards-premier-business-us-2026-12",
+      "cardID": "chase-ihg-one-rewards-premier-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 150000,
+        "programID": "ihg"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/IHG/business",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/IHG/business",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 points when you add an employee card in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez une carte d’employé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-one-rewards-premier-select-us-2026-12",
+      "cardID": "chase-ihg-one-rewards-premier-select-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 150000,
+        "programID": "ihg"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-ihg-one-rewards-premier-select-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-one-rewards-premier-us-2026-12",
+      "cardID": "chase-ihg-one-rewards-premier-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 140000,
+        "programID": "ihg"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-ihg-one-rewards-us",
+            "chase-ihg-one-rewards-premier-us",
+            "chase-ihg-one-rewards-premier-select-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-ihg-one-rewards-us-2026-12",
+      "cardID": "chase-ihg-one-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "ihg"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-ihg-one-rewards-us",
+            "chase-ihg-one-rewards-premier-us",
+            "chase-ihg-one-rewards-premier-select-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-ink-business-cash-us-2026-12",
+      "cardID": "chase-ink-business-cash-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 75000
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-ink-business-preferred-us-2026-12",
+      "cardID": "chase-ink-business-preferred-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 100000,
+        "programID": "chase-ur-us"
+      },
+      "spend": {
+        "minor": 800000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-ink-business-premier-us-2026-12",
+      "cardID": "chase-ink-business-premier-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 100000
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-ink-business-unlimited-us-2026-12",
+      "cardID": "chase-ink-business-unlimited-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 75000
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-marriott-bonvoy-bold-us-2026-12",
+      "cardID": "chase-marriott-bonvoy-bold-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Not available if you have, or lately got a bonus on, certain other Marriott Bonvoy cards (Chase or Amex). See the offer details.",
+          "fr": "Non offert si vous avez certaines autres cartes Marriott Bonvoy (Chase ou Amex) ou avez reçu récemment leur prime. Voir les détails de l'offre."
+        }
+      ]
+    },
+    {
+      "id": "chase-marriott-bonvoy-bountiful-us-2026-12",
+      "cardID": "chase-marriott-bonvoy-bountiful-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 85000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-marriott-bonvoy-bountiful-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "Not available if you have, or lately got a bonus on, certain other Marriott Bonvoy cards (Chase or Amex). See the offer details.",
+          "fr": "Non offert si vous avez certaines autres cartes Marriott Bonvoy (Chase ou Amex) ou avez reçu récemment leur prime. Voir les détails de l'offre."
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-preferred-us-2026-12",
+      "cardID": "chase-sapphire-preferred-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "chase-ur-us"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-sapphire-reserve-for-business-us-2026-12",
+      "cardID": "chase-sapphire-reserve-for-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 200000,
+        "programID": "chase-ur-us"
+      },
+      "spend": {
+        "minor": 3000000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.chase.com/sapphire-cards/business/reserve",
+      "sourceURL": "https://creditcards.chase.com/all-credit-cards",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-sapphire-reserve-us-2026-12",
+      "cardID": "chase-sapphire-reserve-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 100000,
+        "programID": "chase-ur-us"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "sourceURL": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-southwest-performance-business-us-2026-12",
+      "cardID": "chase-southwest-performance-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "southwest"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-southwest-premier-business-us-2026-12",
+      "cardID": "chase-southwest-premier-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "southwest"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-plus-us-2026-12",
+      "cardID": "chase-southwest-rapid-rewards-plus-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "southwest"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-southwest-rapid-rewards-plus-us",
+            "chase-southwest-rapid-rewards-premier-us",
+            "chase-southwest-rapid-rewards-priority-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-premier-us-2026-12",
+      "cardID": "chase-southwest-rapid-rewards-premier-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 85000,
+        "programID": "southwest"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-southwest-rapid-rewards-plus-us",
+            "chase-southwest-rapid-rewards-premier-us",
+            "chase-southwest-rapid-rewards-priority-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-southwest-rapid-rewards-priority-us-2026-12",
+      "cardID": "chase-southwest-rapid-rewards-priority-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 90000,
+        "programID": "southwest"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-southwest-rapid-rewards-plus-us",
+            "chase-southwest-rapid-rewards-premier-us",
+            "chase-southwest-rapid-rewards-priority-us"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "chase-united-business-us-2026-12",
+      "cardID": "chase-united-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 90000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-business-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an employee card in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez une carte d’employé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-united-club-business-us-2026-12",
+      "cardID": "chase-united-club-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 90000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-club-business-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an employee card in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez une carte d’employé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-united-club-us-2026-12",
+      "cardID": "chase-united-club-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 90000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-club-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-united-explorer-us-2026-12",
+      "cardID": "chase-united-explorer-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 70000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-explorer-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-united-gateway-us-2026-12",
+      "cardID": "chase-united-gateway-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 40000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-gateway-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-united-quest-us-2026-12",
+      "cardID": "chase-united-quest-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 80000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+      "sourceURL": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "chase-united-quest-us"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
+          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "chase-world-of-hyatt-business-us-2026-12",
+      "cardID": "chase-world-of-hyatt-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 70000,
+        "programID": "hyatt"
+      },
+      "spend": {
+        "minor": 700000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+      "sourceURL": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+      "checkedOn": "2026-12-11"
+    },
+    {
+      "id": "freedom-flex-us-2026-12",
+      "cardID": "freedom-flex-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "sourceURL": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "checkedOn": "2026-12-11",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "freedom-flex-us"
+          ],
+          "months": 24
+        }
+      ]
+    }
+  ]
 }
