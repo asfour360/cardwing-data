@@ -174,6 +174,8 @@ URL_LISTS = {
         "catsa-acsta.gc.ca", "flysfo.com", "mspairport.com", "metroairport.com", "flypdx.com", "bwiairport.com",
         "phl.org", "flyreagan.com", "flydulles.com", "clevelandairport.com", "flyjacksonville.com",
     ],
+    # RemoteURLPolicy.airportStatusHosts (app 1.6+): the only hosts `airportStatus.url` may name (the FAA's).
+    "airportStatusHosts": ["nasstatus.faa.gov", "www.fly.faa.gov"],
 }
 HOST_PATH_PREFIXES = {"asfour360.github.io": "/cardwing-photos/"}  # RemoteURLPolicy.hostPathPrefixes
 
@@ -512,6 +514,12 @@ class AppRepo:
                     stale.append("URL allowlists")
                     URL_SETS.clear()
                     URL_SETS.update(theirs)
+                    URL_SETS["airportStatusHosts"] = set(URL_LISTS["airportStatusHosts"])
+                # Read on its own: an app branch from before airport delays has no such list (then the copy here is used).
+                got = swift_string_set(t, "airportStatusHosts", set())
+                if got is not None and set(got[0]) != URL_SETS["airportStatusHosts"]:
+                    stale.append("airportStatusHosts")
+                    URL_SETS["airportStatusHosts"] = set(got[0])
             m = re.search(r'hostPathPrefixes[^=]*=\s*\[(.*?)\]', t, re.S)
             if m:
                 pairs = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', m.group(1)))
@@ -560,6 +568,7 @@ def build_url_sets():
         "loungeDomains": set(L["loungeDomains"]),
         "loungeHosts": set(L["loungeHosts"]),
         "securityWaitDomains": set(L["securityWaitDomains"]),
+        "airportStatusHosts": set(L["airportStatusHosts"]),
     }
 
 
@@ -583,6 +592,7 @@ def purpose_lists(purpose):
         "statusMatchPage": (S["statusMatchDomains"], set()),
         "pageLink": (S["brandDomains"] | {"flytrippers.com"}, S["cardHosts"]),
         "securityWait": (S["securityWaitDomains"], set()),
+        "airportStatus": (set(), S["airportStatusHosts"]),
     }[purpose]
 
 
@@ -1639,6 +1649,37 @@ def check_app(data, app, report):
         for k, v in (al.items() if isinstance(al, dict) else []):
             if not airline_code(k) or not link_ok(v, False):
                 section_error("flightStatus", f"flightStatus.airlines.{k}", "airline code -> { url (https), urlFR? }; placeholders {flight} {number} {date} {yyyymmdd} only")
+
+    # 1.6: airport delays (the FAA's airport status file). The app turns the feature off for a url that is
+    # not https on its built-in FAA hosts, clamps the two times and ignores unknown keys; 1.5 ignores the section.
+    ast = typed("airportStatus", dict)
+    if ast is not None:
+        where = f"{W} airportStatus"
+        if not isinstance(ast.get("enabled"), bool):
+            report.error(f"{where}.enabled", "must be true or false; anything else turns airport delays OFF")
+        why = url_problem(ast.get("url"), "airportStatus")
+        if why:
+            report.error(f"{where}.url", f"{why}; the app fetches nothing (airport delays OFF)")
+        elif any(ch in ast["url"] for ch in "?#{}%\\") or ".." in urlsplit(ast["url"]).path.split("/"):
+            report.error(f"{where}.url", "must be a plain address: no ?query, #fragment, {placeholder}, % or .. (nothing about the user is sent); the app fetches nothing (airport delays OFF)")
+        for key, low, high in (("cacheSeconds", 60, 3600), ("staleSeconds", 120, 7200)):
+            v = ast.get(key)
+            if v is None and key == "staleSeconds":
+                continue
+            if isinstance(v, bool) or not isinstance(v, int) or not low <= v <= high:
+                report.error(f"{where}.{key}", f"must be a whole number from {low} to {high} (seconds)")
+        # The values the app really uses: no staleSeconds means 900 (AirportStatus.defaultStaleSeconds).
+        cache, stale = ast.get("cacheSeconds"), ast.get("staleSeconds", 900)
+        if all(isinstance(v, int) and not isinstance(v, bool) for v in (cache, stale)) and stale < cache:
+            report.error(f"{where}.cacheSeconds", f"is longer than staleSeconds ({stale}{'' if 'staleSeconds' in ast else ', the default'}): "
+                         "a phone would keep a file it may no longer show and read the FAA's again every minute; keep cacheSeconds at or under staleSeconds")
+        src = ast.get("source")
+        if not isinstance(src, str) or not src.strip() or len(src) > 40 or "\n" in src:
+            report.error(f"{where}.source", "must be a short name (1-40 characters, one line), e.g. \"FAA\"")
+        for extra in sorted(set(ast) - {"enabled", "url", "cacheSeconds", "staleSeconds", "source"}):
+            report.warn(f"{where}", f"unknown key {extra!r} (the app ignores it): a typo?")
+        if ast.get("enabled") is False:
+            report.warn(where, "enabled is false: airport delays are OFF for everyone")
 
     for i, s in enumerate(typed("pointsGuySources", list) or []):
         if not isinstance(s, dict) or any(blank(s.get(f)) for f in ("match", "id", "name")):
