@@ -1,10 +1,1942 @@
 {
   "format": "cardwing-signup-offers",
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "enabled": true,
   "maxAgeDays": 45,
   "offers": [
+    {
+      "id": "american-airlines-aadvantage-mileup-us-2026-12",
+      "cardID": "american-airlines-aadvantage-mileup-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 15000,
+        "programID": "american"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "american-airlines-aadvantage-mileup-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Citi also gives a $100 statement credit with this bonus.",
+          "fr": "Citi donne aussi un crédit de 100 $ au relevé avec cette prime."
+        }
+      ]
+    },
+    {
+      "id": "amex-aeroplan-business-reserve-can-2026-12",
+      "cardID": "amex-aeroplan-business-reserve-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 65000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 1050000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/credit-cards/aeroplan-business-reserve-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/credit-cards/aeroplan-business-reserve-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-aeroplan-business-reserve-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 25,000 points when you spend $3,500 in month 13.",
+          "fr": "Premier palier seulement. Amex ajoute 25 000 points si vous dépensez 3 500 $ au 13e mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "amex-aeroplan-can-2026-12",
+      "cardID": "amex-aeroplan-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 35000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 750000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/en-ca/charge-cards/aeroplan-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/charge-cards/aeroplan-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-aeroplan-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 10,000 points when you spend $1,000 in month 13.",
+          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 1 000 $ au 13e mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "amex-aeroplan-reserve-can-2026-12",
+      "cardID": "amex-aeroplan-reserve-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 750000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/credit-cards/aeroplan-reserve/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/credit-cards/aeroplan-reserve/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-aeroplan-reserve-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 25,000 points when you spend $2,500 in month 13.",
+          "fr": "Premier palier seulement. Amex ajoute 25 000 points si vous dépensez 2 500 $ au 13e mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "amex-business-gold-rewards-can-2026-12",
+      "cardID": "amex-business-gold-rewards-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "amex-mr-can"
+      },
+      "spend": {
+        "minor": 750000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/charge-cards/small-business-gold-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/charge-cards/small-business-gold-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-business-gold-rewards-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 20,000 points when you spend $30,000 in the first 12 months.",
+          "fr": "Premier palier seulement. Amex ajoute 20 000 points si vous dépensez 30 000 $ dans les 12 premiers mois."
+        }
+      ]
+    },
+    {
+      "id": "amex-business-green-rewards-us-2026-12",
+      "cardID": "amex-business-green-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 15000,
+        "programID": "amex-mr-us"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-business-green-rewards-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-business-platinum-can-2026-12",
+      "cardID": "amex-business-platinum-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "amex-mr-can"
+      },
+      "spend": {
+        "minor": 1500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/charge-cards/small-business-platinum-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/charge-cards/small-business-platinum-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-business-platinum-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 40,000 points when you make a purchase in months 15 to 17.",
+          "fr": "Premier palier seulement. Amex ajoute 40 000 points si vous faites un achat entre le 15e et le 17e mois."
+        }
+      ]
+    },
+    {
+      "id": "amex-delta-skymiles-blue-us-2026-12",
+      "cardID": "amex-delta-skymiles-blue-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 10000,
+        "programID": "delta"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
+          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+        }
+      ]
+    },
+    {
+      "id": "amex-green-can-2026-12",
+      "cardID": "amex-green-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "amex-mr-can"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/credit-cards/green-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/credit-cards/green-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-green-can"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors-aspire-us-2026-12",
+      "cardID": "amex-hilton-honors-aspire-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 200000,
+        "programID": "hilton"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-14",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-hilton-honors-aspire-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors-business-us-2026-12",
+      "cardID": "amex-hilton-honors-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 150000,
+        "programID": "hilton"
+      },
+      "spend": {
+        "minor": 800000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-14",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-hilton-honors-business-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Points only. Amex also gives one Hilton Free Night Reward with this offer.",
+          "fr": "Points seulement. Amex ajoute une nuit gratuite Hilton (Free Night Reward) à cette offre."
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors-can-2026-12",
+      "cardID": "amex-hilton-honors-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "hilton"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/campaigns/hilton-honors/apply/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/campaigns/hilton-honors/apply/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-hilton-honors-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Amex also gives a Free Night Reward at the same spend, and 10,000 points when you spend $500 in month 13.",
+          "fr": "Amex offre aussi une nuitée gratuite pour la même dépense, et 10 000 points si vous dépensez 500 $ au 13e mois."
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors-surpass-us-2026-12",
+      "cardID": "amex-hilton-honors-surpass-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 130000,
+        "programID": "hilton"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-14",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-hilton-honors-surpass-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Points only. Amex also gives one Hilton Free Night Reward with this offer.",
+          "fr": "Points seulement. Amex ajoute une nuit gratuite Hilton (Free Night Reward) à cette offre."
+        }
+      ]
+    },
+    {
+      "id": "amex-hilton-honors-us-2026-12",
+      "cardID": "amex-hilton-honors-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 70000,
+        "programID": "hilton"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-14",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-hilton-honors-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Points only. Amex also gives one Hilton Free Night Reward with this offer.",
+          "fr": "Points seulement. Amex ajoute une nuit gratuite Hilton (Free Night Reward) à cette offre."
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-bonvoy-bevy-us-2026-12",
+      "cardID": "amex-marriott-bonvoy-bevy-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 85000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
+          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-bonvoy-brilliant-us-2026-12",
+      "cardID": "amex-marriott-bonvoy-brilliant-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 100000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
+          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-bonvoy-business-can-2026-12",
+      "cardID": "amex-marriott-bonvoy-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 70000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/credit-cards/marriott-bonvoy-business-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/credit-cards/marriott-bonvoy-business-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-marriott-bonvoy-business-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 10,000 points when you spend $1,000 in month 13.",
+          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 1 000 $ au 13e mois."
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-bonvoy-business-us-2026-12",
+      "cardID": "amex-marriott-bonvoy-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-marriott-bonvoy-business-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Not available if you have, or lately got a bonus on, certain Marriott Bonvoy cards from Chase. See the offer details.",
+          "fr": "Non offert si vous avez certaines cartes Marriott Bonvoy de Chase ou avez reçu récemment leur prime. Voir les détails de l'offre."
+        }
+      ]
+    },
+    {
+      "id": "amex-marriott-bonvoy-can-2026-12",
+      "cardID": "amex-marriott-bonvoy-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "marriott"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/credit-cards/marriott-bonvoy-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/credit-cards/marriott-bonvoy-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-marriott-bonvoy-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 10,000 points when you spend $500 in month 13.",
+          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 500 $ au 13e mois."
+        }
+      ]
+    },
+    {
+      "id": "amex-morgan-stanley-platinum-us-2026-12",
+      "cardID": "amex-morgan-stanley-platinum-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "amex-mr-us"
+      },
+      "spend": {
+        "minor": 1200000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://apply.americanexpress.com/amex-morgan-stanley%20-credit-cards/?page_url=38",
+      "sourceURL": "https://apply.americanexpress.com/amex-morgan-stanley%20-credit-cards/?page_url=38",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-morgan-stanley-platinum-us",
+            "amex-platinum-us",
+            "amex-schwab-platinum-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Only for Morgan Stanley (or E*TRADE) clients with an eligible account.",
+          "fr": "Réservée aux clients de Morgan Stanley (ou E*TRADE) qui ont un compte admissible."
+        }
+      ]
+    },
+    {
+      "id": "amex-platinum-can-2026-12",
+      "cardID": "amex-platinum-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 70000,
+        "programID": "amex-mr-can"
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/",
+      "sourceURL": "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "amex-platinum-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Amex adds 30,000 points when you make a purchase in months 15 to 17.",
+          "fr": "Premier palier seulement. Amex ajoute 30 000 points si vous faites un achat entre le 15e et le 17e mois."
+        }
+      ]
+    },
+    {
+      "id": "barclays-aarp-essential-rewards-mastercard-us-2026-12",
+      "cardID": "barclays-aarp-essential-rewards-mastercard-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 10000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/aarp-essential-rewards-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-breeze-easy-visa-us-2026-12",
+      "cardID": "barclays-breeze-easy-visa-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 40000,
+        "programID": "breeze"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-emirates-skywards-premium-us-2026-12",
+      "cardID": "barclays-emirates-skywards-premium-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 50000,
+        "programID": "emirates"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-emirates-skywards-rewards-us-2026-12",
+      "cardID": "barclays-emirates-skywards-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 40000,
+        "programID": "emirates"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-frontier-airlines-world-mastercard-us-2026-12",
+      "cardID": "barclays-frontier-airlines-world-mastercard-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 50000,
+        "programID": "frontier"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Pay the annual fee in full in the same 90 days to get the bonus.",
+          "fr": "Payez les frais annuels en entier dans les mêmes 90 jours pour obtenir la prime."
+        },
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-gm-rewards-mastercard-us-2026-12",
+      "cardID": "barclays-gm-rewards-mastercard-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 30000,
+        "programID": "gm-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/general-motors/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/general-motors/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-jetblue-business-us-2026-12",
+      "cardID": "barclays-jetblue-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "jetblue"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Pay the annual fee in full in the same 90 days to get the bonus.",
+          "fr": "Payez les frais annuels en entier dans les mêmes 90 jours pour obtenir la prime."
+        }
+      ]
+    },
+    {
+      "id": "barclays-jetblue-plus-us-2026-12",
+      "cardID": "barclays-jetblue-plus-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "jetblue"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Pay the annual fee in full in the same 90 days to get the bonus.",
+          "fr": "Payez les frais annuels en entier dans les mêmes 90 jours pour obtenir la prime."
+        },
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-jetblue-premier-us-2026-12",
+      "cardID": "barclays-jetblue-premier-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "jetblue"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Pay the annual fee in full in the same 90 days to get the bonus.",
+          "fr": "Payez les frais annuels en entier dans les mêmes 90 jours pour obtenir la prime."
+        },
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-jetblue-us-2026-12",
+      "cardID": "barclays-jetblue-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "jetblue"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "You may not get this bonus if you have or had an account in this Barclays card program.",
+          "fr": "Prime possiblement refusée si vous avez ou avez eu un compte dans ce programme de cartes Barclays."
+        }
+      ]
+    },
+    {
+      "id": "barclays-wyndham-rewards-earner-business-us-2026-12",
+      "cardID": "barclays-wyndham-rewards-earner-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "wyndham"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Pay the annual fee in full in the same 90 days to get the bonus.",
+          "fr": "Payez les frais annuels en entier dans les mêmes 90 jours pour obtenir la prime."
+        }
+      ]
+    },
+    {
+      "id": "barclays-wyndham-rewards-earner-plus-us-2026-12",
+      "cardID": "barclays-wyndham-rewards-earner-plus-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "wyndham"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "First tier only. Barclays adds 45,000 points after you spend $500 at Hotels by Wyndham in the first 180 days.",
+          "fr": "Premier palier seulement. Barclays ajoute 45 000 points après 500 $ d'achats aux Hotels by Wyndham dans les 180 premiers jours."
+        }
+      ]
+    },
+    {
+      "id": "barclays-wyndham-rewards-earner-us-2026-12",
+      "cardID": "barclays-wyndham-rewards-earner-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "wyndham"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
+      "sourceURL": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bilt-palladium-us-2026-12",
+      "cardID": "bilt-palladium-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "bilt-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bilt.com/card/palladium",
+      "sourceURL": "https://www.bilt.com/card/palladium",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Rent and mortgage payments do not count. The offer also gives Gold status and $300 in Bilt Cash on approval.",
+          "fr": "Le loyer et l'hypothèque ne comptent pas. L'offre donne aussi le statut Gold et 300 $ en Bilt Cash à l'approbation."
+        }
+      ]
+    },
+    {
+      "id": "bmo-ascend-world-elite-business-mastercard-can-2026-12",
+      "cardID": "bmo-ascend-world-elite-business-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "bmo-can"
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-ascend-world-elite-business-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-ascend-world-elite-business-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-06-03",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-ascend-world-elite-business-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 50,000 points at $20,000 in 180 days and 50,000 at $30,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 50 000 points à 20 000 $ en 180 jours et 50 000 à 30 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-ascend-world-elite-mastercard-can-2026-12",
+      "cardID": "bmo-ascend-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "bmo-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-ascend-world-elite-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-ascend-world-elite-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-ascend-world-elite-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 20,000 points at $10,000 in 180 days and 35,000 at $20,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 20 000 points à 10 000 $ en 180 jours et 35 000 à 20 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-blue-rewards-business-mastercard-can-2026-12",
+      "cardID": "bmo-blue-rewards-business-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 30000,
+        "programID": "blue-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-blue-rewards-business-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-blue-rewards-business-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-06-03",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-blue-rewards-business-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-blue-rewards-mastercard-can-2026-12",
+      "cardID": "bmo-blue-rewards-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "blue-can"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-blue-rewards-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-blue-rewards-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-blue-rewards-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-blue-rewards-world-elite-business-mastercard-can-2026-12",
+      "cardID": "bmo-blue-rewards-world-elite-business-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "blue-can"
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-blue-rewards-world-elite-business-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/business/credit-cards/bmo-blue-rewards-world-elite-business-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-12-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-blue-rewards-world-elite-business-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 50,000 points at $20,000 in 180 days and 50,000 at $30,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 50 000 points à 20 000 $ en 180 jours et 50 000 à 30 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-blue-rewards-world-elite-mastercard-can-2026-12",
+      "cardID": "bmo-blue-rewards-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "blue-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-blue-rewards-world-elite-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-blue-rewards-world-elite-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-blue-rewards-world-elite-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 20,000 points at $10,000 in 180 days and 35,000 at $20,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 20 000 points à 10 000 $ en 180 jours et 35 000 à 20 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-eclipse-visa-infinite-can-2026-12",
+      "cardID": "bmo-eclipse-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 30000,
+        "programID": "bmo-can"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/main/personal/credit-cards/bmo-eclipse-visa-infinite/",
+      "sourceURL": "https://www.bmo.com/main/personal/credit-cards/bmo-eclipse-visa-infinite/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-eclipse-visa-infinite-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 20,000 points at $7,000 in 180 days and 20,000 at $12,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 20 000 points à 7 000 $ en 180 jours et 20 000 à 12 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-eclipse-visa-infinite-privilege-can-2026-12",
+      "cardID": "bmo-eclipse-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "bmo-can"
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-eclipse-visa-infinite-privilege/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-eclipse-visa-infinite-privilege/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-eclipse-visa-infinite-privilege-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 40,000 points at $20,000 in 180 days and 80,000 at $40,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 40 000 points à 20 000 $ en 180 jours et 80 000 à 40 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-viporter-mastercard-can-2026-12",
+      "cardID": "bmo-viporter-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "porter"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-viporter-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 15,000 points at $6,000 in 180 days and 15,000 at $10,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 15 000 points à 6 000 $ en 180 jours et 15 000 à 10 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-viporter-world-elite-mastercard-can-2026-12",
+      "cardID": "bmo-viporter-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "porter"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-world-elite-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-world-elite-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-viporter-world-elite-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 20,000 points at $9,000 in 180 days and 30,000 at $18,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 20 000 points à 9 000 $ en 180 jours et 30 000 à 18 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bmo-viporter-world-mastercard-can-2026-12",
+      "cardID": "bmo-viporter-world-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "porter"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-mastercard/",
+      "sourceURL": "https://www.bmo.com/en-ca/main/personal/credit-cards/bmo-viporter-mastercard/",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-11-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "bmo-viporter-world-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "BMO counts 110 days, not 3 months. It adds 15,000 points at $6,000 in 180 days and 15,000 at $10,000 in 12 months.",
+          "fr": "BMO compte 110 jours, et non 3 mois. S'ajoutent 15 000 points à 6 000 $ en 180 jours et 15 000 à 10 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "bofa-air-france-klm-world-elite-mastercard-us-2026-12",
+      "cardID": "bofa-air-france-klm-world-elite-mastercard-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 50000,
+        "programID": "flying-blue"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "The offer also gives 100 Flying Blue XP.",
+          "fr": "L'offre donne aussi 100 XP Flying Blue."
+        }
+      ]
+    },
+    {
+      "id": "bofa-atmos-rewards-summit-us-2026-12",
+      "cardID": "bofa-atmos-rewards-summit-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 80000,
+        "programID": "atmos"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "The offer also gives a 25,000-point Global Companion Award after the same spending.",
+          "fr": "L'offre donne aussi un Global Companion Award de 25 000 points après les mêmes achats."
+        }
+      ]
+    },
+    {
+      "id": "bofa-atmos-rewards-visa-signature-business-us-2026-12",
+      "cardID": "bofa-atmos-rewards-visa-signature-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 90000,
+        "programID": "atmos"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://business.bankofamerica.com/en/credit-cards/atmos-rewards",
+      "sourceURL": "https://business.bankofamerica.com/en/credit-cards/atmos-rewards",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-business-advantage-customized-cash-rewards-us-2026-12",
+      "cardID": "bofa-business-advantage-customized-cash-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 50000
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-customized-cash-rewards",
+      "sourceURL": "https://business.bankofamerica.com/en/credit-cards/business-advantage-customized-cash-rewards",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-business-advantage-travel-rewards-us-2026-12",
+      "cardID": "bofa-business-advantage-travel-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "bofa-travel-us"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-travel-rewards",
+      "sourceURL": "https://business.bankofamerica.com/en/credit-cards/business-advantage-travel-rewards",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-business-advantage-unlimited-cash-rewards-us-2026-12",
+      "cardID": "bofa-business-advantage-unlimited-cash-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 50000
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+      "sourceURL": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-customized-cash-rewards-for-students-us-2026-12",
+      "cardID": "bofa-customized-cash-rewards-for-students-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/student-cash-back-credit-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-customized-cash-rewards-us-2026-12",
+      "cardID": "bofa-customized-cash-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-premium-rewards-elite-us-2026-12",
+      "cardID": "bofa-premium-rewards-elite-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "bofa-premium-us"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-premium-rewards-us-2026-12",
+      "cardID": "bofa-premium-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "bofa-premium-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "bofa-travel-rewards-us-2026-12",
+      "cardID": "bofa-travel-rewards-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 25000,
+        "programID": "bofa-travel-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "sourceURL": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "checkedOn": "2026-12-12"
+    },
+    {
+      "id": "capital-one-quicksilver-student-us-2026-12",
+      "cardID": "capital-one-quicksilver-student-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 10000
+      },
+      "spend": {
+        "minor": 30000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-quicksilver-student-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Limited-time offer. The bank's page gives no end date.",
+          "fr": "Offre d'une durée limitée. La page de la banque ne donne pas de date de fin."
+        }
+      ]
+    },
+    {
+      "id": "capital-one-quicksilver-us-2026-12",
+      "cardID": "capital-one-quicksilver-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-quicksilver-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "capital-one-savor-student-us-2026-12",
+      "cardID": "capital-one-savor-student-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 10000
+      },
+      "spend": {
+        "minor": 30000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/savor-student/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/savor-student/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-savor-student-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Limited-time offer. The bank's page gives no end date.",
+          "fr": "Offre d'une durée limitée. La page de la banque ne donne pas de date de fin."
+        }
+      ]
+    },
+    {
+      "id": "capital-one-savor-us-2026-12",
+      "cardID": "capital-one-savor-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/savor/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/savor/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-savor-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "capital-one-spark-cash-plus-us-2026-12",
+      "cardID": "capital-one-spark-cash-plus-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 200000
+      },
+      "spend": {
+        "minor": 3000000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "sourceURL": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-spark-cash-plus-us",
+            "capital-one-spark-cash-select-us",
+            "capital-one-spark-cash-us",
+            "capital-one-spark-classic-us",
+            "capital-one-venture-business-us",
+            "capital-one-venture-x-business-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Capital One adds a $2,000 cash bonus for every $500,000 in purchases in the first year.",
+          "fr": "Premier palier seulement. Capital One ajoute une prime de 2 000 $ pour chaque tranche de 500 000 $ d'achats la première année."
+        }
+      ]
+    },
+    {
+      "id": "capital-one-spark-cash-select-us-2026-12",
+      "cardID": "capital-one-spark-cash-select-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 75000
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+      "sourceURL": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-spark-cash-plus-us",
+            "capital-one-spark-cash-select-us",
+            "capital-one-spark-cash-us",
+            "capital-one-spark-classic-us",
+            "capital-one-venture-business-us",
+            "capital-one-venture-x-business-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capital-one-spark-cash-us-2026-12",
+      "cardID": "capital-one-spark-cash-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 100000
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "USD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
+      "sourceURL": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-spark-cash-plus-us",
+            "capital-one-spark-cash-select-us",
+            "capital-one-spark-cash-us",
+            "capital-one-spark-classic-us",
+            "capital-one-venture-business-us",
+            "capital-one-venture-x-business-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-business-us-2026-12",
+      "cardID": "capital-one-venture-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 100000,
+        "programID": "capital-one-us"
+      },
+      "spend": {
+        "minor": 1000000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/small-business/credit-cards/venture-business/",
+      "sourceURL": "https://www.capitalone.com/small-business/credit-cards/venture-business/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-spark-cash-plus-us",
+            "capital-one-spark-cash-select-us",
+            "capital-one-spark-cash-us",
+            "capital-one-spark-classic-us",
+            "capital-one-venture-business-us",
+            "capital-one-venture-x-business-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-us-2026-12",
+      "cardID": "capital-one-venture-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 75000,
+        "programID": "capital-one-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/venture/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-venture-us",
+            "venture-x-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-x-business-us-2026-12",
+      "cardID": "capital-one-venture-x-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 150000,
+        "programID": "capital-one-us"
+      },
+      "spend": {
+        "minor": 4000000,
+        "currency": "USD",
+        "months": 4
+      },
+      "url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+      "sourceURL": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-spark-cash-plus-us",
+            "capital-one-spark-cash-select-us",
+            "capital-one-spark-cash-us",
+            "capital-one-spark-classic-us",
+            "capital-one-venture-business-us",
+            "capital-one-venture-x-business-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Limited-time offer (no end date given): 150,000 more miles and a $1,000 Capital One Business Travel credit after $120,000 in purchases in the first 4 months.",
+          "fr": "Premier palier seulement. Offre limitée (sans date de fin) : 150 000 milles de plus et un crédit Capital One Business Travel de 1 000 $ après 120 000 $ d'achats en 4 mois."
+        }
+      ]
+    },
+    {
+      "id": "capital-one-ventureone-us-2026-12",
+      "cardID": "capital-one-ventureone-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 20000,
+        "programID": "capital-one-us"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/ventureone/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/ventureone/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "capital-one-ventureone-us",
+            "capital-one-venture-us",
+            "venture-x-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "cathay-world-elite-mastercard-by-neo-can-2026-12",
+      "cardID": "cathay-world-elite-mastercard-by-neo-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "miles",
+        "amount": 35000,
+        "programID": "cathay"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://cathay.neofinancial.com/",
+      "sourceURL": "https://cathay.neofinancial.com/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "cathay-world-elite-mastercard-by-neo-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "15,000 of these miles come when you activate the card. The card is not available in Quebec.",
+          "fr": "15 000 de ces milles sont versés à l'activation de la carte. La carte n'est pas offerte au Québec."
+        }
+      ]
+    },
     {
       "id": "chase-aer-lingus-visa-signature-us-2026-12",
       "cardID": "chase-aer-lingus-visa-signature-us",
@@ -784,6 +2716,661 @@
       "checkedOn": "2026-12-11"
     },
     {
+      "id": "cibc-adapta-mastercard-can-2026-12",
+      "cardID": "cibc-adapta-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 6000,
+        "programID": "adapta-can"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/special-offers/adapta-mastercard.html",
+      "sourceURL": "https://www.cibc.com/en/special-offers/adapta-mastercard.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "3,000 of these points come after your first purchase.",
+          "fr": "3 000 de ces points sont versés après votre premier achat."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aeroplan-visa-business-can-2026-12",
+      "cardID": "cibc-aeroplan-visa-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 35000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 750000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.cibc.com/en/business/credit-cards/aeroplan-visa-business.html",
+      "sourceURL": "https://www.cibc.com/en/business/credit-cards/aeroplan-visa-business.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "10,000 of these points come after your first purchase.",
+          "fr": "10 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds 40,000 points when you spend $40,000 in 12 months. The annual fee is rebated for the first 2 years.",
+          "fr": "CIBC ajoute 40 000 points si vous dépensez 40 000 $ en 12 mois. Les frais annuels sont remboursés les 2 premières années."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aeroplan-visa-can-2026-12",
+      "cardID": "cibc-aeroplan-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 5000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "2,500 of these points come after your first purchase.",
+          "fr": "2 500 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds a 5,000-point anniversary bonus when you spend $10,000 in 12 months.",
+          "fr": "CIBC ajoute une prime anniversaire de 5 000 points si vous dépensez 10 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aeroplan-visa-for-students-can-2026-12",
+      "cardID": "cibc-aeroplan-visa-for-students-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 5000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-for-students.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-for-students.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "2,500 of these points come after your first purchase.",
+          "fr": "2 500 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds a 5,000-point anniversary bonus when you spend $10,000 in 12 months.",
+          "fr": "CIBC ajoute une prime anniversaire de 5 000 points si vous dépensez 10 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aeroplan-visa-infinite-can-2026-12",
+      "cardID": "cibc-aeroplan-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 25000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "10,000 of these points come after your first purchase.",
+          "fr": "10 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds a 25,000-point anniversary bonus when you spend $12,000 in 12 months.",
+          "fr": "CIBC ajoute une prime anniversaire de 25 000 points si vous dépensez 12 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aeroplan-visa-infinite-privilege-can-2026-12",
+      "cardID": "cibc-aeroplan-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 2
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-privilege-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-privilege-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "First tier only. CIBC adds 40,000 points at $5,000 in 4 months and a 50,000-point anniversary bonus at $25,000 in 12 months.",
+          "fr": "Premier palier seulement. CIBC ajoute 40 000 points à 5 000 $ en 4 mois et une prime anniversaire de 50 000 points à 25 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-gold-visa-can-2026-12",
+      "cardID": "cibc-aventura-gold-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 35000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-gold-visa-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-gold-visa-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "15,000 of these points come after your first purchase.",
+          "fr": "15 000 de ces points sont versés après votre premier achat."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-visa-can-2026-12",
+      "cardID": "cibc-aventura-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "CIBC adds 2,500 points when you complete five set activities within 60 days of approval.",
+          "fr": "CIBC ajoute 2 500 points si vous faites cinq activités précises dans les 60 jours suivant l'approbation."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-visa-for-business-can-2026-12",
+      "cardID": "cibc-aventura-visa-for-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 0,
+        "currency": "CAD",
+        "months": 1
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.cibc.com/en/business/credit-cards/aventura-visa.html",
+      "sourceURL": "https://www.cibc.com/en/business/credit-cards/aventura-visa.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "The points come after your first purchase, at any time.",
+          "fr": "Les points sont versés après votre premier achat, peu importe quand."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds 50,000 points when you spend $40,000 in 12 months. The annual fee is rebated for the first 2 years.",
+          "fr": "CIBC ajoute 50 000 points si vous dépensez 40 000 $ en 12 mois. Les frais annuels sont remboursés les 2 premières années."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-visa-for-students-can-2026-12",
+      "cardID": "cibc-aventura-visa-for-students-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-for-students.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-for-students.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "CIBC adds 2,500 points when you complete five set activities within 60 days of approval.",
+          "fr": "CIBC ajoute 2 500 points si vous faites cinq activités précises dans les 60 jours suivant l'approbation."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-visa-infinite-can-2026-12",
+      "cardID": "cibc-aventura-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 35000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "15,000 of these points come after your first purchase.",
+          "fr": "15 000 de ces points sont versés après votre premier achat."
+        }
+      ]
+    },
+    {
+      "id": "cibc-aventura-visa-infinite-privilege-can-2026-12",
+      "cardID": "cibc-aventura-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "cibc-can"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "CAD",
+        "months": 4
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-privilege-card.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-privilege-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "25,000 of these points come when you reach $3,000.",
+          "fr": "25 000 de ces points sont versés dès 3 000 $ d'achats."
+        },
+        {
+          "kind": "note",
+          "en": "CIBC adds a 30,000-point anniversary bonus when you spend $25,000 in 12 months.",
+          "fr": "CIBC ajoute une prime anniversaire de 30 000 points si vous dépensez 25 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "cibc-costco-business-mastercard-can-2026-12",
+      "cardID": "cibc-costco-business-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 10000
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.cibc.com/en/business/credit-cards/costco-mastercard-business.html",
+      "sourceURL": "https://www.cibc.com/en/business/credit-cards/costco-mastercard-business.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2026-12-21",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "CIBC counts 120 days, not 3 months. It adds a $30 statement credit for a first purchase and eStatements within 90 days.",
+          "fr": "CIBC compte 120 jours, et non 3 mois. S'ajoute un crédit de 30 $ pour un premier achat et l'inscription aux relevés électroniques dans les 90 jours."
+        }
+      ]
+    },
+    {
+      "id": "cibc-costco-mastercard-can-2026-12",
+      "cardID": "cibc-costco-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 3000
+      },
+      "spend": {
+        "minor": 0,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/costco-mastercard.html",
+      "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/costco-mastercard.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2026-12-21",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Statement credit: make a first purchase and enroll for eStatements within 90 days of opening the account.",
+          "fr": "Crédit sur le relevé : faites un premier achat et inscrivez-vous aux relevés électroniques dans les 90 jours suivant l'ouverture."
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-business-us-2026-12",
+      "cardID": "citi-aadvantage-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 75000,
+        "programID": "american"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 5
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-aadvantage-business-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Limited-time offer. The bank's page gives no end date.",
+          "fr": "Offre d'une durée limitée. La page de la banque ne donne pas de date de fin."
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-executive-us-2026-12",
+      "cardID": "citi-aadvantage-executive-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 80000,
+        "programID": "american"
+      },
+      "spend": {
+        "minor": 800000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-aadvantage-executive-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-globe-us-2026-12",
+      "cardID": "citi-aadvantage-globe-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 60000,
+        "programID": "american"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-aadvantage-globe-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "citi-aadvantage-platinum-select-us-2026-12",
+      "cardID": "citi-aadvantage-platinum-select-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 80000,
+        "programID": "american"
+      },
+      "spend": {
+        "minor": 350000,
+        "currency": "USD",
+        "months": 4
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-aadvantage-platinum-select-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Limited-time offer. The bank's page gives no end date.",
+          "fr": "Offre d'une durée limitée. La page de la banque ne donne pas de date de fin."
+        }
+      ]
+    },
+    {
+      "id": "citi-at-t-points-plus-us-2026-12",
+      "cardID": "citi-at-t-points-plus-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-at-t-points-plus-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Paid as a $200 statement credit.",
+          "fr": "Versé sous forme de crédit de 200 $ au relevé."
+        }
+      ]
+    },
+    {
+      "id": "citi-double-cash-us-2026-12",
+      "cardID": "citi-double-cash-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 75000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-double-cash-us"
+          ],
+          "months": 48
+        },
+        {
+          "kind": "note",
+          "en": "Citi's page calls it a $200 cash back bonus; its terms say the bonus is paid as ThankYou Points.",
+          "fr": "La page de Citi parle d'une prime de 200 $ en remise; ses conditions disent qu'elle est versée en points ThankYou."
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-elite-us-2026-12",
+      "cardID": "citi-strata-elite-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "citi-us"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-strata-elite-us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-premier-us-2026-12",
+      "cardID": "citi-strata-premier-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "citi-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-strata-premier-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Citi gives no bonus to someone who has or had a Citi Premier card.",
+          "fr": "Citi ne donne pas la prime à qui a ou a eu une carte Citi Premier."
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-us-2026-12",
+      "cardID": "citi-strata-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "citi-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+      "sourceURL": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "citi-strata-us"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "Citi gives no bonus to someone who has or had a Citi Strata Student card.",
+          "fr": "Citi ne donne pas la prime à qui a ou a eu une carte Citi Strata Student."
+        }
+      ]
+    },
+    {
       "id": "freedom-flex-us-2026-12",
       "cardID": "freedom-flex-us",
       "country": "US",
@@ -808,6 +3395,1516 @@
           "months": 24
         }
       ]
+    },
+    {
+      "id": "mbna-rewards-platinum-plus-mastercard-can-2026-12",
+      "cardID": "mbna-rewards-platinum-plus-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 5000,
+        "programID": "mbna-can"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.mbna.ca/en/credit-cards/rewards/mbna-rewards-mastercard",
+      "sourceURL": "https://www.mbna.ca/en/credit-cards/rewards/mbna-rewards-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "MBNA adds 5,000 points when you enroll for paperless statements within 90 days.",
+          "fr": "MBNA ajoute 5 000 points si vous adhérez aux relevés sans papier dans les 90 jours."
+        }
+      ]
+    },
+    {
+      "id": "mbna-rewards-world-elite-mastercard-can-2026-12",
+      "cardID": "mbna-rewards-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "mbna-can"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.mbna.ca/en/credit-cards/rewards/mbna-rewards-world-elite-mastercard",
+      "sourceURL": "https://www.mbna.ca/en/credit-cards/rewards/mbna-rewards-world-elite-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "MBNA adds 10,000 points when you enroll for paperless statements within 90 days.",
+          "fr": "MBNA ajoute 10 000 points si vous adhérez aux relevés sans papier dans les 90 jours."
+        }
+      ]
+    },
+    {
+      "id": "national-bank-world-elite-mastercard-can-2026-12",
+      "cardID": "national-bank-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 5000,
+        "programID": "nbc-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.nbc.ca/personal/mastercard-credit-cards/world-elite.html",
+      "sourceURL": "https://www.nbc.ca/personal/mastercard-credit-cards/world-elite.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-04-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "national-bank-allure-mastercard-can",
+            "national-bank-echo-cash-back-mastercard-can",
+            "national-bank-mycredit-mastercard-can",
+            "national-bank-platinum-mastercard-can",
+            "national-bank-world-elite-mastercard-can",
+            "national-bank-world-mastercard-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. National Bank adds 10,000 points at $20,000 in 12 months, 10,000 for payment insurance and 10,000 for a first chequing account.",
+          "fr": "Premier palier seulement. National Bank ajoute 10 000 points à 20 000 $ en 12 mois, 10 000 pour l'assurance paiement et 10 000 pour un premier compte chèques."
+        }
+      ]
+    },
+    {
+      "id": "rbc-avion-visa-business-can-2026-12",
+      "cardID": "rbc-avion-visa-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 35000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 0,
+        "currency": "CAD",
+        "months": 1
+      },
+      "url": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/rbc-avion-visa-business.html",
+      "sourceURL": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/rbc-avion-visa-business.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "The points come on approval; no spending is needed.",
+          "fr": "Les points sont versés à l'approbation; aucun achat requis."
+        }
+      ]
+    },
+    {
+      "id": "rbc-avion-visa-infinite-business-can-2026-12",
+      "cardID": "rbc-avion-visa-infinite-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 55000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/avion-visa-infinite-business.html",
+      "sourceURL": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/avion-visa-infinite-business.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-03-03",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "25,000 of these points come on approval and 20,000 after the first purchase.",
+          "fr": "25 000 de ces points sont versés à l'approbation et 20 000 après le premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "RBC adds 20,000 points when you spend $5,000 in 6 months.",
+          "fr": "RBC ajoute 20 000 points si vous dépensez 5 000 $ en 6 mois."
+        }
+      ]
+    },
+    {
+      "id": "rbc-avion-visa-infinite-can-2026-12",
+      "cardID": "rbc-avion-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 55000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-25",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "35,000 of these points come on approval, before any spending.",
+          "fr": "35 000 de ces points sont versés à l'approbation, avant tout achat."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-avion-visa-infinite-privilege-can-2026-12",
+      "cardID": "rbc-avion-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 55000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite-privilege.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-avion-visa-infinite-privilege.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-25",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "35,000 of these points come on approval, before any spending.",
+          "fr": "35 000 de ces points sont versés à l'approbation, avant tout achat."
+        },
+        {
+          "kind": "note",
+          "en": "RBC adds a one-time 15,000-point anniversary bonus.",
+          "fr": "RBC ajoute une prime anniversaire unique de 15 000 points."
+        }
+      ]
+    },
+    {
+      "id": "rbc-avion-visa-platinum-can-2026-12",
+      "cardID": "rbc-avion-visa-platinum-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 55000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-visa-platinum-avion.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-visa-platinum-avion.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-25",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "35,000 of these points come on approval, before any spending.",
+          "fr": "35 000 de ces points sont versés à l'approbation, avant tout achat."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-british-airways-visa-infinite-can-2026-12",
+      "cardID": "rbc-british-airways-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "ba-avios"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-british-airways-visa-infinite.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-british-airways-visa-infinite.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-ion-plus-visa-can-2026-12",
+      "cardID": "rbc-ion-plus-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 14000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 0,
+        "currency": "CAD",
+        "months": 1
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/rewards/rbc-ion-plus-visa.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/rewards/rbc-ion-plus-visa.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-13",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "The points come on approval; no spending is needed.",
+          "fr": "Les points sont versés à l'approbation; aucun achat requis."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-ion-visa-can-2026-12",
+      "cardID": "rbc-ion-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 7000,
+        "programID": "rbc-avion-can"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/rewards/rbc-ion-visa.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/rewards/rbc-ion-visa.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-13",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "3,500 of these points come on approval, before any spending.",
+          "fr": "3 500 de ces points sont versés à l'approbation, avant tout achat."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-westjet-mastercard-can-2026-12",
+      "cardID": "rbc-westjet-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "westjet"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/westjet-rbc-mastercard.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/westjet-rbc-mastercard.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-03",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "5,000 of these points come after your first purchase.",
+          "fr": "5 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "RBC also gives a welcome round-trip companion voucher after the first purchase.",
+          "fr": "RBC offre aussi un bon d'accompagnement aller-retour de bienvenue après le premier achat."
+        }
+      ]
+    },
+    {
+      "id": "rbc-westjet-world-elite-mastercard-can-2026-12",
+      "cardID": "rbc-westjet-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "westjet"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/credit-cards/travel/westjet-rbc-world-elite-mastercard.html",
+      "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/westjet-rbc-world-elite-mastercard.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-03",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "25,000 of these points come after your first purchase.",
+          "fr": "25 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "RBC adds a 10,000-point anniversary bonus when you spend $10,000 in 12 months.",
+          "fr": "RBC ajoute une prime anniversaire de 10 000 points si vous dépensez 10 000 $ en 12 mois."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus when you switch from another RBC personal credit card.",
+          "fr": "Aucune prime si vous passez d'une autre carte de crédit personnelle RBC."
+        }
+      ]
+    },
+    {
+      "id": "rbc-westjet-world-elite-mastercard-for-business-can-2026-12",
+      "cardID": "rbc-westjet-world-elite-mastercard-for-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 65000,
+        "programID": "westjet"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/westjet-rbc-world-elite-mastercard-business.html",
+      "sourceURL": "https://www.rbcroyalbank.com/business/credit-cards/small-business-credit-cards/westjet-rbc-world-elite-mastercard-business.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-03-03",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "45,000 of these points come after your first purchase.",
+          "fr": "45 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "RBC adds 25,000 points when you spend $15,000 in 6 months, and a one-time 10,000-point anniversary bonus.",
+          "fr": "RBC ajoute 25 000 points si vous dépensez 15 000 $ en 6 mois, et une prime anniversaire unique de 10 000 points."
+        }
+      ]
+    },
+    {
+      "id": "scotia-american-express-can-2026-12",
+      "cardID": "scotia-american-express-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 5000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/no-fee-amex-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/no-fee-amex-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-07-02",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "2,500 of these points come when you reach $250.",
+          "fr": "2 500 de ces points sont versés dès 250 $ d'achats."
+        }
+      ]
+    },
+    {
+      "id": "scotia-gold-american-express-can-2026-12",
+      "cardID": "scotia-gold-american-express-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 40000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/gold-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-04",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Scotiabank adds 25,000 points when you spend $7,500 in 12 months.",
+          "fr": "Premier palier seulement. Scotiabank ajoute 25 000 points si vous dépensez 7 500 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "scotia-gold-passport-visa-can-2026-12",
+      "cardID": "scotia-gold-passport-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 200000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scotiagold-passport-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scotiagold-passport-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-gold-passport-visa-can"
+          ],
+          "months": 24
+        }
+      ]
+    },
+    {
+      "id": "scotia-passport-visa-infinite-business-can-2026-12",
+      "cardID": "scotia-passport-visa-infinite-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 30000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/business-banking/banking-solutions/credit-cards/scotiabank-passport-visa-infinite-business-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/business-banking/banking-solutions/credit-cards/scotiabank-passport-visa-infinite-business-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-03-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-gold-passport-visa-business-can",
+            "scotia-home-hardware-pro-visa-business-can",
+            "scotia-momentum-for-business-no-fee-visa-can",
+            "scotia-momentum-for-business-visa-can",
+            "scotia-passport-visa-infinite-business-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Scotiabank adds 10,000 points when you spend $60,000 in 12 months.",
+          "fr": "Premier palier seulement. Scotiabank ajoute 10 000 points si vous dépensez 60 000 $ en 12 mois."
+        }
+      ]
+    },
+    {
+      "id": "scotia-passport-visa-infinite-plus-can-2026-12",
+      "cardID": "scotia-passport-visa-infinite-plus-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 15000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-04",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Scotiabank adds 20,000 points when you spend $10,000 in 6 months.",
+          "fr": "Premier palier seulement. Scotiabank ajoute 20 000 points si vous dépensez 10 000 $ en 6 mois."
+        }
+      ]
+    },
+    {
+      "id": "scotia-passport-visa-infinite-privilege-can-2026-12",
+      "cardID": "scotia-passport-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 40000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-privilege-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-privilege-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-01-04",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Scotiabank adds 30,000 points when you spend $20,000 in 6 months, and 10,000 for a purchase in month 14.",
+          "fr": "Premier palier seulement. Scotiabank ajoute 30 000 points si vous dépensez 20 000 $ en 6 mois, et 10 000 pour un achat au 14e mois."
+        }
+      ]
+    },
+    {
+      "id": "scotia-platinum-american-express-can-2026-12",
+      "cardID": "scotia-platinum-american-express-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 45000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/platinum-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/american-express/platinum-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-07-02",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "First tier only. Scotiabank adds 25,000 points when you spend $10,000 in 12 months, and 10,000 for a purchase in month 14.",
+          "fr": "Premier palier seulement. Scotiabank ajoute 25 000 points si vous dépensez 10 000 $ en 12 mois, et 10 000 pour un achat au 14e mois."
+        }
+      ]
+    },
+    {
+      "id": "scotia-scene-plus-visa-can-2026-12",
+      "cardID": "scotia-scene-plus-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scene-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scene-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-05-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "2,500 of these points come when you reach $500.",
+          "fr": "2 500 de ces points sont versés dès 500 $ d'achats."
+        }
+      ]
+    },
+    {
+      "id": "scotia-scene-visa-for-students-can-2026-12",
+      "cardID": "scotia-scene-visa-for-students-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 10000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scene-student-card.html",
+      "sourceURL": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/scene-student-card.html",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-05-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "scotia-american-express-can",
+            "scotia-american-express-student-can",
+            "scotia-gold-american-express-can",
+            "scotia-gold-passport-visa-can",
+            "scotia-momentum-mastercard-can",
+            "scotia-momentum-no-fee-visa-can",
+            "scotia-momentum-no-fee-visa-student-can",
+            "scotia-momentum-visa-can",
+            "scotia-momentum-visa-infinite-plus-can",
+            "scotia-momentum-visa-student-can",
+            "scotia-passport-visa-infinite-plus-can",
+            "scotia-passport-visa-infinite-privilege-can",
+            "scotia-platinum-american-express-can",
+            "scotia-scene-plus-visa-can",
+            "scotia-scene-visa-for-students-can",
+            "scotia-us-dollar-visa-can",
+            "scotia-value-visa-can"
+          ],
+          "months": 24
+        },
+        {
+          "kind": "note",
+          "en": "2,500 of these points come when you reach $500.",
+          "fr": "2 500 de ces points sont versés dès 500 $ d'achats."
+        }
+      ]
+    },
+    {
+      "id": "tangerine-money-back-world-mastercard-can-2026-12",
+      "cardID": "tangerine-money-back-world-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 12000
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.tangerine.ca/en/personal/spend/credit-cards/world-credit-card",
+      "sourceURL": "https://www.tangerine.ca/en/personal/spend/credit-cards/world-credit-card",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-03-16",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "tangerine-money-back-world-mastercard-can"
+          ]
+        },
+        {
+          "kind": "note",
+          "en": "The 90 days start when you activate the card. Activate it within 45 days of approval.",
+          "fr": "Les 90 jours commencent à l'activation de la carte. Activez-la dans les 45 jours suivant l'approbation."
+        }
+      ]
+    },
+    {
+      "id": "tangerine-rewards-world-elite-mastercard-can-2026-12",
+      "cardID": "tangerine-rewards-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "scene-can"
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.tangerine.ca/en/personal/spend/credit-cards/world-elite-mastercard",
+      "sourceURL": "https://www.tangerine.ca/en/personal/spend/credit-cards/world-elite-mastercard",
+      "checkedOn": "2026-12-12",
+      "endsBefore": "2027-02-01",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "tangerine-rewards-world-elite-mastercard-can"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "td-aeroplan-visa-business-can-2026-12",
+      "cardID": "td-aeroplan-visa-business-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 40000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 1500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/business-banking/small-business/credit-cards/aeroplan-visa-business-card",
+      "sourceURL": "https://www.td.com/ca/en/business-banking/small-business/credit-cards/aeroplan-visa-business-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "10,000 of these points come after your first purchase.",
+          "fr": "10 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "TD adds 20,000 points when you spend $25,000 in 12 months.",
+          "fr": "TD ajoute 20 000 points si vous dépensez 25 000 $ en 12 mois."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus if you opened any TD Aeroplan Visa card in the last 12 months.",
+          "fr": "Aucune prime si vous avez ouvert une carte TD Aéroplan Visa dans les 12 derniers mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "td-aeroplan-visa-infinite-can-2026-12",
+      "cardID": "td-aeroplan-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 25000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "10,000 of these points come after your first purchase.",
+          "fr": "10 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "TD adds a 25,000-point anniversary bonus when you spend $12,000 in 12 months.",
+          "fr": "TD ajoute une prime anniversaire de 25 000 points si vous dépensez 12 000 $ en 12 mois."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus if you opened any TD Aeroplan Visa card in the last 12 months.",
+          "fr": "Aucune prime si vous avez ouvert une carte TD Aéroplan Visa dans les 12 derniers mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "td-aeroplan-visa-infinite-privilege-can-2026-12",
+      "cardID": "td-aeroplan-visa-infinite-privilege-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 1200000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "20,000 of these points come after your first purchase.",
+          "fr": "20 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "TD adds a 50,000-point anniversary bonus when you spend $24,000 in 12 months.",
+          "fr": "TD ajoute une prime anniversaire de 50 000 points si vous dépensez 24 000 $ en 12 mois."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus if you opened any TD Aeroplan Visa card in the last 12 months.",
+          "fr": "Aucune prime si vous avez ouvert une carte TD Aéroplan Visa dans les 12 derniers mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "td-aeroplan-visa-platinum-can-2026-12",
+      "cardID": "td-aeroplan-visa-platinum-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "aeroplan"
+      },
+      "spend": {
+        "minor": 150000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-platinum-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-platinum-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "10,000 of these points come after your first purchase.",
+          "fr": "10 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "No bonus if you opened any TD Aeroplan Visa card in the last 12 months.",
+          "fr": "Aucune prime si vous avez ouvert une carte TD Aéroplan Visa dans les 12 derniers mois."
+        },
+        {
+          "kind": "note",
+          "en": "Aeroplan may refuse the bonus if you already got a welcome bonus on an Aeroplan card of the same type from any bank.",
+          "fr": "Aéroplan peut refuser la prime si vous avez déjà reçu une prime de bienvenue pour une carte Aéroplan du même type, peu importe la banque."
+        }
+      ]
+    },
+    {
+      "id": "td-business-travel-visa-can-2026-12",
+      "cardID": "td-business-travel-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 150000,
+        "programID": "td-can"
+      },
+      "spend": {
+        "minor": 1500000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/business-banking/small-business/credit-cards/business-travel-visa-card",
+      "sourceURL": "https://www.td.com/ca/en/business-banking/small-business/credit-cards/business-travel-visa-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "td-business-travel-visa-can"
+          ],
+          "months": 12
+        },
+        {
+          "kind": "note",
+          "en": "30,000 of these points come after your first purchase.",
+          "fr": "30 000 de ces points sont versés après votre premier achat."
+        },
+        {
+          "kind": "note",
+          "en": "TD adds 30,000 points when you spend $25,000 in 12 months, and 20,000 points for a purchase in month 15.",
+          "fr": "TD ajoute 30 000 points si vous dépensez 25 000 $ en 12 mois, et 20 000 points pour un achat au 15e mois."
+        }
+      ]
+    },
+    {
+      "id": "td-first-class-travel-visa-infinite-can-2026-12",
+      "cardID": "td-first-class-travel-visa-infinite-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 160000,
+        "programID": "td-can"
+      },
+      "spend": {
+        "minor": 750000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/first-class-travel-visa-infinite-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/first-class-travel-visa-infinite-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "td-first-class-travel-visa-infinite-can"
+          ],
+          "months": 12
+        },
+        {
+          "kind": "note",
+          "en": "20,000 of these points come after your first purchase.",
+          "fr": "20 000 de ces points sont versés après votre premier achat."
+        }
+      ]
+    },
+    {
+      "id": "td-platinum-travel-visa-can-2026-12",
+      "cardID": "td-platinum-travel-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 50000,
+        "programID": "td-can"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/platinum-travel-visa-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/platinum-travel-visa-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "td-platinum-travel-visa-can"
+          ],
+          "months": 12
+        },
+        {
+          "kind": "note",
+          "en": "15,000 of these points come after your first purchase.",
+          "fr": "15 000 de ces points sont versés après votre premier achat."
+        }
+      ]
+    },
+    {
+      "id": "td-rewards-visa-can-2026-12",
+      "cardID": "td-rewards-visa-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "points",
+        "amount": 15152,
+        "programID": "td-can"
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/rewards-visa-card",
+      "sourceURL": "https://www.td.com/ca/en/personal-banking/products/credit-cards/travel-rewards/rewards-visa-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "td-rewards-visa-can"
+          ],
+          "months": 12
+        }
+      ]
+    },
+    {
+      "id": "u-s-bank-altitude-connect-us-2026-12",
+      "cardID": "u-s-bank-altitude-connect-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "usbank-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "sourceURL": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "u-s-bank-altitude-connect-us"
+          ],
+          "months": 60
+        }
+      ]
+    },
+    {
+      "id": "u-s-bank-altitude-go-us-2026-12",
+      "cardID": "u-s-bank-altitude-go-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "usbank-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "sourceURL": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "u-s-bank-altitude-go-us"
+          ],
+          "months": 60
+        }
+      ]
+    },
+    {
+      "id": "u-s-bank-business-altitude-connect-us-2026-12",
+      "cardID": "u-s-bank-business-altitude-connect-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 75000,
+        "programID": "usbank-us"
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 6
+      },
+      "firstYearFeeWaived": true,
+      "url": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
+      "sourceURL": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Only purchases on the account owner's card count.",
+          "fr": "Seuls les achats sur la carte du titulaire du compte comptent."
+        }
+      ]
+    },
+    {
+      "id": "u-s-bank-cash-plus-visa-signature-us-2026-12",
+      "cardID": "u-s-bank-cash-plus-visa-signature-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 20000
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+      "sourceURL": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "U.S. Bank says existing and previous Cash Rewards accounts do not qualify.",
+          "fr": "U.S. Bank indique que les comptes Cash Rewards actuels ou passés ne sont pas admissibles."
+        }
+      ]
+    },
+    {
+      "id": "u-s-bank-triple-cash-rewards-business-us-2026-12",
+      "cardID": "u-s-bank-triple-cash-rewards-business-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 75000
+      },
+      "spend": {
+        "minor": 600000,
+        "currency": "USD",
+        "months": 6
+      },
+      "url": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+      "sourceURL": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "Only purchases on the account owner's card count.",
+          "fr": "Seuls les achats sur la carte du titulaire du compte comptent."
+        }
+      ]
+    },
+    {
+      "id": "united-mileageplus-neo-world-elite-mastercard-can-2026-12",
+      "cardID": "united-mileageplus-neo-world-elite-mastercard-can",
+      "country": "CA",
+      "bonus": {
+        "unit": "miles",
+        "amount": 20000,
+        "programID": "united"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "CAD",
+        "months": 3
+      },
+      "url": "https://www.neofinancial.com/credit-cards/neo-united-mastercard",
+      "sourceURL": "https://www.neofinancial.com/credit-cards/neo-united-mastercard",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "note",
+          "en": "5,000 of these miles come after your first purchase. Neo adds 5,000 miles every year the account stays open.",
+          "fr": "5 000 de ces milles sont versés après votre premier achat. Neo ajoute 5 000 milles chaque année où le compte reste ouvert."
+        }
+      ]
+    },
+    {
+      "id": "venture-x-us-2026-12",
+      "cardID": "venture-x-us",
+      "country": "US",
+      "bonus": {
+        "unit": "miles",
+        "amount": 75000,
+        "programID": "capital-one-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://www.capitalone.com/credit-cards/venture-x/",
+      "sourceURL": "https://www.capitalone.com/credit-cards/venture-x/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "venture-x-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-active-cash-us-2026-12",
+      "cardID": "wells-fargo-active-cash-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 10000
+      },
+      "spend": {
+        "minor": 50000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "sourceURL": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "wells-fargo-active-cash-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-autograph-journey-us-2026-12",
+      "cardID": "wells-fargo-autograph-journey-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "wells-us"
+      },
+      "spend": {
+        "minor": 400000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
+      "sourceURL": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "wells-fargo-autograph-journey-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-autograph-us-2026-12",
+      "cardID": "wells-fargo-autograph-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 20000,
+        "programID": "wells-us"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "sourceURL": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "wells-fargo-autograph-us"
+          ],
+          "months": 48
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-choice-privileges-select-us-2026-12",
+      "cardID": "wells-fargo-choice-privileges-select-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 60000,
+        "programID": "choice"
+      },
+      "spend": {
+        "minor": 300000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/choice-hotels-privileges-select-mastercard/",
+      "sourceURL": "https://creditcards.wellsfargo.com/choice-hotels-privileges-select-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "wells-fargo-choice-privileges-us",
+            "wells-fargo-choice-privileges-select-us"
+          ],
+          "months": 15
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-choice-privileges-us-2026-12",
+      "cardID": "wells-fargo-choice-privileges-us",
+      "country": "US",
+      "bonus": {
+        "unit": "points",
+        "amount": 40000,
+        "programID": "choice"
+      },
+      "spend": {
+        "minor": 100000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/choice-hotel-privileges-mastercard/",
+      "sourceURL": "https://creditcards.wellsfargo.com/choice-hotel-privileges-mastercard/",
+      "checkedOn": "2026-12-12",
+      "bonusRestrictions": [
+        {
+          "kind": "heldCard",
+          "cards": [
+            "wells-fargo-choice-privileges-us",
+            "wells-fargo-choice-privileges-select-us"
+          ],
+          "months": 15
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo-signify-business-cash-us-2026-12",
+      "cardID": "wells-fargo-signify-business-cash-us",
+      "country": "US",
+      "bonus": {
+        "unit": "cash",
+        "amountMinor": 50000
+      },
+      "spend": {
+        "minor": 500000,
+        "currency": "USD",
+        "months": 3
+      },
+      "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+      "sourceURL": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+      "checkedOn": "2026-12-12"
     }
   ]
 }
