@@ -158,6 +158,10 @@ URL_LISTS = {
         "americanexpress.mediaroom.com", "assets.ctfassets.net", "cdn.prodstatic.com", "images.ctfassets.net",
         "flyfrontier-com-frontdoor-en-chh3dufqdpdff8h9.a02.azurefd.net", "kqphqqvkrdovtyhdapud.supabase.co",
     ],
+    # RemoteURLPolicy.cardLinkHosts / loungeLinkHosts: the only hosts outside the domain lists that a LINK
+    # (a page the app opens) may use. The shared file hosts in cardHosts / loungeHosts are for images only.
+    "cardLinkHosts": ["americanexpress.mediaroom.com", "assets.ctfassets.net"],
+    "loungeLinkHosts": ["united.mediaroom.com"],
     "loungeDomains": [
         "aa.com", "aexp-static.com", "aircanada.com", "alaskaair.com", "americanexpress.com", "ana.co.jp", "capitalone.com",
         "capitalonetravel.com", "chase.com", "delta.com", "dragonpass.com", "escapelounges.com", "heathrow.com",
@@ -178,6 +182,10 @@ URL_LISTS = {
     "airportStatusHosts": ["nasstatus.faa.gov", "www.fly.faa.gov"],
 }
 HOST_PATH_PREFIXES = {"asfour360.github.io": "/cardwing-photos/"}  # RemoteURLPolicy.hostPathPrefixes
+# RemoteURLPolicy.linkPathPrefixes: a shared host that a link may use only under one company's folder.
+LINK_PATH_PREFIXES = {"assets.ctfassets.net": "/b5xlbty9p8dy/"}
+# Purposes whose URL is loaded as an image, never opened as a page (RemoteURLPolicy.opensAsPage is false).
+IMAGE_PURPOSES = {"loungePhoto", "programLogo", "cardImage"}
 
 # StatusTierCatalog.swift `builtInTiers` (lowest first). app/data.json `statusTiers` replaces a program's list.
 BUILTIN_TIERS = {
@@ -515,6 +523,15 @@ class AppRepo:
                     URL_SETS.clear()
                     URL_SETS.update(theirs)
                     URL_SETS["airportStatusHosts"] = set(URL_LISTS["airportStatusHosts"])
+                    URL_SETS["cardLinkHosts"] = set(URL_LISTS["cardLinkHosts"])
+                    URL_SETS["loungeLinkHosts"] = set(URL_LISTS["loungeLinkHosts"])
+                # Read on their own: an app branch from before the link/image split has no such lists
+                # (then the stricter copy here is used).
+                for n in ["cardLinkHosts", "loungeLinkHosts"]:
+                    got = swift_string_set(t, n, set())
+                    if got is not None and set(got[0]) != URL_SETS[n]:
+                        stale.append(n)
+                        URL_SETS[n] = set(got[0])
                 # Read on its own: an app branch from before airport delays has no such list (then the copy here is used).
                 got = swift_string_set(t, "airportStatusHosts", set())
                 if got is not None and set(got[0]) != URL_SETS["airportStatusHosts"]:
@@ -527,6 +544,13 @@ class AppRepo:
                     stale.append("hostPathPrefixes")
                     HOST_PATH_PREFIXES.clear()
                     HOST_PATH_PREFIXES.update(pairs)
+            m = re.search(r'linkPathPrefixes[^=]*=\s*\[(.*?)\]', t, re.S)
+            if m:
+                pairs = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', m.group(1)))
+                if pairs and pairs != LINK_PATH_PREFIXES:
+                    stale.append("linkPathPrefixes")
+                    LINK_PATH_PREFIXES.clear()
+                    LINK_PATH_PREFIXES.update(pairs)
         rel = "Sources/CardwingCore/StatusTierCatalog.swift"
         t = self._text(rel)
         block = re.search(r"builtInTiers[^=]*=\s*\[(.*?)\n    \]", t or "", re.S)
@@ -565,6 +589,8 @@ def build_url_sets():
         "brandDomains": issuer | tracker | set(L["brandDomains_extra"]),
         "statusMatchDomains": set(L["statusMatchDomains"]),
         "cardHosts": set(L["cardHosts"]),
+        "cardLinkHosts": set(L["cardLinkHosts"]),
+        "loungeLinkHosts": set(L["loungeLinkHosts"]),
         "loungeDomains": set(L["loungeDomains"]),
         "loungeHosts": set(L["loungeHosts"]),
         "securityWaitDomains": set(L["securityWaitDomains"]),
@@ -579,9 +605,11 @@ def purpose_lists(purpose):
     """RemoteURLPolicy.lists(_:) — (domains, hosts) per purpose."""
     S = URL_SETS
     return {
-        "loungeLink": (S["loungeDomains"], S["loungeHosts"]),
+        # Links (pages): the domain lists plus the few link hosts. Images: plus the shared file hosts.
+        "loungeLink": (S["loungeDomains"], S["loungeLinkHosts"]),
         "loungePhoto": (S["loungeDomains"], S["loungeHosts"]),
-        "cardLink": (S["brandDomains"], S["cardHosts"]),
+        "cardLink": (S["brandDomains"], S["cardLinkHosts"]),
+        "cardImage": (S["brandDomains"], S["cardHosts"]),
         # App 1.6+: a program's logoURL may also be on Cardwing's website (cardwing-photos only, via HOST_PATH_PREFIXES).
         # Builds before 1.6 check it as cardLink and drop a website logo (the program keeps its fallback).
         "programLogo": (S["brandDomains"], set(S["cardHosts"]) | {"asfour360.github.io"}),
@@ -590,7 +618,7 @@ def purpose_lists(purpose):
         "transferBonusSource": (S["trackerDomains"] | S["issuerDomains"], set()),
         "referral": (S["referralDomains"], set()),
         "statusMatchPage": (S["statusMatchDomains"], set()),
-        "pageLink": (S["brandDomains"] | {"flytrippers.com"}, S["cardHosts"]),
+        "pageLink": (S["brandDomains"] | {"flytrippers.com"}, S["cardLinkHosts"]),
         "securityWait": (S["securityWaitDomains"], set()),
         "airportStatus": (set(), S["airportStatusHosts"]),
     }[purpose]
@@ -633,7 +661,7 @@ def url_problem(text, purpose):
     domains, hosts = purpose_lists(purpose)
     if not (host in hosts or any(host == d or host.endswith("." + d) for d in domains)):
         return f"host {host} is not on the {purpose} allowlist"
-    prefix = HOST_PATH_PREFIXES.get(host)
+    prefix = HOST_PATH_PREFIXES.get(host) or (None if purpose in IMAGE_PURPOSES else LINK_PATH_PREFIXES.get(host))
     if prefix:
         # The app reads URL.path (decoded once) and then removingPercentEncoding (decoded again).
         path = unquote(u.path)
@@ -966,7 +994,7 @@ def check_cards(data, app, report):
                 report.error(where, f"programIDs has unknown program {pid!r}; the whole fix set is dropped")
         # Links
         for f in CARD_LINK_FIELDS:
-            check_link(c.get(f), "cardLink", report, f"{where}.{f}")
+            check_link(c.get(f), "cardImage" if f == "artworkURL" else "cardLink", report, f"{where}.{f}")
         for j, u in enumerate(c.get("benefitSourceURLs") or []):
             check_link(u, "cardLink", report, f"{where}.benefitSourceURLs[{j}]")
         # Benefits
