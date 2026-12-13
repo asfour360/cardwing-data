@@ -1521,6 +1521,13 @@ def check_app(data, app, report):
         if not isinstance(ch, dict) or not isinstance(ch.get("match"), list) or not ch["match"] or any(blank(m) for m in ch["match"]) \
                 or ch.get("category") not in ENUMS["Category"]:
             section_error("storeChains", f"storeChains[{i}]", "needs a non-empty match list and a known card Category")
+        elif "name" in ch and blank(ch.get("name")):
+            report.warn(f"{W} storeChains[{i}]", "has a blank name (1.6 search shows the match instead)")
+
+    npt = typed("nearbyPlaceTypes", dict) or {}
+    for k, v in npt.items():
+        if not k.startswith("MKPOICategory") or len(k) <= len("MKPOICategory") or v not in ENUMS["Category"]:
+            report.warn(f"{W} nearbyPlaceTypes.{k}", "needs an MKPOICategory raw value and a known card Category; the app ignores it")
 
     rules = typed("statusMatchRules", list) or []
     for i, r in enumerate(rules):

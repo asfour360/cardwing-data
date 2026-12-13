@@ -1,7 +1,7 @@
 {
   "format": "cardwing-app-data",
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "note": "Every section is optional; an empty or missing section leaves that table as built into the app. statusTiers: WestJet, plus Porter, British Airways, Iberia, Aer Lingus and Cathay tiers (2026-11-03). Atmos Rewards four tier names added (2026-11-04). Breeze Rewards tier names added; first-year Breeze Easy Visa status remains conditional (2026-11-04); ALL Accor tiers (2026-11-06). Amex Platinum (Canada) ALL Accor Gold grant, verified on the Amex Canada card page (2026-11-12). tripPhotos: 12 destination country photos, CC0/public domain from Wikimedia Commons, credits in cardwing-photos countries/CREDITS.md (2026-11-13). statusMatchCards: Wyndham Earner Plus to Platinum, Choice Privileges Select added, United Club IHG Platinum, IHG Business and Ritz-Carlton notes (2026-11-14). statusMatchCards: aliases so the four Barclays Wyndham Earner cards and the Wells Fargo Choice Privileges card match their wallet names (2026-11-14). tripPhotos: 11 more destination country photos (AS AQ AM BS BT KH GE GL GU GW HK) and tall crops for MX and IT, credits in cardwing-photos countries/CREDITS.md (2026-11-15). referralLinks: the four American Express links now cover their whole card family in the same country: US Platinum/Gold/Green personal and business, Canadian Platinum/Gold/Green and Cobalt, US Hilton Honors, US Delta SkyMiles (2026-11-15). loungeNetworkPartners: partner airlines whose same-day flight opens an airline's own lounge for a pass or card holder, from each airline's access page and oneworld.com (2026-11-15). airlineTerminals: the terminals each airline departs from at airports with a clear airline split (DTW, LGA, EWR, JFK, PHX, YYZ, MSP, MIA, PHL), from each airport's own airline directory; \"*\" stands for every other airline at that airport (DTW: Evans Terminal); trips use it to show lounges in a flight's terminal when the flight has no terminal saved (2026-11-15). airlineTerminals: SFO, DCA, PHL (American, Terminal A airlines, Terminal E airlines) and MSP Terminal 2 rows added from each airport's official airline page (flysfo.com Airlines at SFO, flyreagan.com Airlines serving Reagan National, phl.org/about/airlines, mspairport.com Flights and Airlines Terminal 2 tab), so the v1.6 security card knows the departure terminal (2026-11-28). These rows use checkpointTerminals only (security card, app 1.6+): 1.5 builds need terminals and skip them, so Trips lounge lists stay as in 1.5 (user decision A). airsideConnectedAirports (app 1.6+): airports whose terminals all connect after security, where Trips list every lounge; empty until an airport's own site confirms it (2026-11-29). DCA, PHL and MSP Terminal 2 rows re-checked on the airports' pages 2026-11-30 (unchanged); SFO rows not re-checked (flysfo.com and fly.sfo.gov could not be read; delta.com confirms Delta in Terminal 1). The 4 unconfirmed SFO rows (Terminal 2; United T2/T3/G; International Terminal A; International Terminal G) removed (user decision, 2026-11-30): those flights have no departure terminal, so no security card at SFO; the Terminal 1 row is kept (Delta confirmed). Lounge lists unchanged (the rows had checkpointTerminals only). airsideConnectedAirports: PHL (phl.org Getting Around PHL, 2026-11-30); DCA is not airside (flyreagan.com FAQ: Terminal 1 to Terminal 2 needs security again); SFO and MSP not confirmed (2026-11-30). SFO Terminal 1 row trimmed to Delta only, the one airline confirmed; the 8 unconfirmed airlines removed, so their flights get no SFO security card (user decision, 2026-11-30). statusTiers: invitation-only top tiers added above each program's highest published tier: Delta 360°, Global Services (United), AAdvantage ConciergeKey, Atmos Global Concierge; earlier tiers keep their ranks (2026-12-01). Rove Miles (rove-us): statusTiers Rove Gold, Platinum and Diamond from rove.com/status; transferPartners: the 22 partners on rove.com and help.rove.com/articles/216955-transfer-partners, all 1:1 except ALL Accor 1.5:1 (2026-12-01). airlineTerminals (app 1.6+ security card, checkpointTerminals only, so 1.5 and Trips lounge lists are unchanged): rows added for YYZ and JFK (the rest of each airport's airline list), SFO (Airlines at SFO, flysfo.com, now readable: every airline on it), MSP Terminal 1 (Denver Air Connection, Discover), LAS, RDU, STL and CVG (one terminal, \"*\" row), from each airport's own airline page; only airports whose security data names terminals need rows. FLL, LAX, ONT and OAK left out: their airline pages could not be read or do not give terminals (2026-12-03). airlineTerminals: the other YYZ airlines (Terminal 1 and Terminal 3 rows) now use terminals, so Trips in 1.5 and 1.6 show only their terminal's lounges (torontopearson.com/en/airlines, user decision, 2026-12-03). DTW: every SkyTeam member code (skyteam.com/en/about/our-members) added to the McNamara row, so a SkyTeam flight number from DTW shows McNamara lounges (user rule, 2026-12-03). statusMatchRules: Virgin Atlantic Flying Club Silver and Gold matches from Aeroplan, British Airways, AAdvantage, Cathay, Emirates, Iberia and United (virginatlantic.com/en-US/flying-club/status-match, 2026-12-06); United, JetBlue, Delta, American, Southwest and Atmos status match tier maps from each airline's own status match page (read in a browser 2026-12-06): only source programs the app has a status program for. Left out: Southwest A-List Preferred plus Companion Pass to Atmos Platinum (needs both); Frontier to Atmos (the page's Frontier 20K/50K/100K names differ from the app's Elite Silver/Gold/Platinum/Diamond tiers); Emirates Platinum to United (the app has no Emirates Platinum tier); Air Canada to United (not accepted). statusProgramNames: Status matches page names for the new airline destinations (American AAdvantage, Atmos Rewards, Delta SkyMiles, JetBlue TrueBlue, Southwest Rapid Rewards, Virgin Atlantic Flying Club), the catalog's own program names (2026-12-06).",
   "transferPartners": {
     "citi-us": [
@@ -438,7 +438,1333 @@
       }
     ]
   },
-  "storeChains": [],
+  "storeChains": [
+    {
+      "name": "Starbucks",
+      "match": [
+        "starbucks"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Tim Hortons",
+      "match": [
+        "tim hortons"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "match": [
+        "mcdonald's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Subway",
+      "match": [
+        "subway"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "A&W",
+      "match": [
+        "a&w"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Wendy's",
+      "match": [
+        "wendy's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Burger King",
+      "match": [
+        "burger king"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "KFC",
+      "match": [
+        "kfc"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "match": [
+        "taco bell"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "match": [
+        "pizza hut"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Domino's",
+      "match": [
+        "domino's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Popeyes",
+      "match": [
+        "popeyes"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Dairy Queen",
+      "match": [
+        "dairy queen"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Chipotle",
+      "match": [
+        "chipotle"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "match": [
+        "dunkin"
+      ],
+      "category": "dining",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Panera Bread",
+      "match": [
+        "panera"
+      ],
+      "category": "dining",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Chick-fil-A",
+      "match": [
+        "chick-fil-a"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Five Guys",
+      "match": [
+        "five guys"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Swiss Chalet",
+      "match": [
+        "swiss chalet"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Boston Pizza",
+      "match": [
+        "boston pizza"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Mary Brown's",
+      "match": [
+        "mary brown's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Second Cup",
+      "match": [
+        "second cup"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Denny's",
+      "match": [
+        "denny's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "IHOP",
+      "match": [
+        "ihop"
+      ],
+      "category": "dining",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Olive Garden",
+      "match": [
+        "olive garden"
+      ],
+      "category": "dining",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Shake Shack",
+      "match": [
+        "shake shack"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Panda Express",
+      "match": [
+        "panda express"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Little Caesars",
+      "match": [
+        "little caesars"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "match": [
+        "papa john's"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Krispy Kreme",
+      "match": [
+        "krispy kreme"
+      ],
+      "category": "dining",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Petro-Canada",
+      "match": [
+        "petro-canada"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Chevron",
+      "match": [
+        "chevron"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Ultramar",
+      "match": [
+        "ultramar"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Irving Oil",
+      "match": [
+        "irving oil"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Exxon",
+      "match": [
+        "exxon"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Sunoco",
+      "match": [
+        "sunoco"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Valero",
+      "match": [
+        "valero"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Circle K",
+      "match": [
+        "circle k"
+      ],
+      "category": "gas",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Sheetz",
+      "match": [
+        "sheetz"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "QuikTrip",
+      "match": [
+        "quiktrip"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Texaco",
+      "match": [
+        "texaco"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Phillips 66",
+      "match": [
+        "phillips 66"
+      ],
+      "category": "gas",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Walmart",
+      "match": [
+        "walmart"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Target",
+      "match": [
+        "target"
+      ],
+      "category": "everything",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Kroger",
+      "match": [
+        "kroger"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Publix",
+      "match": [
+        "publix"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Trader Joe's",
+      "match": [
+        "trader joe's"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Wegmans",
+      "match": [
+        "wegmans"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Albertsons",
+      "match": [
+        "albertsons"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Food Lion",
+      "match": [
+        "food lion"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Meijer",
+      "match": [
+        "meijer"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "H-E-B",
+      "match": [
+        "h-e-b"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Sprouts Farmers Market",
+      "match": [
+        "sprouts farmers market"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Stop & Shop",
+      "match": [
+        "stop & shop"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Harris Teeter",
+      "match": [
+        "harris teeter"
+      ],
+      "category": "groceries",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Save-On-Foods",
+      "match": [
+        "save-on-foods"
+      ],
+      "category": "groceries",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Food Basics",
+      "match": [
+        "food basics"
+      ],
+      "category": "groceries",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "T&T Supermarket",
+      "match": [
+        "t&t supermarket"
+      ],
+      "category": "groceries",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "CVS",
+      "match": [
+        "cvs"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Walgreens",
+      "match": [
+        "walgreens"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Duane Reade",
+      "match": [
+        "duane reade"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Jean Coutu",
+      "match": [
+        "jean coutu"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "London Drugs",
+      "match": [
+        "london drugs"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Rexall",
+      "match": [
+        "rexall"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Uniprix",
+      "match": [
+        "uniprix"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Familiprix",
+      "match": [
+        "familiprix"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Pharmasave",
+      "match": [
+        "pharmasave"
+      ],
+      "category": "drugstores",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "The Home Depot",
+      "match": [
+        "home depot"
+      ],
+      "category": "homeImprovement",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Lowe's",
+      "match": [
+        "lowe's home improvement"
+      ],
+      "category": "homeImprovement",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Ace Hardware",
+      "match": [
+        "ace hardware"
+      ],
+      "category": "homeImprovement",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Menards",
+      "match": [
+        "menards"
+      ],
+      "category": "homeImprovement",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Best Buy",
+      "match": [
+        "best buy"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Dollarama",
+      "match": [
+        "dollarama"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Dollar Tree",
+      "match": [
+        "dollar tree"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Apple",
+      "match": [
+        "apple store"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "IKEA",
+      "match": [
+        "ikea"
+      ],
+      "category": "furniture",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Bureau en Gros",
+      "match": [
+        "bureau en gros"
+      ],
+      "category": "officeSupplies",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Amazon",
+      "match": [
+        "amazon.ca",
+        "amazon.com"
+      ],
+      "category": "onlineShopping",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "eBay",
+      "match": [
+        "ebay"
+      ],
+      "category": "onlineShopping",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Netflix",
+      "match": [
+        "netflix"
+      ],
+      "category": "streaming",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "match": [
+        "spotify"
+      ],
+      "category": "streaming",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Disney+",
+      "match": [
+        "disney+"
+      ],
+      "category": "streaming",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "match": [
+        "youtube premium"
+      ],
+      "category": "streaming",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Prime Video",
+      "match": [
+        "prime video"
+      ],
+      "category": "streaming",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Uber Eats",
+      "match": [
+        "uber eats"
+      ],
+      "category": "foodDelivery",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "DoorDash",
+      "match": [
+        "doordash"
+      ],
+      "category": "foodDelivery",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "SkipTheDishes",
+      "match": [
+        "skipthedishes"
+      ],
+      "category": "foodDelivery",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Grubhub",
+      "match": [
+        "grubhub"
+      ],
+      "category": "foodDelivery",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Instacart",
+      "match": [
+        "instacart"
+      ],
+      "category": "onlineGroceries",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Lyft",
+      "match": [
+        "lyft"
+      ],
+      "category": "transit",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "VIA Rail",
+      "match": [
+        "via rail"
+      ],
+      "category": "transit",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Amtrak",
+      "match": [
+        "amtrak"
+      ],
+      "category": "transit",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Air Canada",
+      "match": [
+        "air canada"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "WestJet",
+      "match": [
+        "westjet"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Porter Airlines",
+      "match": [
+        "porter airlines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Air Transat",
+      "match": [
+        "air transat"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Delta Air Lines",
+      "match": [
+        "delta air lines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "United Airlines",
+      "match": [
+        "united airlines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "American Airlines",
+      "match": [
+        "american airlines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Alaska Airlines",
+      "match": [
+        "alaska airlines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Southwest Airlines",
+      "match": [
+        "southwest airlines"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "JetBlue",
+      "match": [
+        "jetblue"
+      ],
+      "category": "flightsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Marriott",
+      "match": [
+        "marriott"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Hilton",
+      "match": [
+        "hilton hotels"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Hyatt",
+      "match": [
+        "hyatt"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Holiday Inn",
+      "match": [
+        "holiday inn"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Best Western",
+      "match": [
+        "best western"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Fairmont",
+      "match": [
+        "fairmont hotels"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Sheraton",
+      "match": [
+        "sheraton"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Westin",
+      "match": [
+        "westin hotels"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Radisson",
+      "match": [
+        "radisson"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Wyndham",
+      "match": [
+        "wyndham hotels"
+      ],
+      "category": "hotelsDirect",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "match": [
+        "airbnb"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Expedia",
+      "match": [
+        "expedia"
+      ],
+      "category": "everything",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "Telus",
+      "match": [
+        "telus"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Bell",
+      "match": [
+        "bell canada"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Rogers",
+      "match": [
+        "rogers communications"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Vidéotron",
+      "match": [
+        "vidéotron"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Verizon",
+      "match": [
+        "verizon"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "T-Mobile",
+      "match": [
+        "t-mobile"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "AT&T",
+      "match": [
+        "at&t"
+      ],
+      "category": "telecommunications",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Xfinity",
+      "match": [
+        "xfinity"
+      ],
+      "category": "cableSatellite",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "AMC Theatres",
+      "match": [
+        "amc theatres"
+      ],
+      "category": "entertainment",
+      "countries": [
+        "US"
+      ]
+    },
+    {
+      "name": "Ticketmaster",
+      "match": [
+        "ticketmaster"
+      ],
+      "category": "entertainment",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    },
+    {
+      "name": "GoodLife Fitness",
+      "match": [
+        "goodlife fitness"
+      ],
+      "category": "fitness",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "name": "Planet Fitness",
+      "match": [
+        "planet fitness"
+      ],
+      "category": "fitness",
+      "countries": [
+        "CA",
+        "US"
+      ]
+    }
+  ],
   "princeOfTravelSources": {},
   "princeOfTravelPartners": {},
   "pointsGuySources": [],
@@ -5053,5 +6379,19 @@
     "url": "https://nasstatus.faa.gov/api/airport-status-information",
     "cacheSeconds": 300,
     "source": "FAA"
+  },
+  "nearbyPlaceTypes": {
+    "MKPOICategoryFoodMarket": "groceries",
+    "MKPOICategoryGasStation": "gas",
+    "MKPOICategoryEVCharger": "evCharging",
+    "MKPOICategoryRestaurant": "dining",
+    "MKPOICategoryCafe": "dining",
+    "MKPOICategoryBakery": "dining",
+    "MKPOICategoryBrewery": "dining",
+    "MKPOICategoryWinery": "dining",
+    "MKPOICategoryNightlife": "dining",
+    "MKPOICategoryPharmacy": "drugstores",
+    "MKPOICategoryHotel": "hotelsDirect",
+    "MKPOICategoryMovieTheater": "entertainment"
   }
 }

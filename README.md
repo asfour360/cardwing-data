@@ -44,7 +44,8 @@ Right now this file is empty: nothing is changed. Fixes for Cardwing's smaller t
 | Section | What it does |
 |---|---|
 | `transferPartners` | `{ "<source program id>": [ { "id", "name", "category", "from", "to", "unit", "programID"? } ] }`. The Points page shows exactly this partner list for each source program listed (e.g. `amex-mr-can`). `programID` is only needed for a partner id the app doesn't know yet. |
-| `storeChains` | `[ { "match": ["<store name>", …], "category": "<card category>" } ]`, checked before the built-in chains (e.g. `loblawsGroup`, `groceries`, `gas`). |
+| `storeChains` | `[ { "name": "<shown name>", "match": ["<store name>", …], "category": "<card category>", "countries": ["CA", "US"] } ]`, checked before the built-in chains (e.g. `loblawsGroup`, `groceries`, `gas`). Every app version matches each `match` (lower case) as a part of an Apple Maps place name, so a `match` must not appear inside other place names (no `esso`: "espresso"). `name` (1.6+) is what Best Card search shows and finds; `countries` is for people only. One unknown `category` empties the whole section in every version. |
+| `nearbyPlaceTypes` | `{ "<MKPointOfInterestCategory raw value>": "<card category>" }` (1.6+; older versions ignore it): the Apple Maps place types Near You and store alerts search, e.g. `"MKPOICategoryMovieTheater": "entertainment"`. Raw values the app doesn't know and unknown categories are ignored; none left means the app's built-in list. |
 | `princeOfTravelSources`, `princeOfTravelPartners` | Prince of Travel's program codes -> the app's programs and transfer partners, added to the built-in names. |
 | `pointsGuySources`, `frequentMilerSources`, `partnerNames` | Names The Points Guy and Frequent Miler use -> the app's programs and partners, checked first. |
 | `statusMatchRules` | When present, the whole list of status match offers (`source`, `minRank`, `destProgram`, `destRank`, `dest`, `instant`, `detail`, `countries`?). |
