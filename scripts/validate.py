@@ -2336,6 +2336,49 @@ def pick_diff(cur, base, base_ref, report):
     report.info(W, f"pick diff vs {base_ref}: {changes} change(s) that affect Free picks")
 
 
+def country_scope_check(cur, report):
+    """A card whose `everything` rule is limited to some countries (`countries` not empty) needs an
+    unscoped rule (`countries` empty = every country, RewardsEngine.rank) for `everything` or
+    `foreignCurrency`; otherwise Best Card shows it abroad as "No verified earning rate" instead of its real rate."""
+    W = FILES["cards"]
+    for c in cur.get("cards") or []:
+        if not isinstance(c, dict):
+            continue
+        rules = [r for r in c.get("earningRules") or [] if isinstance(r, dict)]
+        scoped = [r for r in rules if "everything" in (r.get("categories") or []) and r.get("countries")]
+        if scoped and not any(not r.get("countries") and set(r.get("categories") or []) & {"everything", "foreignCurrency"}
+                              for r in rules):
+            report.warn(f"{W} cards {c.get('id')!r}", f"`everything` rule(s) {[r.get('id') for r in scoped]} are limited to "
+                        "some countries but the card has no unscoped `everything` or `foreignCurrency` rule: add one "
+                        "(rate 0 when purchases elsewhere earn nothing)")
+
+
+def fx_check(cur, base, base_ref, report):
+    """Every card added or changed in this file since `base_ref` must state its foreign transaction fee
+    (`foreignTransactionFeePercent`, a number: 0 = no fee; Models.swift `CardDefinition.foreignFee`
+    reads a missing value as unknown). Confirm it on the issuer's own page before adding or changing a card.
+    Cards not touched are only counted."""
+    W = FILES["cards"]
+    base_cards = {} if base is None else {c.get("id"): c for c in (base.get("cards") or []) if isinstance(c, dict)}
+    if base is None:
+        report.warn(W, f"FX check: no base copy at {base_ref!r}; every card is checked as changed")
+    touched = missing_untouched = 0
+    for c in cur.get("cards") or []:
+        if not isinstance(c, dict):
+            continue
+        fee = c.get("foreignTransactionFeePercent")
+        ok = isinstance(fee, (int, float)) and not isinstance(fee, bool) and 0 <= fee <= 10
+        if base_cards.get(c.get("id")) != c:
+            touched += 1
+            if not ok:
+                report.error(f"{W} cards {c.get('id')!r}", "card added or changed without `foreignTransactionFeePercent` "
+                             "(a number from 0 to 10; 0 = no foreign transaction fee): confirm the fee on the issuer's page and set it")
+        elif not ok:
+            missing_untouched += 1
+    report.info(W, f"FX check vs {base_ref}: {touched} card(s) added or changed (all must state the fee); "
+                   f"{missing_untouched} untouched card(s) without a stated fee")
+
+
 # ---------------------------------------------------------------------------------------------
 # Hotel brands (hotels/brands.json, from hotels/brands/<id>.json)
 # ---------------------------------------------------------------------------------------------
@@ -2661,6 +2704,8 @@ def main(argv=None):
     if "cards" in files:
         check_cards(files["cards"], app, report)
         pick_diff(files["cards"], files.get("base_cards"), args.base, report)
+        fx_check(files["cards"], files.get("base_cards"), args.base, report)
+        country_scope_check(files["cards"], report)
     if "lounges" in files:
         check_lounges(files["lounges"], app, report)
     if "status" in files:

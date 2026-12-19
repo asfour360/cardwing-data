@@ -1,7 +1,7 @@
 {
   "format": "cardwing-status-benefits",
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-19",
   "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds. Rove Status (Gold, Platinum, Diamond) added 2026-12-01 from The Points Guy's launch article; qualification thresholds and status length from Rove.",
   "programs": {
     "delta": {
@@ -2677,8 +2677,8 @@
     "cathay": {
       "sourceName": "Cathay Pacific Membership",
       "sourceURL": "https://www.cathaypacific.com/cx/en_CA/membership/programme-update/smoother-simpler-better-programme-2027.html",
-      "checked": "2026-11-05",
-      "note": "Current 2026 Cathay statuses. Major new Cathay status rules start 1 January 2027 and are not mixed into these 2026 tiers.",
+      "checked": "2026-12-19",
+      "note": "Current 2026 Cathay statuses. Major new Cathay status rules start 1 January 2027 and are not mixed into these 2026 tiers. Sector rule: one eligible Cathay Pacific sector in 2026 (cathaypacific.com status points page); from January 1, 2027 at least two on Cathay Pacific-marketed flights to qualify for the next status (cathaypacific.com key changes to the terms, 2027).",
       "tiers": [
         {
           "name": "Cathay Green",
@@ -2699,7 +2699,7 @@
         },
         {
           "name": "Cathay Silver",
-          "qualify": "300 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year.",
+          "qualify": "300 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year. From January 1, 2027: at least two eligible sectors on Cathay Pacific-marketed flights to qualify for the next status.",
           "benefits": [
             "oneworld Ruby",
             "Business-class priority check-in and priority waitlist on eligible flights",
@@ -2718,11 +2718,11 @@
             "Réservation de siège à l’avance, selon les règles tarifaires et la disponibilité",
             "Accès aux salons d’affaires sur les trajets Cathay admissibles; vérifiez les règles de la compagnie exploitante"
           ],
-          "qualifyFR": "300 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition."
+          "qualifyFR": "300 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition. À compter du 1er janvier 2027 : au moins deux secteurs admissibles sur des vols commercialisés par Cathay Pacific pour obtenir le statut suivant."
         },
         {
           "name": "Cathay Gold",
-          "qualify": "600 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year.",
+          "qualify": "600 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year. From January 1, 2027: at least two eligible sectors on Cathay Pacific-marketed flights to qualify for the next status.",
           "benefits": [
             "oneworld Sapphire",
             "Business-class lounge access on eligible Cathay and oneworld itineraries",
@@ -2744,11 +2744,11 @@
             "Franchise de bagages enregistrés supplémentaire sur les itinéraires admissibles",
             "Wi-Fi à bord gratuit sur les vols Cathay Pacific admissibles"
           ],
-          "qualifyFR": "600 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition."
+          "qualifyFR": "600 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition. À compter du 1er janvier 2027 : au moins deux secteurs admissibles sur des vols commercialisés par Cathay Pacific pour obtenir le statut suivant."
         },
         {
           "name": "Cathay Diamond",
-          "qualify": "1,200 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year.",
+          "qualify": "1,200 Status Points in a calendar year and at least one eligible Cathay Pacific sector; 2026 is a transition year. From January 1, 2027: at least two eligible sectors on Cathay Pacific-marketed flights to qualify for the next status.",
           "benefits": [
             "oneworld Emerald",
             "First-class lounge access on qualifying Cathay and oneworld itineraries",
@@ -2767,7 +2767,7 @@
             "Enregistrement prioritaire au comptoir de première classe lorsqu’il est offert",
             "Sécurité accélérée dans les aéroports participants"
           ],
-          "qualifyFR": "1 200 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition."
+          "qualifyFR": "1 200 points de statut pendant une année civile et au moins un secteur admissible Cathay Pacific; 2026 est une année de transition. À compter du 1er janvier 2027 : au moins deux secteurs admissibles sur des vols commercialisés par Cathay Pacific pour obtenir le statut suivant."
         },
         {
           "name": "Cathay Diamond Exec",
