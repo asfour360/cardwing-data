@@ -1839,11 +1839,11 @@
         },
         {
           "id": "zo-membership-credit",
-          "title": "ZO membership event-space and Dining Club credit",
-          "detail": "Complimentary American Express ZO Membership from Tishman Speyer includes up to US$500 in statement credits each calendar year toward ZO event-space bookings and/or a Dining Club membership.",
+          "title": "ZO Membership & Dining Club Credit",
+          "detail": "Complimentary American Express ZO Membership from Tishman Speyer: up to US$500 in statement credits each calendar year for ZO event-space bookings and/or a Dining Club membership charged to the card.",
           "capMinor": 50000,
           "reset": "calendarYear",
-          "enrollmentRequired": true,
+          "enrollmentRequired": false,
           "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
           "kind": "credit",
           "priority": 20
