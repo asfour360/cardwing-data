@@ -1,13 +1,13 @@
 {
   "format": "cardwing-status-benefits",
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "note": "Airline tier benefits updated 2026-11-04: British Airways Club, Iberia Club, AerClub, VIPorter, Cathay and Breezy Rewards, alongside earlier programs. Source details reflect 2026 rules. Airline ladder refresh checked 2026-11-05 against official program pages. Tiers with Jan 2027 effective dates are labeled in qualification text; preserving current-year rules where changes are pending. Hotel status details refreshed 2026-11-05: added base tiers and complete public progressions for ALL Accor, One Key, Leaders Club, and Omni Select Guest. ALL Accor lounge access clarified against the Accor terms effective 2026-11-16. Bilt status benefits refreshed 2026-11-17 against Bilt's app wording: added free Bilt Home Delivery and the Bilt Collection, Bilt Cash expiry, and the Hyatt 4:3 transfer change from Jan 1, 2027. Car rental status benefits added 2026-11-20 for SIXT ONE, Enterprise Plus and Europcar Privilege For You from each program's own page. Invitation-only top tiers added 2026-12-01: Delta 360°, United Global Services, Atmos Global Concierge, and AAdvantage ConciergeKey refreshed from American's ConciergeKey page; no published thresholds. Rove Status (Gold, Platinum, Diamond) added 2026-12-01 from The Points Guy's launch article; qualification thresholds and status length from Rove.",
   "programs": {
     "delta": {
       "sourceName": "Delta",
       "sourceURL": "https://www.delta.com/us/en/skymiles/medallion-program/medallion-benefits",
-      "checked": "2026-11-03",
+      "checked": "2026-12-21",
       "tiers": [
         {
           "name": "Silver Medallion",
@@ -59,7 +59,7 @@
             "Zone 4 boarding",
             "Same-day confirmed changes free",
             "SkyTeam Elite Plus",
-            "SkyTeam lounges on international flights",
+            "SkyTeam lounges on international flights, except Air France or KLM trips only within Schengen",
             "4 drink vouchers a year"
           ],
           "benefitsFR": [
@@ -70,7 +70,7 @@
             "Embarquement en zone 4",
             "Changements confirmés le jour même sans frais",
             "SkyTeam Elite Plus",
-            "Salons SkyTeam sur les vols internationaux",
+            "Salons SkyTeam sur les vols internationaux, sauf voyages Air France ou KLM uniquement dans l’espace Schengen",
             "4 bons de boisson par année"
           ],
           "keys": [
