@@ -228,7 +228,6 @@
         "https://princeoftravel.com/credit-cards/rbc-cash-back-mastercard/",
         "https://www.rbcroyalbank.com/doordash/index.html"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2022/06/MC1_en.png",
       "foreignTransactionFeePercent": 2.5,
       "earningDataComplete": true
     },
@@ -456,7 +455,6 @@
         "https://princeoftravel.com/credit-cards/rbc-cash-back-preferred-world-elite-mastercard/",
         "https://www.rbcroyalbank.com/doordash/index.html"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/01/MCP_en.png",
       "rentalCoverage": {
         "kind": "primary",
         "sourceURL": "https://www.rbcroyalbank.com/credit-cards/cash-back/rbc-cash-back-preferred-world-elite-mastercard/rbc-cash-back-preferred-world-elite-mastercard-certificate-of-insurance.pdf"
@@ -709,7 +707,6 @@
         "https://princeoftravel.com/credit-cards/rbc-avion-visa-platinum/",
         "https://www.rbcroyalbank.com/doordash/index.html"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/09/gcp_platinumavion_en_sm2x.png",
       "rentalCoverage": {
         "kind": "primary",
         "sourceURL": "https://www.rbcroyalbank.com/credit-cards/travel/rbc-visa-platinum-avion/rbc-visa-platinum-avion-certificate-of-insurance.pdf"
@@ -8198,7 +8195,6 @@
       "reviewURL": "https://princeoftravel.com/credit-cards/desjardins-cash-back-world-elite-mastercard/",
       "catalogLevel": "partial",
       "availability": "confirm-with-issuer",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/02/desjardinswemc.png",
       "benefitSourceURLs": [
         "https://www.desjardins.com/en/credit-cards/odyssey-world-elite-mastercard.html",
         "https://www.desjardins.com/en/credit-cards.html"
@@ -8452,8 +8448,7 @@
         "https://princeoftravel.com/credit-cards/desjardins-odyssey-gold-visa/"
       ],
       "foreignTransactionFeePercent": 2.5,
-      "earningDataComplete": true,
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/02/b10-carte-odyssee-e.png"
+      "earningDataComplete": true
     },
     {
       "id": "desjardins-odyssey-world-elite-mastercard-can",
@@ -8735,7 +8730,6 @@
         "https://www.desjardins.com/en/credit-cards/odyssey-world-elite-mastercard.html",
         "https://www.desjardins.com/en/credit-cards.html"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/02/b10-carte-odyssee-world-elite-mc-n-e.png",
       "foreignTransactionFeePercent": 2.5,
       "earningDataComplete": true
     },
@@ -16087,7 +16081,6 @@
           "finderURLTemplate": "https://airport.mastercard.com/en/lounge-finder"
         }
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/01/card-aeroplan-infinite-privilege-2-removebg.png",
       "benefitSourceURLs": [
         "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-privilege-card",
         "https://princeoftravel.com/news/aeroplan-credit-cards-new-benefits/",
@@ -16430,7 +16423,6 @@
       "reviewURL": "https://princeoftravel.com/credit-cards/td-aeroplan-visa-infinite-card/",
       "catalogLevel": "partial",
       "availability": "confirm-with-issuer",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/01/card-aeroplan-infinite-2-removebg.png",
       "benefitSourceURLs": [
         "https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card",
         "https://princeoftravel.com/news/aeroplan-credit-cards-new-benefits/",
@@ -17211,7 +17203,6 @@
       "reviewURL": "https://princeoftravel.com/credit-cards/cibc-aeroplan-visa-infinite-card/",
       "catalogLevel": "partial",
       "availability": "confirm-with-issuer",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/08/image.render.mobile-2.png",
       "benefitSourceURLs": [
         "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html",
         "https://princeoftravel.com/news/aeroplan-credit-cards-new-benefits/",
@@ -17602,7 +17593,6 @@
       "reviewURL": "https://princeoftravel.com/credit-cards/cibc-aeroplan-visa-business-card/",
       "catalogLevel": "partial",
       "availability": "confirm-with-issuer",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/08/featurebannerimage.render.desktop-2.png",
       "benefitSourceURLs": [
         "https://www.cibc.com/en/business/credit-cards/aeroplan-visa-business.html",
         "https://princeoftravel.com/news/aeroplan-credit-cards-new-benefits/",
@@ -18125,7 +18115,6 @@
           "sourceURL": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-privilege-card.html"
         }
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2021/04/featurebannerimage.render.desktop-6.png",
       "benefitSourceURLs": [
         "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-privilege-card.html",
         "https://princeoftravel.com/news/aeroplan-credit-cards-new-benefits/",
@@ -19159,7 +19148,6 @@
         "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-privilege-card.html",
         "https://princeoftravel.com/credit-cards/scotiabank-passport-visa-infinite-privilege-card/"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2025/03/PassportVisaInfinitePrivilege.webp",
       "foreignTransactionFeePercent": 0,
       "earningDataComplete": true,
       "rentalCoverage": {
@@ -19377,7 +19365,6 @@
         "https://www.scotiabank.com/ca/en/business-banking/banking-solutions/credit-cards/scotiabank-passport-visa-infinite-business-card.html",
         "https://princeoftravel.com/credit-cards/scotiabank-passport-visa-infinite-business-card/"
       ],
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2023/08/Scotiabank-Passport-Visa-Infinite-Business-Card.png",
       "foreignTransactionFeePercent": 0,
       "earningDataComplete": true,
       "rentalCoverage": {
@@ -27687,7 +27674,6 @@
       "earningDataComplete": true,
       "accountType": "personal",
       "artworkAsset": "Card-wealthsimple-visa-infinite-plus-can",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2026/07/wealthsimple-visa-infinite-plus.png",
       "artworkPageURL": "https://princeoftravel.com/credit-cards/wealthsimple-visa-infinite/",
       "artworkSearchTerms": "Wealthsimple Visa Infinite +",
       "reviewURL": "https://princeoftravel.com/credit-cards/wealthsimple-visa-infinite/",
@@ -27939,7 +27925,6 @@
       "earningDataComplete": true,
       "accountType": "personal",
       "artworkAsset": "Card-wealthsimple-visa-infinite-privilege-can",
-      "artworkURL": "https://kqphqqvkrdovtyhdapud.supabase.co/storage/v1/object/public/media/2026/07/wealthsimple-visa-infinite-privilege.png",
       "artworkPageURL": "https://princeoftravel.com/credit-cards/wealthsimple-visa-infinite-privilege/",
       "artworkSearchTerms": "Wealthsimple Visa Infinite Privilege",
       "reviewURL": "https://princeoftravel.com/credit-cards/wealthsimple-visa-infinite-privilege/",
