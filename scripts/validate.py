@@ -1489,7 +1489,7 @@ def check_app(data, app, report):
         v = data.get(sec)
         counted += len(v) if isinstance(v, list) else 0
     for sec in ["princeOfTravelSources", "princeOfTravelPartners", "statusProgramNames", "statusTiers", "retiredCards",
-                "nearbyCities", "sources", "liveLounges"]:
+                "nearbyCities", "sources", "liveLounges", "liveLounges16"]:
         v = data.get(sec)
         counted += len(v) if isinstance(v, dict) else 0
     tp = data.get("transferPartners")
@@ -1769,9 +1769,10 @@ def check_app(data, app, report):
             section_error("sources", f"sources.{k}", f"unknown key (known: {', '.join(sorted(src_keys))})")
         elif v.get("url") is not None and urlsplit(str(v["url"])).scheme != "https":
             section_error("sources", f"sources.{k}", "url must be HTTPS")
-    for k, v in (typed("liveLounges", dict) or {}).items():
-        if k not in ENUMS["LoungeProvider"] or not isinstance(v, bool):
-            section_error("liveLounges", f"liveLounges.{k}", "unknown lounge network or not true/false")
+    for sec in ("liveLounges", "liveLounges16"):
+        for k, v in (typed(sec, dict) or {}).items():
+            if k not in ENUMS["LoungeProvider"] or not isinstance(v, bool):
+                section_error(sec, f"{sec}.{k}", "unknown lounge network or not true/false")
     feats = typed("features", dict) or {}
     for k, v in feats.items():
         if k in ENUMS["OptInFeature"]:
