@@ -1599,8 +1599,9 @@ def check_app(data, app, report):
         if len(tbl) > 300:
             report.error(f"{W} {sec}", "more than 300 entries; the app drops the whole section")
         for k, v in tbl.items():
-            if not re.fullmatch(r"[A-Z]{2}", k):
-                entry_error(f"{sec}.{k}", "key must be a 2-letter upper-case country code")
+            # A state or province ("US-MI") from 1.6; 1.5 leaves those entries out, one by one.
+            if not re.fullmatch(r"[A-Z]{2}(-[A-Z]{2})?", k):
+                entry_error(f"{sec}.{k}", "key must be an upper-case country code (US) or state/province code (US-MI)")
             check_link(v, "loungePhoto", report, f"{W} {sec}.{k}", allow_empty=False)
 
     rl = typed("referralLinks", dict) or {}
