@@ -1,9 +1,9 @@
 {
   "format": "cardwing-card-corrections",
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "catalogVersion": "1.8.18",
-  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged. December 2, 2026: the five Southwest Rapid Rewards cards (Plus, Premier, Priority, Premier Business, Performance Business), whole cards from card list 1.8.18: tier qualifying point (TQP) text written for now and 2027 (2026 rates per $5,000 through December 31, 2026; from January 1, 2027 1 TQP per $1 with no cap on every Rapid Rewards card, the one-time 10,000 TQP boost at 130,000 TQPs in 2027, and the 2026 10,000 Companion Pass qualifying-point boost), no A-List tier name; status-progress label renamed 'Rapid Rewards TQP progress' and its source set to southwest.com/rapid-rewards/2027/credit-cards/; Plus gets a TQP perk row (no status entry, so the Status page is unchanged); the inflight-purchases item (issuer-southwest-inflight-purchases) on Premier, Priority, Premier Business and Performance Business changes kind from credit to benefit (it has no capMinor, so the app already showed it as a perk: no visible change; fixes a validator error). Every other field of these cards is unchanged. Sources: southwest.com/rapid-rewards/tiers/, southwest.com/rapid-rewards/2027/credit-cards/, southwest.com/rapid-rewards/2027/companion-pass-changes/, southwest.com/rapid-rewards/2027/faq/ and the five Chase card pages. December 2, 2026 (later): Southwest Rapid Rewards Plus gets the three cardmember perks Chase lists (first checked bag free, Group 5 boarding, complimentary Standard seat within 48 hours), built like the same perks on the Premier card (kind benefit, priority 100, no dollar value), and its 2X gas and grocery earning rule is labelled \"2X gas and grocery\" (it said \"1X Rapid Rewards\"; the rate, 2X on the first $5,000 a year, was already right). Source: creditcards.chase.com/travel-credit-cards/southwest/plus. Every other field of this card is unchanged. December 4, 2026 (later): Citi AAdvantage Executive's four travel protections now lead with the limits in Citi's current Guide to Protection Benefits (trip cancellation/interruption $5,000 per trip, trip delay $500 per traveler, lost baggage $3,000 per traveler, Worldwide Car Rental Insurance $75,000), and the guide's Extended Warranty ($10,000 per item) and Damage & Theft Purchase Protection ($10,000 per incident, $50,000 a year) are added, each linked to that guide. Source: https://www.cardbenefits.citi.com/-/media/CPP/Files/LegalDocs/SOAPI/PID93_AAEXEC_CRE119_GTPB_1026_TAGGED.PDF. Every other field of this card is unchanged. December 4, 2026: rental car insurance (rentalCoverage: primary or secondary, where, countries the terms leave out, and the issuer's guide or certificate) added to the 36 corrected cards that have it, matching the card list, so a fix does not wipe the new field; builds before 1.6 ignore it. Every other field of these cards is unchanged. December 4, 2026 (later): rental cover that the issuer's guide makes secondary in the U.S. and primary outside it is marked primaryOutsideRegions on the corrected cards that have it (chase-ihg-one-rewards-premier-us, chase-ihg-one-rewards-premier-select-us, citi-aadvantage-executive-us, chase-aeroplan-us), matching the card list; the AAdvantage Executive cover now cites Citi's current guide (PID93 GTPB 1026), which says the same (secondary in the U.S., primary outside it). Capital One Venture stays as before (secondary in the U.S., Capital One help page): its network and guide are not certain. Builds before 1.6 ignore the new keys. Every other field of these cards is unchanged. December 6, 2026: Chase insurance limits from Chase's Guides to Benefits (the guide each card's Chase page links, or the card's own guide): extended warranty up to $10,000 per item on the Chase cards that had no amount (not United Business, Explorer and Quest, whose card entries fail this file's credit check, nor the Southwest business cards, DoorDash, Instacart and Ritz-Carlton, whose guide isn't published), and auto rental cover up to $60,000 on Aeroplan, Amazon, Prime, Freedom Unlimited, Freedom Flex, Marriott Bonvoy Boundless and United Gateway; those benefits now cite the guide. Chase cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (network and rental cover keys, which builds before 1.6 ignore). Every other field of these cards is unchanged. December 7, 2026: Chase Sapphire Reserve (personal) reviewed against creditcards.chase.com/rewards-credit-cards/sapphire/reserve and chase.com/sapphire-cards/personal/reserve: the 10X Peloton earning rule's cap is $5,000 in purchases (it said $50,000) and it ends December 31, 2027; lost luggage reimbursement (up to $3,000 per covered traveler) added. The $75,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $250 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve for Business reviewed against creditcards.chase.com/business-credit-cards/sapphire/reserve, chase.com/sapphire-cards/business/reserve and the card's offer details (chase.com/business/credit-cards/offerdetails/chaseforbusiness): the 3X-on-all-purchases rule from November 15, 2026 (anniversary-spend-3x) and the 3X dining rule are taken out (Chase lists neither: 3X applies only to social media and search engine advertising, on the first $1 million in combined purchases per account anniversary year); that advertising rate was an earning rule on online shopping with no cap, and is now a perk row (Cardwing has no advertising category; the same as the Amex Business Gold and Ink Business Preferred cards), so Best Card no longer gives this card 3X on online shopping or on everything; the 8X Chase Travel rule adds rental cars booked through Chase Travel (carRentalsPortal). The $795 fee, 4X direct flights and hotels, 5X Lyft through September 30, 2027, the credits, lounges, Global Entry credit, protections and the $120,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $500 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): on both Chase Sapphire Reserve cards (personal and Business), the 5X Lyft earning rule (transit category, through September 30, 2027) is taken out: Lyft is not a spending category, and the rule gave 5X on all transit in Best Card. Neither card has a transit bonus, so transit is 1X. The 5X Lyft rate is now a perk row (lyft-5x, ending October 1, 2027), as on the Ink Business Preferred card; the Lyft ride credit's text points to it. The spend-earned statuses on both cards (Southwest A-List, Hyatt Explorist, IHG Diamond Elite) carry spendMilestoneMinor and spendPeriod: $75,000 per calendar year on the personal card, $120,000 on Business. Every other field of these cards is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 10X Peloton earning rule (fitness category, $5,000 purchase cap, through December 31, 2027) is taken out: Peloton is not a spending category, and the rule gave 10X on all fitness purchases in Best Card. The card has no fitness bonus, so fitness is 1X. The 10X Peloton rate is now a perk row (peloton-10x, ending January 1, 2028), like the Lyft row; the Peloton membership credit row is unchanged. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the Peloton membership credit row is titled \"$120 Peloton membership credits\" (it said \"+ 10X points\") and its text points to the separate 10X Peloton perk row instead of repeating it; the 5X Lyft perk row now links to creditcards.chase.com/rewards-credit-cards/sapphire/reserve, which shows the September 30, 2027 end date. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 8X Chase Travel earning rule covers all purchases through Chase Travel, as creditcards.chase.com/rewards-credit-cards/sapphire/reserve says (\"8x points on all purchases through Chase Travel, including The Edit\"): car rentals and attractions booked through Chase Travel (carRentalsPortal, attractionsPortal) are added to flights and hotels. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): Hertz Five Star added (statuses hertz-five-star, rank 10, enrollment required, like the other Hertz Five Star grants), a Visa Infinite benefit: Visa's U.S. page (visa.com/en-us/supporting-info/infinite-car-rental) says Visa Infinite cardholders can unlock Hertz benefits including enrollment into Five Star when renting in the U.S., and Hertz's Visa Infinite page (hertz.com/us/en/deals-and-offers/visa-infinite-cardholders) says the member must enroll in Five Star through that page to receive the upgrade, valid through December 31 of the second calendar year after it. Every other field of this card is unchanged. December 8, 2026: Chase Freedom added as a new card (id chase-freedom-us), the original card with 5% quarterly categories. Availability existing-cardholders: a holder can add it and it can be picked in Downgrade or Change Card (the card owner was offered it as a product change), and it is never suggested as a new card. It shares Chase's 5% calendar with Freedom Flex (media.chase.com/news/chase-freedom-2026-q4-categories names both cards), so it has the same Q4 2026 rules (5% on up to $1,500 in combined purchases, activation q4-2026) but 5X on dining, not 7X (no 3% dining rate on this card), and 1% on everything else (chase.com/personal/credit-cards/freedom/freedomfive-learnmore). DoorDash $10 quarterly non-restaurant discount from chase.com/digital/resources/terms-of-use/freedom-doordash. Confirmed by a cardholder from the account, not by a Chase page: no annual fee, Visa (Platinum; the card list has no tier value, so network is visa), and the same protections as Chase Freedom Unlimited (the five protection rows and the rental cover are copied from that card's entry, with its sources). Foreign transaction fee 3%: the cardholder confirms the card has the same fee as the other Chase cards that charge one, and every U.S. Chase card with a fee in the card list holds 3. No artwork. The same entry is in the 1.6 card list. The validator now checks that cards of one issuer sharing a rotating-category activation have the same rotating rules. December 13, 2026: Walmart+ credit (walmart-plus, kind credit, monthly, enrolment in Amex Offers, ends December 31, 2027, basic card only) added to the Canadian Platinum (100% back, up to C$12/month) and Gold Rewards (50% back, up to C$6/month) cards, built like the U.S. Walmart+ credit and the Canadian Instacart credits. Sources: americanexpress.com/en-ca/benefits/member-extras/the-platinum-card/ and /gold-rewards-card/ (offer terms: monthly membership purchase of at least C$8.97, 02/02/2026 to 31/12/2027, supplementary card purchases excluded). Gold Rewards is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), plus this credit. Every other field of these cards is unchanged. December 16, 2026: four closed Chase Marriott cards added as new cards, the Chase Freedom route (availability existing-cardholders, so a holder can add them and they are never suggested as new cards): chase-marriott-bonvoy-premier-us, chase-marriott-bonvoy-premier-plus-business-us, chase-marriott-bonvoy-us and chase-marriott-bonvoy-business-us. Earning, free nights, Elite Night Credits, Silver Elite (Premier, confirmed by a cardholder; Chase shows it only in a picture), Gold Elite (Premier Plus Business), no foreign transaction fee (Premier, Premier Plus Business) and protections are from Chase's cardmember pages (marriott.chase.com/premier, /premier-plus-business, /bonvoy and /business, benefits and earn-redeem). Annual fees: $85 (Premier) and $99 (Premier Plus Business) from Frequent Miler; $45 (Marriott Bonvoy, a Chase agent to Frequent Miler, January 2018) and $45 (Marriott Bonvoy Business, Points with a Crew, January 29, 2019). The last two cards have no foreign transaction fee, per Marriott's page on its Chase cards. US only: Chase closed its Canadian cards, including the Marriott Rewards Premier Visa, so there is no Canadian entry. Artwork is bundled in the app as each card's artworkAsset; no remote artwork. formerNames (old names for search) is new: builds before 1.6 ignore it; also added to Boundless (Marriott Rewards Premier Plus). Also added amex-marriott-bonvoy-us, the closed Amex Marriott Bonvoy Card (formerly SPG Amex, product change from Bevy or Brilliant only): $95, no foreign transaction fee, 6X Marriott, 2X, 35K anniversary night, 15 Elite Night Credits, Silver Elite automatic and Gold after $35,000, from Your Mileage May Vary and InsideFlyer (October 15, 2026); American Express no longer publishes its page, and protections are left out. Every other card is unchanged. December 19, 2026: Wealthsimple Visa Infinite + and Visa Infinite Privilege added as whole cards from card list 1.8.18: the 2% base rate now applies only to purchases in Canada (countries CA) and a 0% rule (foreign-currency, no country) covers purchases elsewhere, because purchases in a foreign currency earn no cash back from December 11, 2026; Quebec residents keep earning on them until January 25, 2027 (the app cannot tell a Quebec address, so this is in the texts only). Still no FX fee (foreignTransactionFeePercent 0). Sources: https://help.wealthsimple.com/hc/en-ca/articles/59070811001755-Learn-what-s-changing-with-your-Wealthsimple-client-status, https://www.wealthsimple.com/en-ca/credit-card and Wealthsimple's Additional Credit Card Terms (December 11, 2026). Chase Freedom and Freedom Flex: Q1 2027 5% categories (grocery stores and top streaming services, January 1 to March 31, 2027, $1,500 combined, activate by March 14, 2027) added as dated rules (activation q1-2027), so they switch on by themselves on January 1; the rotation perk now lists Q4 2026 and Q1 2027. Source: https://media.chase.com/news/chase-freedom-2027-q1-categories. Every other field of these cards is unchanged. December 23, 2026: airport lounge access added to six cards whose benefits already named it but had no lounge link, so their lounges did not show: DragonPass on BMO Blue Rewards World Elite Business Mastercard, CIBC Aventura Gold Visa and Tangerine Rewards World Elite Mastercard; Priority Pass on Marriott Bonvoy Brilliant, Bank of America Premium Rewards Elite and U.S. Bank Business Altitude Connect. Whole cards from the 1.6 card list. Every other field of these cards is unchanged.",
+  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged. December 2, 2026: the five Southwest Rapid Rewards cards (Plus, Premier, Priority, Premier Business, Performance Business), whole cards from card list 1.8.18: tier qualifying point (TQP) text written for now and 2027 (2026 rates per $5,000 through December 31, 2026; from January 1, 2027 1 TQP per $1 with no cap on every Rapid Rewards card, the one-time 10,000 TQP boost at 130,000 TQPs in 2027, and the 2026 10,000 Companion Pass qualifying-point boost), no A-List tier name; status-progress label renamed 'Rapid Rewards TQP progress' and its source set to southwest.com/rapid-rewards/2027/credit-cards/; Plus gets a TQP perk row (no status entry, so the Status page is unchanged); the inflight-purchases item (issuer-southwest-inflight-purchases) on Premier, Priority, Premier Business and Performance Business changes kind from credit to benefit (it has no capMinor, so the app already showed it as a perk: no visible change; fixes a validator error). Every other field of these cards is unchanged. Sources: southwest.com/rapid-rewards/tiers/, southwest.com/rapid-rewards/2027/credit-cards/, southwest.com/rapid-rewards/2027/companion-pass-changes/, southwest.com/rapid-rewards/2027/faq/ and the five Chase card pages. December 2, 2026 (later): Southwest Rapid Rewards Plus gets the three cardmember perks Chase lists (first checked bag free, Group 5 boarding, complimentary Standard seat within 48 hours), built like the same perks on the Premier card (kind benefit, priority 100, no dollar value), and its 2X gas and grocery earning rule is labelled \"2X gas and grocery\" (it said \"1X Rapid Rewards\"; the rate, 2X on the first $5,000 a year, was already right). Source: creditcards.chase.com/travel-credit-cards/southwest/plus. Every other field of this card is unchanged. December 4, 2026 (later): Citi AAdvantage Executive's four travel protections now lead with the limits in Citi's current Guide to Protection Benefits (trip cancellation/interruption $5,000 per trip, trip delay $500 per traveler, lost baggage $3,000 per traveler, Worldwide Car Rental Insurance $75,000), and the guide's Extended Warranty ($10,000 per item) and Damage & Theft Purchase Protection ($10,000 per incident, $50,000 a year) are added, each linked to that guide. Source: https://www.cardbenefits.citi.com/-/media/CPP/Files/LegalDocs/SOAPI/PID93_AAEXEC_CRE119_GTPB_1026_TAGGED.PDF. Every other field of this card is unchanged. December 4, 2026: rental car insurance (rentalCoverage: primary or secondary, where, countries the terms leave out, and the issuer's guide or certificate) added to the 36 corrected cards that have it, matching the card list, so a fix does not wipe the new field; builds before 1.6 ignore it. Every other field of these cards is unchanged. December 4, 2026 (later): rental cover that the issuer's guide makes secondary in the U.S. and primary outside it is marked primaryOutsideRegions on the corrected cards that have it (chase-ihg-one-rewards-premier-us, chase-ihg-one-rewards-premier-select-us, citi-aadvantage-executive-us, chase-aeroplan-us), matching the card list; the AAdvantage Executive cover now cites Citi's current guide (PID93 GTPB 1026), which says the same (secondary in the U.S., primary outside it). Capital One Venture stays as before (secondary in the U.S., Capital One help page): its network and guide are not certain. Builds before 1.6 ignore the new keys. Every other field of these cards is unchanged. December 6, 2026: Chase insurance limits from Chase's Guides to Benefits (the guide each card's Chase page links, or the card's own guide): extended warranty up to $10,000 per item on the Chase cards that had no amount (not United Business, Explorer and Quest, whose card entries fail this file's credit check, nor the Southwest business cards, DoorDash, Instacart and Ritz-Carlton, whose guide isn't published), and auto rental cover up to $60,000 on Aeroplan, Amazon, Prime, Freedom Unlimited, Freedom Flex, Marriott Bonvoy Boundless and United Gateway; those benefits now cite the guide. Chase cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (network and rental cover keys, which builds before 1.6 ignore). Every other field of these cards is unchanged. December 7, 2026: Chase Sapphire Reserve (personal) reviewed against creditcards.chase.com/rewards-credit-cards/sapphire/reserve and chase.com/sapphire-cards/personal/reserve: the 10X Peloton earning rule's cap is $5,000 in purchases (it said $50,000) and it ends December 31, 2027; lost luggage reimbursement (up to $3,000 per covered traveler) added. The $75,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $250 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve for Business reviewed against creditcards.chase.com/business-credit-cards/sapphire/reserve, chase.com/sapphire-cards/business/reserve and the card's offer details (chase.com/business/credit-cards/offerdetails/chaseforbusiness): the 3X-on-all-purchases rule from November 15, 2026 (anniversary-spend-3x) and the 3X dining rule are taken out (Chase lists neither: 3X applies only to social media and search engine advertising, on the first $1 million in combined purchases per account anniversary year); that advertising rate was an earning rule on online shopping with no cap, and is now a perk row (Cardwing has no advertising category; the same as the Amex Business Gold and Ink Business Preferred cards), so Best Card no longer gives this card 3X on online shopping or on everything; the 8X Chase Travel rule adds rental cars booked through Chase Travel (carRentalsPortal). The $795 fee, 4X direct flights and hotels, 5X Lyft through September 30, 2027, the credits, lounges, Global Entry credit, protections and the $120,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $500 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): on both Chase Sapphire Reserve cards (personal and Business), the 5X Lyft earning rule (transit category, through September 30, 2027) is taken out: Lyft is not a spending category, and the rule gave 5X on all transit in Best Card. Neither card has a transit bonus, so transit is 1X. The 5X Lyft rate is now a perk row (lyft-5x, ending October 1, 2027), as on the Ink Business Preferred card; the Lyft ride credit's text points to it. The spend-earned statuses on both cards (Southwest A-List, Hyatt Explorist, IHG Diamond Elite) carry spendMilestoneMinor and spendPeriod: $75,000 per calendar year on the personal card, $120,000 on Business. Every other field of these cards is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 10X Peloton earning rule (fitness category, $5,000 purchase cap, through December 31, 2027) is taken out: Peloton is not a spending category, and the rule gave 10X on all fitness purchases in Best Card. The card has no fitness bonus, so fitness is 1X. The 10X Peloton rate is now a perk row (peloton-10x, ending January 1, 2028), like the Lyft row; the Peloton membership credit row is unchanged. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the Peloton membership credit row is titled \"$120 Peloton membership credits\" (it said \"+ 10X points\") and its text points to the separate 10X Peloton perk row instead of repeating it; the 5X Lyft perk row now links to creditcards.chase.com/rewards-credit-cards/sapphire/reserve, which shows the September 30, 2027 end date. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 8X Chase Travel earning rule covers all purchases through Chase Travel, as creditcards.chase.com/rewards-credit-cards/sapphire/reserve says (\"8x points on all purchases through Chase Travel, including The Edit\"): car rentals and attractions booked through Chase Travel (carRentalsPortal, attractionsPortal) are added to flights and hotels. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): Hertz Five Star added (statuses hertz-five-star, rank 10, enrollment required, like the other Hertz Five Star grants), a Visa Infinite benefit: Visa's U.S. page (visa.com/en-us/supporting-info/infinite-car-rental) says Visa Infinite cardholders can unlock Hertz benefits including enrollment into Five Star when renting in the U.S., and Hertz's Visa Infinite page (hertz.com/us/en/deals-and-offers/visa-infinite-cardholders) says the member must enroll in Five Star through that page to receive the upgrade, valid through December 31 of the second calendar year after it. Every other field of this card is unchanged. December 8, 2026: Chase Freedom added as a new card (id chase-freedom-us), the original card with 5% quarterly categories. Availability existing-cardholders: a holder can add it and it can be picked in Downgrade or Change Card (the card owner was offered it as a product change), and it is never suggested as a new card. It shares Chase's 5% calendar with Freedom Flex (media.chase.com/news/chase-freedom-2026-q4-categories names both cards), so it has the same Q4 2026 rules (5% on up to $1,500 in combined purchases, activation q4-2026) but 5X on dining, not 7X (no 3% dining rate on this card), and 1% on everything else (chase.com/personal/credit-cards/freedom/freedomfive-learnmore). DoorDash $10 quarterly non-restaurant discount from chase.com/digital/resources/terms-of-use/freedom-doordash. Confirmed by a cardholder from the account, not by a Chase page: no annual fee, Visa (Platinum; the card list has no tier value, so network is visa), and the same protections as Chase Freedom Unlimited (the five protection rows and the rental cover are copied from that card's entry, with its sources). Foreign transaction fee 3%: the cardholder confirms the card has the same fee as the other Chase cards that charge one, and every U.S. Chase card with a fee in the card list holds 3. No artwork. The same entry is in the 1.6 card list. The validator now checks that cards of one issuer sharing a rotating-category activation have the same rotating rules. December 13, 2026: Walmart+ credit (walmart-plus, kind credit, monthly, enrolment in Amex Offers, ends December 31, 2027, basic card only) added to the Canadian Platinum (100% back, up to C$12/month) and Gold Rewards (50% back, up to C$6/month) cards, built like the U.S. Walmart+ credit and the Canadian Instacart credits. Sources: americanexpress.com/en-ca/benefits/member-extras/the-platinum-card/ and /gold-rewards-card/ (offer terms: monthly membership purchase of at least C$8.97, 02/02/2026 to 31/12/2027, supplementary card purchases excluded). Gold Rewards is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), plus this credit. Every other field of these cards is unchanged. December 16, 2026: four closed Chase Marriott cards added as new cards, the Chase Freedom route (availability existing-cardholders, so a holder can add them and they are never suggested as new cards): chase-marriott-bonvoy-premier-us, chase-marriott-bonvoy-premier-plus-business-us, chase-marriott-bonvoy-us and chase-marriott-bonvoy-business-us. Earning, free nights, Elite Night Credits, Silver Elite (Premier, confirmed by a cardholder; Chase shows it only in a picture), Gold Elite (Premier Plus Business), no foreign transaction fee (Premier, Premier Plus Business) and protections are from Chase's cardmember pages (marriott.chase.com/premier, /premier-plus-business, /bonvoy and /business, benefits and earn-redeem). Annual fees: $85 (Premier) and $99 (Premier Plus Business) from Frequent Miler; $45 (Marriott Bonvoy, a Chase agent to Frequent Miler, January 2018) and $45 (Marriott Bonvoy Business, Points with a Crew, January 29, 2019). The last two cards have no foreign transaction fee, per Marriott's page on its Chase cards. US only: Chase closed its Canadian cards, including the Marriott Rewards Premier Visa, so there is no Canadian entry. Artwork is bundled in the app as each card's artworkAsset; no remote artwork. formerNames (old names for search) is new: builds before 1.6 ignore it; also added to Boundless (Marriott Rewards Premier Plus). Also added amex-marriott-bonvoy-us, the closed Amex Marriott Bonvoy Card (formerly SPG Amex, product change from Bevy or Brilliant only): $95, no foreign transaction fee, 6X Marriott, 2X, 35K anniversary night, 15 Elite Night Credits, Silver Elite automatic and Gold after $35,000, from Your Mileage May Vary and InsideFlyer (October 15, 2026); American Express no longer publishes its page, and protections are left out. Every other card is unchanged. December 19, 2026: Wealthsimple Visa Infinite + and Visa Infinite Privilege added as whole cards from card list 1.8.18: the 2% base rate now applies only to purchases in Canada (countries CA) and a 0% rule (foreign-currency, no country) covers purchases elsewhere, because purchases in a foreign currency earn no cash back from December 11, 2026; Quebec residents keep earning on them until January 25, 2027 (the app cannot tell a Quebec address, so this is in the texts only). Still no FX fee (foreignTransactionFeePercent 0). Sources: https://help.wealthsimple.com/hc/en-ca/articles/59070811001755-Learn-what-s-changing-with-your-Wealthsimple-client-status, https://www.wealthsimple.com/en-ca/credit-card and Wealthsimple's Additional Credit Card Terms (December 11, 2026). Chase Freedom and Freedom Flex: Q1 2027 5% categories (grocery stores and top streaming services, January 1 to March 31, 2027, $1,500 combined, activate by March 14, 2027) added as dated rules (activation q1-2027), so they switch on by themselves on January 1; the rotation perk now lists Q4 2026 and Q1 2027. Source: https://media.chase.com/news/chase-freedom-2027-q1-categories. Every other field of these cards is unchanged. December 23, 2026: airport lounge access added to six cards whose benefits already named it but had no lounge link, so their lounges did not show: DragonPass on BMO Blue Rewards World Elite Business Mastercard, CIBC Aventura Gold Visa and Tangerine Rewards World Elite Mastercard; Priority Pass on Marriott Bonvoy Brilliant, Bank of America Premium Rewards Elite and U.S. Bank Business Altitude Connect. Whole cards from the 1.6 card list. Every other field of these cards is unchanged. December 24, 2026: the ChatGPT Business credit on the U.S. Amex Business Platinum and Business Gold cards now needs 2 or more seats bought in a single transaction (up to $300 per calendar year and enrollment unchanged). Business Gold is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), with this text. Sources: americanexpress.com Business Platinum page and americanexpress.com/en-us/business/trends-and-insights/articles/how-to-get-more-done-with-chatgpt-business-a-new-benefit-for-american-express-business-platinum-card-and-business-gold-card-members/. Every other field of these cards is unchanged.",
   "cards": [
     {
       "id": "rbc-business-cash-back-mastercard-can",
@@ -1446,6 +1446,303 @@
       }
     },
     {
+      "id": "amex-business-gold-us",
+      "name": "Amex Business Gold US",
+      "issuer": "American Express",
+      "market": "US",
+      "annualFeeMinor": 37500,
+      "feeNote": "US$375 annual fee. Employee Business Gold cards: US$95 annually for the first five as a group, then US$95 for each additional card; up to 99 employee cards. No foreign transaction fee.",
+      "colorHex": "67798C",
+      "secondaryHex": "25354B",
+      "artworkAsset": "Card-amex-business-gold-us",
+      "programIDs": [
+        "amex-mr-us"
+      ],
+      "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "checkedOn": "2026-11-04",
+      "coverageNote": "Full public-source audit on November 4, 2026: product benefits, earnings, fees and card-matched protection guides checked. Credit limits are shared across cards on the account unless the terms say otherwise; unused periodic credits do not roll over. Insurance eligibility, state variations, exclusions, payment conditions and claim evidence requirements apply. No emergency-medical policy, general trip cancellation/interruption or lounge access is listed. The detailed application disclosure could not be retrieved; account-specific and merchant-level restrictions must be checked in the linked current issuer terms.",
+      "benefits": [
+        {
+          "id": "flexible-credit",
+          "title": "Flexible business credit",
+          "detail": "Enroll: up to US$20/month in statement credits for eligible U.S. purchases at Grubhub, office-supply stores and shipments at UPS.com, shared across the account; US$240/year maximum, no rollover.",
+          "capMinor": 2000,
+          "reset": "monthly",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "credit",
+          "priority": 20
+        },
+        {
+          "id": "chatgpt",
+          "title": "ChatGPT Business credit",
+          "detail": "Up to US$300 per calendar year, shared across the account, on U.S. purchases of 2 or more ChatGPT Business seats made in a single transaction. Enroll first. Subscriptions automatically renew.",
+          "capMinor": 30000,
+          "reset": "calendarYear",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "credit",
+          "priority": 20
+        },
+        {
+          "id": "squarespace",
+          "title": "Squarespace credit",
+          "detail": "Enroll before eligible U.S. Squarespace purchases: up to US$150/calendar year, shared across the account. Subscription purchases automatically renew; merchant/payment restrictions apply.",
+          "capMinor": 15000,
+          "reset": "calendarYear",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "credit",
+          "priority": 20
+        },
+        {
+          "id": "walmart-plus",
+          "title": "Walmart+ credit",
+          "detail": "Pay one monthly Walmart+ membership with the card: up to US$12.95 plus applicable local sales tax/month, shared across the account. Membership automatically renews; Plus Ups and annual-plan charges excluded.",
+          "capMinor": 1295,
+          "reset": "monthly",
+          "enrollmentRequired": false,
+          "kind": "credit",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "priority": 20
+        },
+        {
+          "id": "issuer-venue-concessions",
+          "title": "Venue concessions — 10% back, up to $250",
+          "detail": "10% back on qualifying food and beverage concessions at participating Amex Venue Collection venues, up to US$250 in statement credits per calendar year through December 31, 2026; the full US$250 takes US$2,500 of qualifying spend. One eligible Amex card per Card Member is added to the offer in the Amex account, so it is one shared offer, not a separate US$250 on every Amex card. Venue, payment and purchase exclusions apply.",
+          "kind": "credit",
+          "capMinor": 25000,
+          "reset": "calendarYear",
+          "enrollmentRequired": false,
+          "endsBefore": "2027-01-01",
+          "priority": 20,
+          "sourceURL": "https://global.americanexpress.com/card-benefits/view-all/business-gold"
+        },
+        {
+          "id": "issuer-amex-offers",
+          "capMinor": null,
+          "reset": "none",
+          "kind": "benefit",
+          "priority": 30,
+          "title": "Amex Offers",
+          "detail": "Add eligible targeted offers to this card before purchase. Participating merchants, spend thresholds, rewards and expiration vary; offers are not guaranteed recurring credits.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-us/benefits/offers/"
+        },
+        {
+          "id": "issuer-business-tools",
+          "capMinor": null,
+          "reset": "none",
+          "kind": "benefit",
+          "priority": 30,
+          "title": "Employee cards and expense management",
+          "detail": "Employee-card limits, alerts, account-manager access and year-end expense summaries help manage business spend. Employee card fees apply. QuickBooks transaction/receipt integration requires enrollment; third-party software charges may apply.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+        },
+        {
+          "id": "issuer-vendor-pay",
+          "capMinor": null,
+          "reset": "none",
+          "kind": "benefit",
+          "priority": 30,
+          "title": "Vendor Pay by BILL",
+          "detail": "Enrollment required. Basic plan has no monthly fee for the first user and a second user for six months, then US$15/month for the second. Advanced plans and payment/integration methods can incur additional fees.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+        },
+        {
+          "id": "top-two",
+          "title": "4X top two business categories",
+          "detail": "4X on the top two eligible categories each billing cycle, first US$150,000 combined/calendar year, then 1X. Categories: U.S. media advertising; U.S. electronic retailers/software/cloud; U.S. restaurants; U.S. gas; transit; direct U.S. wireless service. Advertising/wireless become select-merchant categories February 17, 2027. The app cannot automatically choose the monthly top two.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-no-foreign-transaction-fees",
+          "title": "No foreign transaction fees",
+          "detail": "American Express charges no foreign transaction fee on purchases made outside the United States.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-the-hotel-collection",
+          "title": "The Hotel Collection",
+          "detail": "Book two nights or more through Amex Travel at 1,300+ Hotel Collection hotels for a $100 credit toward eligible charges and a room upgrade at check-in when available.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "amex-business-gold-us-travel-emergency-assistance",
+          "title": "Global Assist hotline",
+          "detail": "24/7 medical/legal referrals, emergency cash-wire coordination and missing-luggage assistance when more than 100 miles from home. Third-party costs are your responsibility; this assistance service is not emergency-medical insurance.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "issuer-experiences",
+          "capMinor": null,
+          "reset": "none",
+          "kind": "benefit",
+          "priority": 100,
+          "title": "Amex Experiences and ticket access",
+          "detail": "Access eligible presale and reserved tickets and participating-event benefits; ticket availability, purchase limits, payment requirements and fees apply.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-us/benefits/entertainment/"
+        },
+        {
+          "id": "issuer-payment-flexibility",
+          "capMinor": null,
+          "reset": "none",
+          "kind": "benefit",
+          "priority": 100,
+          "title": "No preset spending limit and Pay Over Time",
+          "detail": "Spending capacity adapts to account and credit factors; it is not unlimited. Eligible charges may be carried with interest up to the Pay Over Time limit; other charges must be paid in full. Account terms and payment eligibility apply.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+        },
+        {
+          "id": "amex-business-gold-us-trip-delay-reimbursement",
+          "title": "Trip delay reimbursement",
+          "detail": "Covered round trip delayed more than 12 hours: up to US$300/trip, two claims/card/12 months, excess of other benefits. Pay full common-carrier transport with the card/allowed points or vouchers and additional expenses with that card. Weather, equipment failure, hijacking/terrorism or lost travel documents may qualify; known delays excluded. Notify within 60 days; proof within 180 days, subject to stated exceptions.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/TD300_648455_a11y.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "amex-business-gold-us-lost-luggage-reimbursement",
+          "title": "Lost luggage reimbursement",
+          "detail": "Lost/damaged/stolen carry-on: up to US$1,250/person/trip; checked: US$500. High-risk items share a US$250/person sublimit; NY US$10,000/trip aggregate. Full common-carrier fare paid with card/eligible Amex rewards required; other loyalty-program redemptions do not qualify. Excess of other cover; eligible family covered. Notify within 30 days/as soon as reasonably possible; proof normally within 60 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/BIP-Benefit-Guide_311-328_EDT_10.20_REV_4.24_a11y.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "amex-business-gold-us-cell-phone-protection",
+          "title": "Cell phone protection",
+          "detail": "Prior month's eligible wireless bill paid with card: covered theft/damage including cracked screens, up to US$800/claim after US$50 deductible, two claims/account/12 months; excess of other insurance. Lost/mysteriously disappeared phones and cosmetic damage excluded. Theft police report within 48 hours; notify claim within 90 days/as soon as reasonably possible, written proof within 120 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/CPP_GTB_3f1bed_a11y.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "amex-business-gold-us-purchase-protection",
+          "title": "Purchase protection",
+          "detail": "Eligible card-paid new purchases: 90 days against theft/accidental damage; up to US$1,000/item, US$50,000/account/calendar year. Natural-disaster limit US$500/event. Only the eligible amount paid is covered; exclusions apply. Notice within 30 days/as soon as reasonably possible; proof normally within 60 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/PP-Benefit-Guide_316-402_EDT_10.20_REV_4.24_a11y.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "amex-business-gold-us-extended-warranty",
+          "title": "Extended warranty",
+          "detail": "Extends eligible original manufacturer warranties of five years or less by up to one year, after the original warranty/service contract. Warranty must be valid in the US/DC/territories; up to eligible card payment, US$10,000/item and US$50,000/account/calendar year. Exclusions apply; notify within 30 days/as soon as reasonably possible and normally submit proof within 60 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/EW-Benefit-Guide_314-400_EDT_10.20_REV_4.24_a11y.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "amex-business-gold-us-car-rental-loss-damage-insurance",
+          "title": "Car rental loss & damage insurance",
+          "detail": "Secondary theft/damage cover up to US$50,000/rental agreement, first 30 consecutive days. Reserve/pay the entire rental with the eligible card and decline CDW/similar cover. Australia, Italy, New Zealand, peer-to-peer rentals and excluded vehicles are not covered; no liability insurance. State provisions vary; notify within 30 days/as soon as reasonably possible, proof normally within 60 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/CRLDI-Benefit-Guide_371-396_EDT_2.20_REV_4.24_a11y3_040226.pdf",
+          "kind": "protection",
+          "priority": 210
+        }
+      ],
+      "statuses": [],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1,
+          "rewardKind": "points",
+          "programID": "amex-mr-us",
+          "label": "MR points",
+          "detail": "Other eligible purchases.",
+          "countries": [],
+          "capReset": "none",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+        },
+        {
+          "id": "travel-portal",
+          "categories": [
+            "flightsPortal",
+            "hotelsPortal"
+          ],
+          "rate": 3,
+          "rewardKind": "points",
+          "programID": "amex-mr-us",
+          "label": "MR points",
+          "detail": "Flights and prepaid hotels booked through American Express Travel.",
+          "countries": [],
+          "capReset": "none",
+          "sourceURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/"
+        }
+      ],
+      "accountType": "business",
+      "artworkPageURL": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "artworkSearchTerms": "Amex Business Gold",
+      "reviewURL": "https://thepointsguy.com/credit-cards/",
+      "catalogLevel": "verified",
+      "availability": "confirm-with-issuer",
+      "foreignTransactionFeePercent": 0,
+      "artworkURL": "https://icm.aexp-static.com/Internet/Acquisition/US_en/AppContent/OneSite/open/category/cardarts/business-gold.png",
+      "benefitSourceURLs": [
+        "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/TD300_648455_a11y.pdf",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/BIP-Benefit-Guide_311-328_EDT_10.20_REV_4.24_a11y.pdf",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/CPP_GTB_3f1bed_a11y.pdf",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/PP-Benefit-Guide_316-402_EDT_10.20_REV_4.24_a11y.pdf",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/EW-Benefit-Guide_314-400_EDT_10.20_REV_4.24_a11y.pdf",
+        "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/CRLDI-Benefit-Guide_371-396_EDT_2.20_REV_4.24_a11y3_040226.pdf",
+        "https://www.americanexpress.com/en-us/benefits/offers/",
+        "https://www.americanexpress.com/en-us/benefits/entertainment/",
+        "https://www.americanexpress.com/en-us/benefits/membership/experiences/"
+      ],
+      "earningDataComplete": true,
+      "rentalCoverage": {
+        "kind": "secondary",
+        "sourceURL": "https://www.americanexpress.com/content/dam/amex/us/credit-cards/features-benefits/CRLDI-Benefit-Guide_371-396_EDT_2.20_REV_4.24_a11y3_040226.pdf"
+      }
+    },
+    {
       "id": "amex-business-platinum-us",
       "name": "Amex Business Platinum US",
       "issuer": "American Express",
@@ -1498,7 +1795,7 @@
         {
           "id": "chatgpt",
           "title": "ChatGPT Business credit",
-          "detail": "Up to $300 per calendar year on eligible U.S. ChatGPT Business purchases.",
+          "detail": "Up to $300 per calendar year on U.S. purchases of 2 or more ChatGPT Business seats made in a single transaction. Enroll first.",
           "capMinor": 30000,
           "reset": "calendarYear",
           "enrollmentRequired": true,
