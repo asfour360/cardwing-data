@@ -76,6 +76,25 @@ What each status tier gives, shown when someone taps a status on Cardwing's Stat
 
 The data here is public lounge and card information (lounge names, locations and hours; card fees, benefits and earn rates) from the networks' and issuers' own sites. No app code, user data or keys are kept in this repository.
 
+## `app/notices.json` (Cardwing 1.6 and later)
+
+The notice box at the top of the Wallet. A file of its own, so builds before 1.6 never download or read it. The app reads it when it opens or comes back to the front, at most every 10 minutes. `"notices": []` = no box. A file with the wrong `format` or `version`, or that isn't valid JSON, is ignored whole and the app keeps the last good copy; one bad notice is skipped alone.
+
+| Key | What it does |
+|---|---|
+| `format`, `version`, `updated` | Always `"cardwing-notices"`, `1`, and the date of the last change. |
+| `notices` | The list, at most 20, shown one at a time in this order. |
+| `id` | Never used twice. A notice someone closed stays closed for that `id`; a new `id` shows again. |
+| `title`, `titleFR` | Up to 80 characters. |
+| `body`, `bodyFR` | What is happening, up to 400 characters. |
+| `action`, `actionFR` | Optional. Shown under "What You Need to Do", up to 400 characters. |
+| `details`, `detailsFR` | Optional. `[ { "heading", "text" } ]`, up to 12 parts of 3,000 characters, behind Read More. The same number in both languages. |
+| `button` | Optional: `update`, `terms`, `privacy` or `subscription`. The addresses are in the app. |
+| `until` | The last day it shows, `yyyy-MM-dd`. |
+| `minAppVersion`, `maxAppVersion` | Optional, both included. |
+
+No links, e-mail or web addresses in any text: that notice is skipped.
+
 ## `app/security-waits.json` (Cardwing 1.6 and later)
 
 Airport security wait times: the switches, sources and airports. A file of its own, so builds before 1.6 never download or read it (nothing was added to `app/data.json`). The app downloads it at most every 30 minutes. A file with the wrong `format` or `version` is ignored whole: nothing is fetched.

@@ -32,6 +32,7 @@ FILES = {
     "levels": "app/security-levels.json",    # app 1.6+: "Usually busy" levels (TSA throughput, US)
     "hotelbrands": "hotels/brands.json",     # app 1.6+: hotel brands (built by scripts/build_hotel_brands.py)
     "offers": "offers/signup-offers.json",   # app 1.6+: sign-up offers for "Next Cards for You"
+    "notices": "app/notices.json",           # app 1.6+: the notice box at the top of the Wallet
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
@@ -43,12 +44,14 @@ FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift
     "typical": "cardwing-security-typical",    # SecurityWaitConfig.swift (SecurityTypicalTable)
     "levels": "cardwing-security-levels",      # SecurityLevels.swift (SecurityLevelTable)
     "offers": "cardwing-signup-offers",        # NextCards.swift (SignupOffers)
+    "notices": "cardwing-notices",             # RemoteAppData.swift (NoticeFeed)
 }
 MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
              "waits": 200_000, "typical": 200_000,  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
              "levels": 300_000,                    # SecurityLevelTable.maxBytes
              "hotelbrands": 500_000,               # HotelBrands.maxBytes
-             "offers": 300_000}                    # SignupOffers.maxBytes
+             "offers": 300_000,                    # SignupOffers.maxBytes
+             "notices": 200_000}                   # RemoteAppData.NoticeFeed.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 
 # ---------------------------------------------------------------------------------------------
@@ -1808,10 +1811,8 @@ def check_app(data, app, report):
                             "no `proOnly`: a remote badge REPLACES the bundled one, so it is shown to Free users. "
                             "If the bundled badge is Pro-only, add \"proOnly\": true")
 
-    # Notice banner (shown to every user, Free included)
-    notice = data.get("notice")
-    if notice is not None:
-        check_notice(notice, report)
+    if "notice" in data:
+        report.error(f"{W} notice", "notices go in app/notices.json; no app version shows one from this file")
 
 
 def airline_code(s):
@@ -1822,34 +1823,93 @@ def airline_code(s):
 NOTICE_LINK = re.compile(r"(?i)(://|\bwww\.|@|\b(mailto|tel|sms|itms[a-z-]*):|\b[a-z0-9-]+\.(com|ca|net|org|io|app|co|ly|me|info|biz|link|page|site|xyz|gg|us|fr)\b)")
 
 
-def check_notice(n, report):
-    W = FILES["app"] + " notice"
+NOTICE_KEYS = {"id", "title", "titleFR", "body", "bodyFR", "action", "actionFR", "details", "detailsFR",
+               "button", "minAppVersion", "maxAppVersion", "until"}
+NOTICE_BUTTONS = ("update", "terms", "privacy", "subscription")  # RemoteAppData.Notice.Place
+
+
+def check_notices(data, report):
+    """app/notices.json: the box at the top of the Wallet (RemoteAppData.NoticeFeed)."""
+    W = FILES["notices"]
+    notices = data.get("notices")
+    if not isinstance(notices, list):
+        report.error(W, "`notices` must be a list (empty = no box in the app)")
+        return
+    if len(notices) > 20:
+        report.error(W, "more than 20 notices: the app keeps the first 20")
+    seen = set()
+    for i, n in enumerate(notices):
+        where = f"{W} notices[{i}] ({n.get('id') if isinstance(n, dict) else '?'})"
+        check_notice(n, where, report)
+        if isinstance(n, dict) and isinstance(n.get("id"), str):
+            if n["id"] in seen:
+                report.error(where, "same `id` as another notice; the app keeps only the first")
+            seen.add(n["id"])
+
+
+def check_notice(n, where, report):
     if not isinstance(n, dict):
-        report.error(W, "must be an object; the app shows no notice")
+        report.error(where, "must be an object; the app skips this notice")
         return
     probs = []
-    for f in ("id", "title", "titleFR", "body", "bodyFR", "until"):
-        if blank(n.get(f)):
-            probs.append(f"`{f}` is missing or blank")
-    if isinstance(n.get("id"), str) and (len(n["id"]) > 64 or "\n" in n["id"]):
-        probs.append("`id` is over 64 characters or has a new line")
-    for f, mx in (("title", 80), ("titleFR", 80), ("body", 400), ("bodyFR", 400)):
-        if isinstance(n.get(f), str) and len(n[f]) > mx:
-            probs.append(f"`{f}` is over {mx} characters")
-        if isinstance(n.get(f), str) and NOTICE_LINK.search(n[f]):
-            probs.append(f"`{f}` contains a link, e-mail or web address (not allowed)")
+
+    def text(obj, key, mx, name, needed=True):
+        t = obj.get(key)
+        if t is None and not needed:
+            return
+        if not isinstance(t, str) or not t.strip():
+            probs.append(f"`{name}` is missing, blank or not text")
+        elif len(t) > mx:
+            probs.append(f"`{name}` is {len(t)} characters, over {mx}")
+        elif re.search(r"\[[^\]]*\]|YYYY", t):
+            report.error(where, f"`{name}` still has a blank from the template: people would see it. Fill it in now")
+        elif NOTICE_LINK.search(t):
+            probs.append(f"`{name}` has a link, e-mail or web address (not allowed): {NOTICE_LINK.search(t).group(0)!r}")
+
+    text(n, "id", 64, "id")
+    if isinstance(n.get("id"), str) and "\n" in n["id"]:
+        probs.append("`id` has a new line")
+    for key, mx in (("title", 80), ("titleFR", 80), ("body", 400), ("bodyFR", 400)):
+        text(n, key, mx, key)
+    for key in ("action", "actionFR"):
+        text(n, key, 400, key, needed=False)
+    if (n.get("action") is None) != (n.get("actionFR") is None):
+        probs.append("`action` and `actionFR` go together")
+    counts = []
+    for key in ("details", "detailsFR"):
+        rows = n.get(key)
+        if rows is None:
+            rows = []
+        if not isinstance(rows, list) or not all(isinstance(r, dict) for r in rows):
+            probs.append(f"`{key}` must be a list of {{\"heading\", \"text\"}}")
+            continue
+        counts.append(len(rows))
+        for k, row in enumerate(rows):
+            text(row, "heading", 80, f"{key}[{k}].heading")
+            text(row, "text", 3000, f"{key}[{k}].text")
+    if len(counts) == 2 and counts[0] != counts[1]:
+        probs.append(f"`details` has {counts[0]} parts and `detailsFR` {counts[1]}: they must match")
+    if counts and max(counts) > 12:
+        probs.append("over 12 `details` parts")
     if not is_date(n.get("until")):
         probs.append("`until` is not yyyy-MM-dd")
     elif n["until"] < datetime.date.today().isoformat():
-        report.warn(W, f"`until` {n['until']} is in the past: nobody sees this notice")
+        report.warn(where, f"`until` {n['until']} is in the past: nobody sees this notice")
     for f in ("minAppVersion", "maxAppVersion"):
         v = n.get(f)
         if v is not None and not (isinstance(v, str) and re.fullmatch(r"\d+(\.\d+){0,3}", v.strip())):
-            probs.append(f"`{f}` {v!r} is not a version like 1.5 or 1.5.2")
+            probs.append(f"`{f}` {v!r} is not a version like 1.6 or 1.6.2")
+    b = n.get("button")
+    if b is not None and not isinstance(b, str):
+        probs.append("`button` must be text")
+    elif b is not None and b not in NOTICE_BUTTONS:
+        report.warn(where, f"unknown button {b!r} (the notice shows without it). Known: {', '.join(NOTICE_BUTTONS)}")
+    for extra in sorted(set(n) - NOTICE_KEYS):
+        report.warn(where, f"unknown key {extra!r} (the app ignores it): a typo?")
     for p in probs:
-        report.error(W, p + "; the app shows no notice")
-    report.warn(W, "check wording does not promise Pro features to Free users (the banner shows to everyone). "
-                   f"title: {n.get('title')!r} body: {n.get('body')!r} | FR title: {n.get('titleFR')!r} body: {n.get('bodyFR')!r}")
+        report.error(where, p + "; the app skips this notice")
+    report.info(where, "shown to everyone, Free included: it must not promise a Pro feature. "
+                       f"{n.get('title')!r} | {n.get('titleFR')!r}")
 
 
 CURRENT_CARD_IDS = []
@@ -2724,6 +2784,8 @@ def main(argv=None):
         check_hotel_brands(files["hotelbrands"], data_dir, app, report)
     if "offers" in files:
         check_signup_offers(files["offers"], files, app, report)
+    if "notices" in files:
+        check_notices(files["notices"], report)
 
     for line in report.errors:
         print(line)
