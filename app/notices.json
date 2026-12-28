@@ -1,6 +1,15 @@
 {
   "format": "cardwing-notices",
   "version": 1,
-  "updated": "2026-12-26",
-  "notices": []
+  "updated": "2026-12-28",
+  "notices": [
+    {
+      "id": "2026-12-28-test",
+      "title": "Test",
+      "titleFR": "Test",
+      "body": "This is a test.",
+      "bodyFR": "Ceci est un test.",
+      "until": "2026-12-28"
+    }
+  ]
 }
