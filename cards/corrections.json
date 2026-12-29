@@ -7426,8 +7426,9 @@
           "sourceURL": "https://www.delta.com/us/en/booking-information/companion-certificates",
           "kind": "benefit",
           "priority": 100,
-          "estValueMinor": 50000,
-          "estValueNote": "Cardwing estimate"
+          "valueMinor": 50000,
+          "valueNote": "Est. US$500 value",
+          "startsAfterFirstRenewal": true
         },
         {
           "id": "mqd-headstart",
@@ -7909,8 +7910,9 @@
           "sourceURL": "https://www.delta.com/us/en/booking-information/companion-certificates",
           "kind": "benefit",
           "priority": 100,
-          "estValueMinor": 50000,
-          "estValueNote": "Cardwing estimate"
+          "valueMinor": 50000,
+          "valueNote": "Est. US$500 value",
+          "startsAfterFirstRenewal": true
         },
         {
           "id": "issuer-zone-5-priority-boarding",
@@ -9160,8 +9162,9 @@
           "sourceURL": "https://www.delta.com/us/en/booking-information/companion-certificates",
           "kind": "benefit",
           "priority": 100,
-          "estValueMinor": 50000,
-          "estValueNote": "Cardwing estimate"
+          "valueMinor": 50000,
+          "valueNote": "Est. US$500 value",
+          "startsAfterFirstRenewal": true
         },
         {
           "id": "mqd-headstart",
@@ -9742,8 +9745,9 @@
           "sourceURL": "https://www.delta.com/us/en/booking-information/companion-certificates",
           "kind": "benefit",
           "priority": 100,
-          "estValueMinor": 50000,
-          "estValueNote": "Cardwing estimate"
+          "valueMinor": 50000,
+          "valueNote": "Est. US$500 value",
+          "startsAfterFirstRenewal": true
         },
         {
           "id": "mqd-headstart",
