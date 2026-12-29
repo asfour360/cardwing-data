@@ -85,7 +85,7 @@ ENUMS = {
     "Topic": ["earn", "upgrades", "seats", "bags", "lounge", "stay", "partners", "other"],
     "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages", "aiImport"],
     # Off unless set to true (app 1.6+; 1.5 ignores them).
-    "OptInFeature": ["calendarScan"],
+    "OptInFeature": ["calendarScan", "loungeBusyLevels", "routeSearch"],
     "CreditUnit": ["esim"],
     # SecurityWaitParsers.swift / SecurityWaits.swift (app 1.6+).
     "SecurityWaitParserKind": ["catsaTable", "sfoTable", "mspBlocks", "dtwJSON", "pdxJSON", "bwiTable",
@@ -1688,6 +1688,19 @@ def check_app(data, app, report):
         for k, v in (al.items() if isinstance(al, dict) else []):
             if not airline_code(k) or not link_ok(v, False):
                 section_error("flightStatus", f"flightStatus.airlines.{k}", "airline code -> { url (https), urlFR? }; placeholders {flight} {number} {date} {yyyymmdd} only")
+
+    # 1.6: Live Status and Find by Route ask the owner's own Cloudflare Worker (LiveStatusSettings); 1.5 ignores the section.
+    live = typed("liveStatus", dict)
+    if live is not None:
+        if not isinstance(live.get("enabled"), bool):
+            report.error(f"{W} liveStatus.enabled", "must be true or false; anything else turns Live Status OFF")
+        address = live.get("url")
+        parts = urlsplit(address) if isinstance(address, str) else None
+        if parts is None or parts.scheme != "https" or not re.fullmatch(r"([a-z0-9-]+\.)*(workers\.dev|cardwingapp\.com)", parts.netloc) \
+                or parts.path not in ("", "/") or parts.query or parts.fragment:
+            report.error(f"{W} liveStatus.url", "must be https on workers.dev or cardwingapp.com with no path; the app asks nothing (Live Status and Find by Route OFF)")
+    if (typed("features", dict) or {}).get("routeSearch") is True and not (live or {}).get("enabled"):
+        report.warn(f"{W} features.routeSearch", "Find by Route also needs liveStatus on")
 
     # 1.6: airport delays (the FAA's airport status file). The app turns the feature off for a url that is
     # not https on its built-in FAA hosts, clamps the two times and ignores unknown keys; 1.5 ignores the section.
