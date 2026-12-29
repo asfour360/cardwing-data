@@ -1071,11 +1071,10 @@ def check_cards(data, app, report):
                 report.error(bw, "estValueNote/estValueSourceURL without estValueMinor")
             if b.get("estValueSourceURL") is not None:
                 check_link(b.get("estValueSourceURL"), "cardLink", report, f"{bw}.estValueSourceURL", allow_empty=False)
-            # A credit, or a yearly certificate with a counted value (valueMinor, app 1.6), that starts
-            # after the card's first renewal (Benefit.startsAfterFirstRenewal). App 1.5 counts the
-            # certificate from day one.
-            if b.get("startsAfterFirstRenewal") is True and cap is None and not (b.get("valueMinor") or 0) > 0:
-                report.error(bw, "startsAfterFirstRenewal needs a credit (capMinor) or a counted value (valueMinor)")
+            # A credit that starts after the card's first renewal (Benefit.startsAfterFirstRenewal).
+            # Builds older than the field ignore it and count the credit from day one.
+            if b.get("startsAfterFirstRenewal") is True and cap is None:
+                report.error(bw, "startsAfterFirstRenewal is for credits only (needs capMinor)")
             check_link(b.get("sourceURL"), "cardLink", report, f"{bw}.sourceURL")
             if c.get("market") == "CAN":
                 for f in FR_FIELDS_BENEFIT:
