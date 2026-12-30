@@ -1704,7 +1704,7 @@ def check_app(data, app, report):
             report.error(f"{W} liveStatus.enabled", "must be true or false; anything else turns Live Status OFF")
         address = live.get("url")
         parts = urlsplit(address) if isinstance(address, str) else None
-        if parts is None or parts.scheme != "https" or not re.fullmatch(r"([a-z0-9-]+\.)*cardwingapp\.com|cardwing-flight-test\.ahmed-test95\.workers\.dev", parts.netloc) \
+        if parts is None or parts.scheme != "https" or not re.fullmatch(r"([a-z0-9-]+\.)*cardwingapp\.com|cardwing-live\.ahmed-test95\.workers\.dev", parts.netloc) \
                 or parts.path not in ("", "/") or parts.query or parts.fragment:
             report.error(f"{W} liveStatus.url", "must be https on cardwingapp.com or the Worker in RemoteURLPolicy.liveStatusDomains, with no path; the app asks nothing (Live Status and Find by Route OFF)")
     if (typed("features", dict) or {}).get("routeSearch") is True and not (live or {}).get("enabled"):
