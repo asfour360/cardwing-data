@@ -87,7 +87,7 @@ ENUMS = {
     "Topic": ["earn", "upgrades", "seats", "bags", "lounge", "stay", "partners", "other"],
     "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages", "aiImport"],
     # Off unless set to true (app 1.6+; 1.5 ignores them).
-    "OptInFeature": ["calendarScan", "loungeBusyLevels", "routeSearch"],
+    "OptInFeature": ["calendarScan", "loungeBusyLevels", "routeSearch", "tripShare"],
     "CreditUnit": ["esim"],
     # SecurityWaitParsers.swift / SecurityWaits.swift (app 1.6+).
     "SecurityWaitParserKind": ["catsaTable", "sfoTable", "mspBlocks", "dtwJSON", "pdxJSON", "bwiTable",

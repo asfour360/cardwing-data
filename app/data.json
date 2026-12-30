@@ -6192,7 +6192,8 @@
   },
   "features": {
     "calendarScan": true,
-    "routeSearch": true
+    "routeSearch": true,
+    "tripShare": true
   },
   "liveStatus": {
     "enabled": true,
