@@ -34,6 +34,7 @@ Cardwing downloads this at most once a day (or straight away with Settings › C
 | `removeCards` | Card `id`s to take out of the card list. Anyone who already has the card in their wallet keeps it. |
 | `programs` | Rewards programs, replaced or added by `id`. |
 | `french` | `{ "English text": "French text" }` for new or changed text on Canadian cards. |
+| `loungeAccessSince16` | Cardwing 1.6 and later. `{ "<card id>": [ <lounge grant>, … ] }`: lounge access added to a card, in the same format as a card's `loungeAccess`. Use it for a network 1.5 doesn't know (`Southwest Icon Lounge`): 1.5 drops a whole card whose own `loungeAccess` names one, and ignores this key. |
 
 Rules the app checks: the right format, every card's rewards programs known, no duplicate ids, valid fees. If the result isn't a valid card list the file is ignored.
 
@@ -63,6 +64,9 @@ Right now this file is empty: nothing is changed. Fixes for Cardwing's smaller t
 | `liveLounges16` | The same switch for Cardwing 1.6 and later, read before `liveLounges`. 1.6 ignores a `DragonPass` entry in `liveLounges` (that one is for 1.5, which can't read the new dragonpass.com); to stop 1.6 reading DragonPass, use `{ "DragonPass": false }` here. 1.5 ignores this section. |
 | `flightStatus` | Cardwing 1.6 and later (Pro). `{ "enabled": true, "google": { "url", "urlFR"? }, "airlines": { "<IATA code>": { "url", "urlFR"? } } }`: what a trip flight's "Check flight status" opens in an in-app Safari sheet (the airline's own page when listed, else or also a Google search) and the leave-by alert's action (airline page, else Google). Links may hold `{flight}` (airline code + number, e.g. `AC123`; required in `google`) and `{date}` (`YYYY-MM-DD`). Only the airlines' own sites built into the app and google.com, www.google.com, www.google.ca are accepted. Either part may be missing. `"enabled": false` hides every button. 1.5 ignores this section. |
 | `airportStatus` | Cardwing 1.6 and later. `{ "enabled": true, "url": "https://nasstatus.faa.gov/api/airport-status-information", "cacheSeconds": 300, "source": "FAA" }`: airport delays. When a trip page or an airport's lounges page opens, the phone itself reads the FAA's public airport status file at `url` (a plain GET, nothing about the user is sent) and shows a banner when that airport has an event. `"enabled": false` (or no section) turns it off for everyone: nothing is fetched or shown. `url` must be https on `nasstatus.faa.gov` or `www.fly.faa.gov` (built into the app), with no query. `url` is a plain address (no `?`, `#`, `{}`, `%` or `..`). `cacheSeconds` (60-3600): how long a phone reuses one download; keep it at or under `staleSeconds`. `staleSeconds` (120-7200, optional, default 900): a file older than this is not shown. `source`: the name shown as the source. 1.5 ignores this section. |
+| `biltStatusMatches` | Cardwing 1.6 and later. The whole list of partner statuses a Bilt tier gives: `{ "benefitKey", "minTier", "programID", "level", "startsOn"?, "endsBefore"?, "needsSwitch" }`. `benefitKey` is the `partners.` key of the benefit in `status/benefits.json` (its switch); `level` the exact tier name; `needsSwitch: true` when the person must say a condition is met. One bad row, or an empty list, and the built-in list is used; nobody loses a status they have. To end a match, give it `endsBefore` and leave the row in. Never take a row out (`validate.py` stops it): the program's other rows then decide, so a person loses the status or drops to a lower level at once, or keeps it for good when no other row names the program. |
+| `statusTierColors` | Cardwing 1.6 and later. `{ "<program id>": { "<tier name>": { "light": "RRGGBB", "dark": "RRGGBB" } } }`: a status tier's colour, over the app's own. White words stand on it: a colour under 5.6:1 against white is ignored. |
+| `aeroplanLoungesWorldwideFrom` | Cardwing 1.6 and later. The day (`yyyy-MM-dd`) premium Aeroplan cards open Maple Leaf Lounges worldwide. The cards' own texts and dates are in `cards/corrections.json`: move them too. |
 
 ## `status/benefits.json`
 
@@ -75,6 +79,22 @@ What each status tier gives, shown when someone taps a status on Cardwing's Stat
 | `tiers` | Lowest first: `{ "name", "nameFR"?, "qualify"?, "qualifyFR"?, "benefits": [ … ], "benefitsFR": [ … ], "keys": [ … ] }`. `keys` has one key per benefit, `topic.name`: topic is `earn`, `upgrades`, `seats`, `bags`, `lounge`, `stay`, `partners` or `other` (its row on the Compare screen). A higher tier's benefit with the same key replaces the lower one (e.g. `earn`: 50% replaces 25%); different keys add up. Use the app's tier names (e.g. `Hilton Honors Gold`) so the person's tier is marked. `benefitsFR` must have one line per English line. |
 
 The data here is public lounge and card information (lounge names, locations and hours; card fees, benefits and earn rates) from the networks' and issuers' own sites. No app code, user data or keys are kept in this repository.
+
+## `airports/map.json` (Cardwing 1.6 and later)
+
+The airport maps: prayer and quiet rooms, the rooms' and lounges' pins, and the list of replaced gate files. A file of its own, so builds before 1.6 never download or read it. The app has a copy built in, checks this one at most once a day and uses it when its `updated` is not older. A bad row is skipped alone; a list that is missing, unreadable or under half of the built-in one leaves the built-in list in use. At most 500 KB.
+
+| Key | What it does |
+|---|---|
+| `format`, `version`, `updated` | Always `"cardwing-airport-map"`, `1`, and the date of the last change. |
+| `roomsChecked` | The day the rooms were last checked (the pop-up shows its month). |
+| `rooms` | `{ "airport", "kind", "name", "terminal", "place"?, "side"?, "hours"?, "features"?, "confirmed"?, "url"? }`. `kind`: `multiFaith`, `prayer`, `chapel`, `reflection`, `meditation`, `quiet`, `sensory`. `side`: `after` or `before` security. `confirmed: false`: only a guide lists it. `url` must be on the app's built-in list of airport sites (`airportPageDomains`); a new site needs an app update, and until then the room shows without its page. |
+| `roomPins` | A room on the airport's map: `airport`, `kind` (`prayer`, `quiet`, `sensory`), `name`, `side`? and a place (below). |
+| `loungePins` | A lounge on the airport's map: `airport`, `label` (short name), `listings` (its names in the lounge list, each a text or `{ "name", "terminal" }`) and a place. It shows only while a lounge with one of those names is listed. A lounge renamed with `newName` in `lounges/corrections.json` keeps its pin. |
+| place | `near` (the gate as signed) or `area` (words), and exactly one of: `gates` (one, or several: halfway between them), `spot` (a `places` name in the gate file), `building` (a `terminals` name), or `lat` and `lon` (within 5 km of the airport's gates). |
+| `gateFiles` | `{ "<airport>": <revision> }`: replaces or adds that airport's gates with `airports/gates/<airport>-<revision>.json`. Only listed airports are downloaded, each revision once. |
+
+A gate file has the app's own shape: `{ "airport", "source": "OpenStreetMap", "license": "ODbL", "gates": [ { "ref", "lat", "lon", "concourse"? } ], "terminals"?: [ { "name", "lat", "lon" } ], "places"?: [ … ] }`, at most 100 KB. These files are a derived database of OpenStreetMap data, © OpenStreetMap contributors, under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Start from the app's file (`Resources/GateMaps/<airport>.json`), never remove a published revision, and use a new number for every change. A pin whose gate, spot or building the new file lacks is left off the map.
 
 ## `app/notices.json` (Cardwing 1.6 and later)
 

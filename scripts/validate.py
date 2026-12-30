@@ -16,6 +16,7 @@ bundled data are skipped with a WARN.
 import argparse
 import datetime
 import json
+import math
 import os
 import re
 import subprocess
@@ -33,6 +34,7 @@ FILES = {
     "hotelbrands": "hotels/brands.json",     # app 1.6+: hotel brands (built by scripts/build_hotel_brands.py)
     "offers": "offers/signup-offers.json",   # app 1.6+: sign-up offers for "Next Cards for You"
     "notices": "app/notices.json",           # app 1.6+: the notice box at the top of the Wallet
+    "airportmap": "airports/map.json",       # app 1.6+: airport map rooms, pins and the list of replaced gate files
 }
 FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift `static let format`)
     "cards": "cardwing-card-corrections",      # CardCorrections.swift
@@ -45,13 +47,16 @@ FORMATS = {  # the `format` id each file must have (Sources/CardwingCore/*.swift
     "levels": "cardwing-security-levels",      # SecurityLevels.swift (SecurityLevelTable)
     "offers": "cardwing-signup-offers",        # NextCards.swift (SignupOffers)
     "notices": "cardwing-notices",             # RemoteAppData.swift (NoticeFeed)
+    "airportmap": "cardwing-airport-map",      # GateMaps.swift (AirportMapData)
 }
 MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app": 2_000_000,
              "waits": 200_000, "typical": 200_000,  # SecurityWaitConfig.maxBytes, SecurityTypicalTable.maxBytes
              "levels": 300_000,                    # SecurityLevelTable.maxBytes
              "hotelbrands": 500_000,               # HotelBrands.maxBytes
              "offers": 300_000,                    # SignupOffers.maxBytes
-             "notices": 200_000}                   # RemoteAppData.NoticeFeed.maxBytes
+             "notices": 200_000,                   # RemoteAppData.NoticeFeed.maxBytes
+             "airportmap": 500_000}                # AirportMapData.maxBytes
+MAX_GATE_FILE_BYTES = 100_000  # GateMap.maxReplacementBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
 MAX_INTERVAL_YEARS = 50  # Catalog.maxIntervalYears, Models.swift
 MAX_PASS_COUNT = 100_000_000  # Catalog.maxPassCount, Models.swift
@@ -83,6 +88,7 @@ ENUMS = {
         "American Express", "Priority Pass", "DragonPass", "Plaza Premium", "Escape Lounges",
         "Executive Lounges by Swissport", "Capital One Lounges", "Chase Sapphire Lounge", "Delta Sky Club",
         "Air Canada Maple Leaf Lounge", "United Club", "Admirals Club", "Alaska Lounge", "Qantas Club", "ANA Lounges",
+        "Southwest Icon Lounge",
     ],
     "Topic": ["earn", "upgrades", "seats", "bags", "lounge", "stay", "partners", "other"],
     "Feature": ["loungePair", "amexDirectory", "amexWaitlist", "weather", "issuerPages", "aiImport"],
@@ -96,6 +102,9 @@ ENUMS = {
     "TrustedProgram": ["nexus", "precheck", "clear", "globalEntry"],
     "FlightScope": ["domestic", "transborder", "international"],
 }
+# The lounge networks app 1.5 knows (Models.swift at b10e3a9; never changes). It skips a lounge row that
+# names another one, but loses a whole CARD whose `loungeAccess` does, and the whole `liveLounges` section.
+PROVIDERS_15 = set(ENUMS["LoungeProvider"]) - {"Southwest Icon Lounge"}
 ENUM_SOURCES = {  # where each enum lives: (file, enum declaration name)
     "Category": ("Sources/CardwingCore/Models.swift", "Category"),
     "ResetRule": ("Sources/CardwingCore/Models.swift", "ResetRule"),
@@ -171,7 +180,7 @@ URL_LISTS = {
         "aa.com", "aexp-static.com", "aircanada.com", "alaskaair.com", "americanexpress.com", "ana.co.jp", "capitalone.com",
         "capitalonetravel.com", "chase.com", "delta.com", "dragonpass.com", "escapelounges.com", "heathrow.com",
         "hongkongairport.com", "narita-airport.jp", "plazapremiumlounge.com", "prioritypass.com", "qantas.com",
-        "swissport.com", "thecenturionlounge.com", "united.com",
+        "southwest.com", "swissport.com", "thecenturionlounge.com", "united.com",
     ],
     "loungeHosts": [
         "united.mediaroom.com", "d3gpl2rcbhkqw8.cloudfront.net", "images.contentstack.io", "images.ctfassets.net",
@@ -182,6 +191,20 @@ URL_LISTS = {
     "securityWaitDomains": [
         "catsa-acsta.gc.ca", "flysfo.com", "mspairport.com", "metroairport.com", "flypdx.com", "bwiairport.com",
         "phl.org", "flyreagan.com", "flydulles.com", "clevelandairport.com", "flyjacksonville.com",
+    ],
+    # RemoteURLPolicy.airportPageDomains (app 1.6+): the sites an airport room's `url` may be on.
+    "airportPageDomains": [
+        "abqsunport.com", "admtl.com", "atl.com", "austintexas.gov", "bwiairport.com", "clevelandairport.com",
+        "cltairport.com", "cvgairport.com", "cyqm.ca", "dallas-lovefield.com", "dfwairport.com",
+        "dot.alaska.gov", "fly2houston.com", "flychicago.com", "flycolumbus.com", "flydenver.com",
+        "flydulles.com", "flyjacksonville.com", "flylax.com", "flymco.com", "flypdx.com", "flypittsburgh.com",
+        "flyreagan.com", "flyri.com", "flystl.com", "flytulsa.com", "flyyeg.com", "flyymm.com", "halaltrip.com",
+        "halifaxstanfield.ca", "ind.com", "jfkairport.com", "kansascitymomcollective.com", "kqed.org",
+        "laguardiaairport.com", "lawa.org", "membervalet.com", "metroairport.com", "miami-airport.com",
+        "mitchellairport.com", "mspairport.com", "necc.org", "newyorkfamily.com", "ocair.com", "panynj.gov",
+        "phl.org", "portseattle.org", "san.org", "skyharbor.com", "slcairport.com", "sleepinginairports.net",
+        "stjohnsairport.com", "stlouis-mo.gov", "tampaairport.com", "torontopearson.com", "upgradedpoints.com",
+        "yow.ca", "yqr.ca", "yvr.ca", "ywg.ca", "yxe.ca", "yyc.com",
     ],
     # RemoteURLPolicy.airportStatusHosts (app 1.6+): the only hosts `airportStatus.url` may name (the FAA's).
     "airportStatusHosts": ["nasstatus.faa.gov", "www.fly.faa.gov"],
@@ -446,6 +469,8 @@ class AppRepo:
         self.status_benefits = None
         self.french = None
         self.lounge_airports = None
+        self.lounge_rows = None
+        self.airport_map = None
         self.ok = bool(path) and os.path.isdir(os.path.join(path, "Sources", "CardwingCore"))
         if not self.ok:
             return
@@ -454,7 +479,11 @@ class AppRepo:
         self.french = self._json("Resources/catalog-fr.json")
         lounges = self._json("Resources/lounges.json")
         if isinstance(lounges, dict):
+            self.lounge_rows = [e for e in lounges.get("lounges", []) if isinstance(e, dict)]
             self.lounge_airports = {e.get("airportCode") for e in lounges.get("lounges", []) if isinstance(e, dict)}
+        if os.path.isfile(os.path.join(path, "Resources/GateMaps/map.json")):  # not in an app branch from before it
+            self.airport_map = self._json("Resources/GateMaps/map.json")
+        self._sync_bilt()
         svc = self._text("App/LoungeService.swift") or ""
         m = re.search(r"top75NorthAmericaCodes[^=]*=\s*\[(.*?)\]", svc, re.S)
         if m and self.lounge_airports is not None:
@@ -478,6 +507,17 @@ class AppRepo:
         except ValueError as e:
             self.report.warn("app repo", f"{rel} does not parse ({e}); checks that need it are skipped")
             return None
+
+    def _sync_bilt(self):
+        """BiltStatusMatches.builtIn, when this app branch has it."""
+        t = self._text("Sources/CardwingCore/BiltStatusMatches.swift") or ""
+        m = re.search(r"static let builtIn: \[Rule\] = \[(.*?)\n    \]", t, re.S)
+        rows = re.findall(r'Rule\(benefitKey: "([^"]+)", minTier: \.(\w+), programID: "([^"]+)"', m.group(1)) if m else []
+        rows = {(key, tier.capitalize(), pid) for key, tier, pid in rows}
+        if rows and rows != BILT_BUILTIN:
+            self.report.warn("validate.py", "BILT_BUILTIN differs from BiltStatusMatches.builtIn. Using the app's this run; update the copy")
+            BILT_BUILTIN.clear()
+            BILT_BUILTIN.update(rows)
 
     def _sync_lists(self):
         """Read enums, structs, URL lists and tiers from Swift; use them if they differ from ours."""
@@ -528,6 +568,7 @@ class AppRepo:
                     URL_SETS.clear()
                     URL_SETS.update(theirs)
                     URL_SETS["airportStatusHosts"] = set(URL_LISTS["airportStatusHosts"])
+                    URL_SETS["airportPageDomains"] = set(URL_LISTS["airportPageDomains"])
                     URL_SETS["cardLinkHosts"] = set(URL_LISTS["cardLinkHosts"])
                     URL_SETS["loungeLinkHosts"] = set(URL_LISTS["loungeLinkHosts"])
                 # Read on their own: an app branch from before the link/image split has no such lists
@@ -542,6 +583,10 @@ class AppRepo:
                 if got is not None and set(got[0]) != URL_SETS["airportStatusHosts"]:
                     stale.append("airportStatusHosts")
                     URL_SETS["airportStatusHosts"] = set(got[0])
+                got = swift_string_set(t, "airportPageDomains", set())
+                if got is not None and set(got[0]) != URL_SETS["airportPageDomains"]:
+                    stale.append("airportPageDomains")
+                    URL_SETS["airportPageDomains"] = set(got[0])
             m = re.search(r'hostPathPrefixes[^=]*=\s*\[(.*?)\]', t, re.S)
             if m:
                 pairs = dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', m.group(1)))
@@ -600,6 +645,7 @@ def build_url_sets():
         "loungeHosts": set(L["loungeHosts"]),
         "securityWaitDomains": set(L["securityWaitDomains"]),
         "airportStatusHosts": set(L["airportStatusHosts"]),
+        "airportPageDomains": set(L["airportPageDomains"]),
     }
 
 
@@ -626,6 +672,7 @@ def purpose_lists(purpose):
         "pageLink": (S["brandDomains"] | {"flytrippers.com"}, S["cardLinkHosts"]),
         "securityWait": (S["securityWaitDomains"], set()),
         "airportStatus": (set(), S["airportStatusHosts"]),
+        "airportPage": (S["airportPageDomains"], set()),
     }[purpose]
 
 
@@ -1151,12 +1198,44 @@ def check_cards(data, app, report):
             if g.get("id") in lids:
                 report.error(gw, "duplicate lounge grant id on this card; the whole fix set is dropped")
             lids.add(g.get("id"))
+            if g.get("provider") in ENUMS["LoungeProvider"] and g["provider"] not in PROVIDERS_15:
+                report.error(gw, f"app 1.5 doesn't know the network {g['provider']!r} and would drop this WHOLE CARD. "
+                                 f"Take the grant out of the card and put it in `loungeAccessSince16`: {{ {cid!r}: [ ... ] }} (1.5 ignores that key)")
             check_link(g.get("sourceURL"), "cardLink", report, f"{gw}.sourceURL")
             t = g.get("finderURLTemplate")
             if isinstance(t, str):
                 check_link(t.replace("{IATA}", "XXX"), "cardLink", report, f"{gw}.finderURLTemplate")
 
     check_shared_rotation(cards, app, report)
+
+    # 1.6 `loungeAccessSince16`: card id -> lounge grants added to that card. 1.5 ignores the key.
+    extra = data.get("loungeAccessSince16", {})
+    if not isinstance(extra, dict):
+        report.error(f"{W} loungeAccessSince16", "must be { card id: [ lounge grant, ... ] }; the app ignores it")
+        extra = {}
+    by_id = {c.get("id"): c for c in (app.catalog.get("cards", []) if app.catalog else [])}
+    by_id.update({c.get("id"): c for c in cards if isinstance(c, dict)})
+    for cid, grants in extra.items():
+        where = f"{W} loungeAccessSince16[{cid}]"
+        if not isinstance(grants, list) or not grants:
+            report.error(where, "must be a list of lounge grants; the app ignores it")
+            continue
+        if cid not in by_id and (app.catalog or cards):
+            (report.error if app.catalog else report.warn)(where, "no card has this id: the grant is never used")
+        seen = {g.get("id") for g in (by_id.get(cid, {}).get("loungeAccess") or []) if isinstance(g, dict)}
+        for i, g in enumerate(grants):
+            for prob in check_struct(g, "LoungeAccessGrant", f"[{i}]"):
+                report.error(where, prob + "; the app skips this grant")
+            if not isinstance(g, dict):
+                continue
+            if blank(g.get("id")) or g.get("id") in seen:
+                report.error(where, f"[{i}]: id {g.get('id')!r} is blank or already on this card; the app skips this grant")
+            seen.add(g.get("id"))
+            if g.get("startsOn") is not None and not is_date(g["startsOn"]):
+                report.error(where, f"[{i}]: startsOn {g['startsOn']!r} is not a yyyy-MM-dd date")
+            check_link(g.get("sourceURL"), "cardLink", report, f"{where}[{i}].sourceURL")
+            if isinstance(g.get("finderURLTemplate"), str):
+                check_link(g["finderURLTemplate"].replace("{IATA}", "XXX"), "cardLink", report, f"{where}[{i}].finderURLTemplate")
 
     if not app.catalog:
         report.warn(W, "app repo not found: card programIDs / status programs not checked against the bundled program list")
@@ -1476,6 +1555,20 @@ def check_status(data, app, report):
 # app/data.json
 # ---------------------------------------------------------------------------------------------
 
+# BiltStatusMatches.builtIn (benefitKey, minTier, programID): the matches people may already have.
+BILT_BUILTIN = {("partners.flyingblue", "Platinum", "flying-blue"), ("partners.car", "Silver", "hertz"),
+                ("partners.car", "Platinum", "hertz"), ("partners.car", "Platinum", "sixt")}
+BILT_PUBLISHED = set()  # the same for the rows of the published app/data.json (filled in main)
+BILT_KEYS = set()  # the `keys` of programs.bilt in status/benefits.json (filled in main)
+
+
+def white_contrast(hex6):
+    """WCAG contrast against white (TripTints.contrast)."""
+    parts = [int(hex6[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    lin = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in parts]
+    return 1.05 / (0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2] + 0.05)
+
+
 def check_app(data, app, report):
     W = FILES["app"]
 
@@ -1598,6 +1691,67 @@ def check_app(data, app, report):
     for k, v in (typed("statusMatchPrograms", dict) or {}).items():
         if blank(k) or not isinstance(v, bool):
             section_error("statusMatchPrograms", f"statusMatchPrograms.{k}", "blank id or not true/false")
+
+    # 1.6: the Bilt partner statuses. Any bad row: the app uses its built-in list (nobody loses a status).
+    if "biltStatusMatches" in data:
+        rules = typed("biltStatusMatches", list)
+        if not rules or len(rules) > 60:
+            section_error("biltStatusMatches", "biltStatusMatches", "needs 1-60 matches (leave the key out for the built-in list; end a match with endsBefore)")
+        known = {p.get("id") for p in app.catalog.get("programs", [])} if app.catalog else set(STATUS_TIERS_IN_USE)
+        seen = set()
+        for i, r in enumerate(rules or []):
+            where = f"biltStatusMatches[{i}]"
+            if not isinstance(r, dict) or not isinstance(r.get("benefitKey"), str) or not re.fullmatch(r"partners\..+", r["benefitKey"]) \
+                    or r.get("minTier") not in ("Blue", "Silver", "Gold", "Platinum") or blank(r.get("programID")) or blank(r.get("level")) \
+                    or not isinstance(r.get("needsSwitch"), bool):
+                section_error("biltStatusMatches", where, "needs benefitKey (partners.…), minTier (Blue, Silver, Gold, Platinum), programID, level and needsSwitch (true/false)")
+                continue
+            for f in ("startsOn", "endsBefore"):
+                if r.get(f) is not None and not is_date(r[f]):
+                    section_error("biltStatusMatches", where, f"{f} {r[f]!r} is not a yyyy-MM-dd date")
+            if is_date(r.get("startsOn")) and is_date(r.get("endsBefore")) and r["endsBefore"] <= r["startsOn"]:
+                report.error(f"{W} {where}", f"endsBefore {r['endsBefore']} is not after startsOn {r['startsOn']}: the match never counts")
+            if BILT_KEYS and r["benefitKey"] not in BILT_KEYS:
+                report.error(f"{W} {where}", f"benefitKey {r['benefitKey']!r} is not a benefit of bilt in status/benefits.json: there would be no switch for it")
+            if r["programID"] not in known:
+                report.error(f"{W} {where}", f"programID {r['programID']!r} is not a program in the app; the match does nothing")
+            elif r["level"] not in (STATUS_TIERS_IN_USE.get(r["programID"]) or [r["level"]]):
+                report.error(f"{W} {where}", f"level {r['level']!r} is not one of {STATUS_TIERS_IN_USE[r['programID']]}; the match does nothing")
+            key = (r["benefitKey"], r["minTier"], r["programID"])
+            if key in seen:
+                report.error(f"{W} {where}", "same benefitKey, minTier and programID as an earlier match")
+            seen.add(key)
+    else:
+        seen = set(BILT_BUILTIN)  # no key: the app's built-in list
+    for key, tier, pid in sorted((BILT_BUILTIN | BILT_PUBLISHED) - seen):
+        report.error(f"{W} biltStatusMatches", f"the match {key} / {tier} / {pid} was taken out: people who have the status could lose it, "
+                                               "drop a level or keep it for good. Leave the row in and end it with endsBefore")
+
+    # 1.6: status tier colours, over the app's own. White words stand on them.
+    colors = typed("statusTierColors", dict) or {}
+    if len(colors) > 100:
+        section_error("statusTierColors", "statusTierColors", "more than 100 programs")
+    for pid, tiers in colors.items():
+        if not isinstance(tiers, dict) or not tiers or len(tiers) > 20:
+            entry_error(f"statusTierColors.{pid}", "needs 1-20 tiers: { tier name: { light, dark } }")
+            continue
+        names = STATUS_TIERS_IN_USE.get(pid)
+        if names is None:
+            report.error(f"{W} statusTierColors.{pid}", "the app has no tier list for this program id (add it to statusTiers)")
+        for tier, c in tiers.items():
+            where = f"statusTierColors.{pid}.{tier}"
+            if names is not None and tier.lower() not in [n.lower() for n in names]:
+                report.error(f"{W} {where}", f"is not one of {names}; the colour is never used")
+            if not isinstance(c, dict) or any(not re.fullmatch(r"[0-9A-Fa-f]{6}", str(c.get(k))) for k in ("light", "dark")):
+                entry_error(where, "needs light and dark, 6 hex digits each (no #)")
+                continue
+            for k in ("light", "dark"):
+                if white_contrast(c[k]) < 5.6:
+                    entry_error(f"{where}.{k}", f"{c[k]} is too light for white words ({white_contrast(c[k]):.1f}:1, at least 5.6:1)")
+
+    # 1.6: the day premium Aeroplan cards open Maple Leaf Lounges worldwide.
+    if "aeroplanLoungesWorldwideFrom" in data and not is_date(data["aeroplanLoungesWorldwideFrom"]):
+        report.error(f"{W} aeroplanLoungesWorldwideFrom", f"{data['aeroplanLoungesWorldwideFrom']!r} is not a yyyy-MM-dd date; the app uses its built-in one")
 
     tt = typed("tripTints", dict) or {}
     if len(tt) > 300:
@@ -1798,6 +1952,8 @@ def check_app(data, app, report):
         for k, v in (typed(sec, dict) or {}).items():
             if k not in ENUMS["LoungeProvider"] or not isinstance(v, bool):
                 section_error(sec, f"{sec}.{k}", "unknown lounge network or not true/false")
+            elif sec == "liveLounges" and k not in PROVIDERS_15:
+                section_error(sec, f"{sec}.{k}", "app 1.5 doesn't know this network; use liveLounges16")
     feats = typed("features", dict) or {}
     for k, v in feats.items():
         if k in ENUMS["OptInFeature"]:
@@ -2524,6 +2680,244 @@ def check_hotel_brands(data, data_dir, app, report):
 
 
 # ---------------------------------------------------------------------------------------------
+# Airport maps (airports/map.json and airports/gates/<CODE>-<revision>.json; app 1.6+; GateMaps.swift)
+# ---------------------------------------------------------------------------------------------
+
+ROOM_KINDS = {"multiFaith", "prayer", "chapel", "reflection", "meditation", "quiet", "sensory"}  # AirportRoom.Kind
+ROOM_KEYS = {"airport", "kind", "name", "terminal", "place", "side", "hours", "features", "confirmed", "url"}
+PLACE_KEYS = {"airport", "near", "area", "spot", "building", "gates", "lat", "lon"}
+PIN_NEAR_METERS = 5_000  # GateMap.point(own:…)
+
+
+def number(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def valid_place(lat, lon):
+    """GateMap.validPlace."""
+    return number(lat) and number(lon) and -90 <= lat <= 90 and -180 <= lon <= 180 and not (lat == 0 and lon == 0)
+
+
+def meters(a, b):
+    north = (a[0] - b[0]) * 111_320
+    east = (a[1] - b[1]) * 111_320 * math.cos(math.radians(a[0]))
+    return math.hypot(north, east)
+
+
+def check_gate_file(path, code, bundled, report, where):
+    """One replaced gate file: what GateMap.replacement refuses, and rows its decoder would drop. The map, or None."""
+    refuse = "; the app keeps its own gates"
+    try:
+        with open(path, "rb") as f:
+            raw = f.read()
+        g = load_json_text(raw.decode("utf-8"), where, report)
+    except OSError:
+        report.error(where, "is listed in gateFiles but there is no such file" + refuse)
+        return None
+    except ValueError as e:
+        report.error(where, f"not valid JSON: {e}" + refuse)
+        return None
+    if len(raw) > MAX_GATE_FILE_BYTES:
+        report.error(where, f"is {len(raw):,} bytes, over the app's {MAX_GATE_FILE_BYTES:,} limit" + refuse)
+    if not isinstance(g, dict) or g.get("airport") != code:
+        report.error(where, f"`airport` must be {code!r}" + refuse)
+        return None
+    if g.get("source") != "OpenStreetMap" or g.get("license") != "ODbL":
+        report.error(where, "`source` must be \"OpenStreetMap\" and `license` \"ODbL\": the map's credit says so" + refuse)
+    points, refs = [], set()
+    for sec, name in (("gates", "ref"), ("terminals", "name"), ("places", "name")):
+        rows = g.get(sec, [])
+        if not isinstance(rows, list):
+            report.error(f"{where} {sec}", "must be a list" + refuse)
+            return None
+        for i, r in enumerate(rows):
+            if not isinstance(r, dict) or blank(r.get(name)) or not number(r.get("lat")) or not number(r.get("lon")):
+                report.error(f"{where} {sec}[{i}]", f"needs {name}, lat and lon" + refuse)
+                return None
+            if not valid_place(r["lat"], r["lon"]):
+                report.error(f"{where} {sec}[{i}]", f"{r['lat']}, {r['lon']} is not a place on Earth; the app drops it")
+                continue
+            points.append((r["lat"], r["lon"]))
+            if sec == "gates":
+                key = re.sub(r"[^A-Z0-9]", "", r["ref"].upper())
+                if key in refs or len(r["ref"]) > 8:
+                    report.error(f"{where} gates[{i}]", f"gate {r['ref']!r} is there twice or longer than 8 characters")
+                refs.add(key)
+    if not refs:
+        report.error(where, "has no gates" + refuse)
+        return None
+    if any(meters(points[0], p) > 15_000 for p in points):
+        report.error(where, "has places more than 15 km apart: check the coordinates")
+    if bundled and len(g["gates"]) * 2 < len(bundled.get("gates", [])):
+        report.error(where, f"has {len(g['gates'])} gates, under half of the app's {len(bundled['gates'])}" + refuse)
+    return g
+
+
+def check_airport_map(data, data_dir, files, app, report):
+    W = FILES["airportmap"]
+    code_re = re.compile(r"[A-Z]{3}")
+    if not is_date(data.get("roomsChecked")):
+        report.error(W, "`roomsChecked` must be the yyyy-MM-dd day the rooms were last checked (the pop-up shows its month)")
+    for extra in sorted(set(data) - {"format", "version", "updated", "note", "roomsChecked", "gateFiles", "rooms", "roomPins", "loungePins"}):
+        report.warn(W, f"unknown key {extra!r} (the app ignores it): a typo?")
+
+    own = app.airport_map or {}
+    if is_date(data.get("updated")) and is_date(own.get("updated")) and data["updated"] < own["updated"]:
+        report.error(W, f"`updated` {data['updated']} is older than the app's built-in file ({own['updated']}): the app ignores this whole file")
+
+    bundled = {}
+
+    def app_gates(code):
+        if code not in bundled:
+            path = os.path.join(app.path or "", "Resources", "GateMaps", f"{code}.json")
+            bundled[code] = None
+            if app.ok and os.path.isfile(path):
+                with open(path, encoding="utf-8") as f:
+                    bundled[code] = json.load(f)
+        return bundled[code]
+
+    # The replaced gate files: only the airports listed here are downloaded.
+    gate_files, replaced = data.get("gateFiles", {}), {}
+    if not isinstance(gate_files, dict):
+        report.error(W, "`gateFiles` must be { airport: revision }; the app uses its own gates")
+        gate_files = {}
+    for code, rev in gate_files.items():
+        if not code_re.fullmatch(code) or not isinstance(rev, int) or isinstance(rev, bool) or not 1 <= rev <= 9_999:
+            report.error(f"{W} gateFiles.{code}", "needs a 3-letter upper-case airport and a revision from 1 to 9999; the app drops this entry")
+            continue
+        rel = f"airports/gates/{code}-{rev}.json"
+        g = check_gate_file(os.path.join(data_dir, rel), code, app_gates(code), report, rel)
+        if g:
+            replaced[code] = g
+    base = files.get("base_airportmap") or {}
+    for code, rev in (base.get("gateFiles") or {}).items():
+        if isinstance(rev, int) and isinstance(gate_files.get(code), int) and gate_files[code] < rev:
+            report.error(f"{W} gateFiles.{code}", f"revision {gate_files[code]} is lower than the published {rev}: always use a new number")
+
+    def rows(sec):
+        v = data.get(sec)
+        if not isinstance(v, list) or not v or len(v) > 3_000:
+            report.error(W, f"`{sec}` must be a list of 1-3,000 rows; the app uses its built-in list")
+            return []
+        for old, what in ((own.get(sec), "app's built-in"), (base.get(sec), "published")):
+            if isinstance(old, list) and len(v) * 2 < len(old):
+                report.error(W, f"`{sec}` has {len(v)} rows, under half of the {what} {len(old)}: the app uses its built-in list instead")
+        out, seen = [], set()
+        for i, r in enumerate(v):
+            where = f"{W} {sec}[{i}] ({r.get('airport')} {r.get('name') or r.get('label')})" if isinstance(r, dict) else f"{W} {sec}[{i}]"
+            if not isinstance(r, dict) or not isinstance(r.get("airport"), str) or not code_re.fullmatch(r["airport"]):
+                report.error(where, "needs a 3-letter upper-case airport; the app drops this row")
+                continue
+            key = json.dumps({k: x for k, x in r.items() if k not in ("url", "hours", "features", "confirmed", "side")}, sort_keys=True)
+            if key in seen:
+                report.error(where, "is there twice")
+            seen.add(key)
+            out.append((where, r))
+        return out
+
+    def texts(where, r, fields):
+        for f in fields:
+            if r.get(f) is not None and (blank(r[f]) or len(r[f]) > 120):
+                report.error(where, f"{f} must be 1-120 characters; the app drops this row")
+
+    rooms_at = set()
+    for where, r in rows("rooms"):
+        rooms_at.add(r["airport"])
+        if blank(r.get("name")) or blank(r.get("terminal")):
+            report.error(where, "needs a name and a terminal; the app drops this row")
+        if r.get("kind") not in ROOM_KINDS:
+            report.error(where, f"kind {r.get('kind')!r} is not one of {', '.join(sorted(ROOM_KINDS))} (the app shows it as quiet)")
+        if r.get("side") not in (None, "after", "before"):
+            report.error(where, f"side {r['side']!r} must be \"after\" or \"before\" security")
+        if not isinstance(r.get("confirmed", True), bool) or not isinstance(r.get("features", []), list) \
+                or any(not isinstance(x, str) for x in r.get("features", [])) or any(not isinstance(r.get(f, ""), str) for f in ("place", "hours")):
+            report.error(where, "confirmed must be true/false, features a list of texts, place and hours texts; the app drops this row")
+        if r.get("url") is not None:
+            why = url_problem(r["url"], "airportPage")
+            if why:
+                report.error(where, f"url {r['url']!r}: {why}; the app shows the room without its page")
+        for extra in sorted(set(r) - ROOM_KEYS):
+            report.warn(where, f"unknown key {extra!r} (the app ignores it): a typo?")
+
+    unchecked = set()
+
+    def place(where, r):
+        """The one place a pin gives, as the app reads it."""
+        texts(where, r, ("near", "area"))
+        if (r.get("near") is None) == (r.get("area") is None):
+            report.error(where, "needs `near` (a gate as signed) or `area` (words), not both")
+        gates = r.get("gates", [])
+        if not isinstance(gates, list) or len(gates) > 20 or any(blank(g) for g in gates) or any(r.get(f) is not None and blank(r[f]) for f in ("spot", "building")):
+            report.error(where, "gates must be a list of up to 20 gate names, spot and building names; the app drops this row")
+            return
+        own = "lat" in r or "lon" in r
+        if own + ("spot" in r) + ("building" in r) + bool(gates) != 1:
+            report.error(where, "needs exactly one place: lat and lon, or spot, or building, or gates")
+            return
+        if own and not valid_place(r.get("lat"), r.get("lon")):
+            report.error(where, f"lat {r.get('lat')!r}, lon {r.get('lon')!r} is not a place on Earth; the app drops this row")
+            return
+        g = replaced.get(r["airport"]) or app_gates(r["airport"])
+        if g is None:
+            if app.ok:
+                report.error(where, "the app has no gate file for this airport and gateFiles lists none: the pin is never shown")
+            else:
+                unchecked.add(r["airport"])
+            return
+        off = "; the pin is left off"
+        if own:
+            if not any(meters((x["lat"], x["lon"]), (r["lat"], r["lon"])) <= PIN_NEAR_METERS for x in g.get("gates", []) + g.get("terminals", [])):
+                report.error(where, "is more than 5 km from every gate and terminal of this airport" + off)
+        elif "spot" in r and r["spot"] not in {x["name"] for x in g.get("places", [])}:
+            report.error(where, f"spot {r['spot']!r} is not in the airport's gate file" + off)
+        elif "building" in r and r["building"] not in {x["name"] for x in g.get("terminals", [])}:
+            report.error(where, f"building {r['building']!r} is not in the airport's gate file" + off)
+        else:
+            missing = [x for x in gates if x not in {y["ref"] for y in g.get("gates", [])}]
+            if missing:
+                report.error(where, f"gate(s) {', '.join(missing)} not in the airport's gate file" + off)
+
+    for where, r in rows("roomPins"):
+        if r.get("kind") not in ("prayer", "quiet", "sensory") or blank(r.get("name")):
+            report.error(where, "needs a name and kind prayer, quiet or sensory; the app drops this row")
+        texts(where, r, ("name",))
+        if r.get("side") not in (None, "after", "before"):
+            report.error(where, f"side {r['side']!r} must be \"after\" or \"before\" security")
+        if r["airport"] not in rooms_at:
+            report.warn(where, "no room at this airport in `rooms`")
+        place(where, r)
+        for extra in sorted(set(r) - PLACE_KEYS - {"kind", "name", "side"}):
+            report.warn(where, f"unknown key {extra!r} (the app ignores it): a typo?")
+
+    # The lounges a pin can name: the app's list and every name the lounge fixes give.
+    names = None
+    if app.lounge_rows is not None:
+        fixes = files.get("lounges") or {}
+        names = {(e.get("airportCode"), e.get("name")) for e in app.lounge_rows}
+        for sec in (fixes.get("add") or [], fixes.get("addSince16") or [], *(fixes.get("replaceAirports") or {}).values()):
+            names |= {(e.get("airportCode"), e.get("name")) for e in sec if isinstance(e, dict)}
+        names |= {(c.get("airport"), c.get("newName")) for c in fixes.get("change") or [] if isinstance(c, dict)}
+        names |= {(a, re.sub(r" (— Temporarily Closed|\(Temporarily Closed\))", "", n)) for a, n in names if isinstance(n, str)}
+    for where, r in rows("loungePins"):
+        texts(where, r, ("label",))
+        if blank(r.get("label")):
+            report.error(where, "needs a label; the app drops this row")
+        lst = r.get("listings")
+        if not isinstance(lst, list) or not lst or any(blank(x.get("name") if isinstance(x, dict) else x) for x in lst):
+            report.error(where, "needs `listings`: the lounge's names in the lounge list; the app drops this row")
+            lst = []
+        for x in lst:
+            name = x.get("name") if isinstance(x, dict) else x
+            if names is not None and (r["airport"], name) not in names:
+                report.warn(where, f"no lounge at this airport is called {name!r}: the pin shows only once one is")
+        place(where, r)
+        for extra in sorted(set(r) - PLACE_KEYS - {"label", "listings"}):
+            report.warn(where, f"unknown key {extra!r} (the app ignores it): a typo?")
+    if unchecked:
+        report.warn(W, "app repo not found: gates, spots and buildings of the pins not checked against the app's gate files")
+
+
+# ---------------------------------------------------------------------------------------------
 # Sign-up offers (offers/signup-offers.json; app 1.6+; NextCards.swift)
 # ---------------------------------------------------------------------------------------------
 
@@ -2782,6 +3176,12 @@ def main(argv=None):
         for k, v in st.items():
             if isinstance(v, list) and v and all(isinstance(x, str) for x in v):
                 STATUS_TIERS_IN_USE[k] = v
+    bilt = ((files.get("status", {}).get("programs") or {}).get("bilt") or {}).get("tiers") or []
+    old = (files.get("base_app") or {}).get("biltStatusMatches")
+    BILT_PUBLISHED.clear()
+    BILT_PUBLISHED.update(tuple(str(r.get(f)) for f in ("benefitKey", "minTier", "programID")) for r in (old if isinstance(old, list) else []) if isinstance(r, dict))
+    BILT_KEYS.clear()
+    BILT_KEYS.update(k for tier in bilt if isinstance(tier, dict) for k in tier.get("keys") or [])
     CURRENT_CARD_IDS[:] = [c for c in (files.get("cards", {}).get("cards") or []) if isinstance(c, dict)]
 
     if "cards" in files:
@@ -2791,6 +3191,8 @@ def main(argv=None):
         country_scope_check(files["cards"], report)
     if "lounges" in files:
         check_lounges(files["lounges"], app, report)
+    if "airportmap" in files:
+        check_airport_map(files["airportmap"], data_dir, files, app, report)
     if "status" in files:
         check_status(files["status"], app, report)
     if "app" in files:
