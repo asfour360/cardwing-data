@@ -53,6 +53,8 @@ MAX_BYTES = {"cards": 5_000_000, "lounges": 2_000_000, "status": 2_000_000, "app
              "offers": 300_000,                    # SignupOffers.maxBytes
              "notices": 200_000}                   # RemoteAppData.NoticeFeed.maxBytes
 MAX_AMOUNT_MINOR = 10_000_000_000  # Catalog.maxAmountMinor, Models.swift
+MAX_INTERVAL_YEARS = 50  # Catalog.maxIntervalYears, Models.swift
+MAX_PASS_COUNT = 100_000_000  # Catalog.maxPassCount, Models.swift
 
 # ---------------------------------------------------------------------------------------------
 # Built-in copies of the app's lists. Used when the app repo is not there (e.g. GitHub Actions).
@@ -1039,6 +1041,12 @@ def check_cards(data, app, report):
                 v = b.get(f)
                 if isinstance(v, int) and not (0 <= v <= MAX_AMOUNT_MINOR):
                     report.error(bw, f"{f} {v} out of range; the whole fix set is dropped")
+            years = b.get("intervalYears")
+            if isinstance(years, int) and not (0 <= years <= MAX_INTERVAL_YEARS):
+                report.error(bw, f"intervalYears {years} is not 0-{MAX_INTERVAL_YEARS}: a huge one can crash builds without the limit at every launch; 1.6 drops the whole fix set")
+            passes = b.get("passCount")
+            if isinstance(passes, int) and not (0 <= passes <= MAX_PASS_COUNT):
+                report.error(bw, f"passCount {passes} is not 0-{MAX_PASS_COUNT}; the whole fix set is dropped")
             mo = b.get("monthOverrides")
             if isinstance(mo, dict):
                 for k, v in mo.items():
@@ -1696,9 +1704,9 @@ def check_app(data, app, report):
             report.error(f"{W} liveStatus.enabled", "must be true or false; anything else turns Live Status OFF")
         address = live.get("url")
         parts = urlsplit(address) if isinstance(address, str) else None
-        if parts is None or parts.scheme != "https" or not re.fullmatch(r"([a-z0-9-]+\.)*(workers\.dev|cardwingapp\.com)", parts.netloc) \
+        if parts is None or parts.scheme != "https" or not re.fullmatch(r"([a-z0-9-]+\.)*cardwingapp\.com|cardwing-flight-test\.ahmed-test95\.workers\.dev", parts.netloc) \
                 or parts.path not in ("", "/") or parts.query or parts.fragment:
-            report.error(f"{W} liveStatus.url", "must be https on workers.dev or cardwingapp.com with no path; the app asks nothing (Live Status and Find by Route OFF)")
+            report.error(f"{W} liveStatus.url", "must be https on cardwingapp.com or the Worker in RemoteURLPolicy.liveStatusDomains, with no path; the app asks nothing (Live Status and Find by Route OFF)")
     if (typed("features", dict) or {}).get("routeSearch") is True and not (live or {}).get("enabled"):
         report.warn(f"{W} features.routeSearch", "Find by Route also needs liveStatus on")
 
