@@ -1,7 +1,7 @@
 {
   "format": "cardwing-signup-offers",
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-30",
   "enabled": true,
   "maxAgeDays": 45,
   "offers": [
@@ -3065,13 +3065,12 @@
       },
       "url": "https://www.cibc.com/en/business/credit-cards/costco-mastercard-business.html",
       "sourceURL": "https://www.cibc.com/en/business/credit-cards/costco-mastercard-business.html",
-      "checkedOn": "2026-12-12",
-      "endsBefore": "2026-12-21",
+      "checkedOn": "2026-12-30",
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "CIBC counts 120 days, not 3 months. It adds a $30 statement credit for a first purchase and eStatements within 90 days.",
-          "fr": "CIBC compte 120 jours, et non 3 mois. S'ajoute un crédit de 30 $ pour un premier achat et l'inscription aux relevés électroniques dans les 90 jours."
+          "en": "CIBC counts 120 days, not 3 months.",
+          "fr": "CIBC compte 120 jours, et non 3 mois."
         }
       ]
     },
