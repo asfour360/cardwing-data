@@ -4209,6 +4209,11 @@
       "airport": "PHL",
       "note": "PHL Getting Around PHL (checked 2026-11-30): \"All terminals are connected past the security checkpoints.\" Exceptions on the page: arriving international passengers and separately booked connections with checked bags are screened again; that does not change which lounges a departing passenger can reach.",
       "url": "https://www.phl.org/newsroom/phl-transfer"
+    },
+    {
+      "airport": "AMS",
+      "note": "Schiphol (checked 2026-12-31): one terminal. Departures 1, 2 and 3 are its check-in halls, not separate terminals, so a flight's T1, T2 or T3 doesn't limit its lounges. Passport control separates Schengen from other flights; each lounge's own location says which it serves.",
+      "url": "https://www.schiphol.nl/en/services/schiphol-lounges/"
     }
   ],
   "airportAreas": {
