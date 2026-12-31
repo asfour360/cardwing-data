@@ -190,13 +190,13 @@
     },
     "united": {
       "sourceName": "United Airlines MileagePlus",
-      "sourceURL": "https://www.united.com/en/us/fly/mileageplus/premier/qualify.html",
-      "checked": "2026-11-05",
+      "sourceURL": "https://www.united.com/en/us/fly/mileageplus/whats-new.html",
+      "checked": "2026-12-31",
       "tiers": [
         {
           "name": "Premier Silver",
-          "qualify": "For 2026 status: 15 PQF + 5,000 PQP, or 6,000 PQP; at least four United/United Express flights.",
-          "qualifyFR": "Pour le statut 2026 : 15 vols admissibles et 5 000 PQP, ou 6 000 PQP; au moins quatre vols United/United Express.",
+          "qualify": "In 2027: 6,000 PQP; at least four United/United Express flights.",
+          "qualifyFR": "En 2027 : 6 000 PQP; au moins quatre vols United/United Express.",
           "benefits": [
             "Bonus award miles on United flights",
             "Complimentary upgrades on the day of departure",
@@ -221,8 +221,8 @@
         },
         {
           "name": "Premier Gold",
-          "qualify": "For 2026 status: 30 PQF + 10,000 PQP, or 12,000 PQP; at least four United/United Express flights.",
-          "qualifyFR": "Pour le statut 2026 : 30 vols admissibles et 10 000 PQP, ou 12 000 PQP; au moins quatre vols United/United Express.",
+          "qualify": "In 2027: 12,000 PQP; at least four United/United Express flights.",
+          "qualifyFR": "En 2027 : 12 000 PQP; au moins quatre vols United/United Express.",
           "benefits": [
             "More bonus award miles on United flights",
             "Complimentary upgrades from 48 hours before departure",
@@ -250,8 +250,8 @@
         },
         {
           "name": "Premier Platinum",
-          "qualify": "For 2026 status: 45 PQF + 15,000 PQP, or 18,000 PQP; at least four United/United Express flights.",
-          "qualifyFR": "Pour le statut 2026 : 45 vols admissibles et 15 000 PQP, ou 18 000 PQP; au moins quatre vols United/United Express.",
+          "qualify": "In 2027: 18,000 PQP; at least four United/United Express flights.",
+          "qualifyFR": "En 2027 : 18 000 PQP; au moins quatre vols United/United Express.",
           "benefits": [
             "Complimentary upgrades from 72 hours before departure",
             "40 PlusPoints for upgrades",
@@ -276,8 +276,8 @@
         },
         {
           "name": "Premier 1K",
-          "qualify": "For 2026 status: 60 PQF + 22,000 PQP, or 28,000 PQP; at least four United/United Express flights.",
-          "qualifyFR": "Pour le statut 2026 : 60 vols admissibles et 22 000 PQP, ou 28 000 PQP; au moins quatre vols United/United Express.",
+          "qualify": "In 2027: 32,000 PQP; at least four United/United Express flights.",
+          "qualifyFR": "En 2027 : 32 000 PQP; au moins quatre vols United/United Express.",
           "benefits": [
             "Complimentary upgrades from 96 hours before departure",
             "320 PlusPoints a year for upgrades",
@@ -333,8 +333,8 @@
           ]
         }
       ],
-      "note": "Qualification shown is for the 2026 year (status for 2027).",
-      "noteFR": "Les exigences indiquées sont celles de 2026 (statut pour 2027)."
+      "note": "Qualification shown is for the 2027 year (status for 2028).",
+      "noteFR": "Les exigences indiquées sont celles de 2027 (statut pour 2028)."
     },
     "american": {
       "sourceName": "American Airlines AAdvantage",
