@@ -3,7 +3,7 @@
   "version": 1,
   "updated": "2026-12-31",
   "catalogVersion": "1.8.18",
-  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged. December 2, 2026: the five Southwest Rapid Rewards cards (Plus, Premier, Priority, Premier Business, Performance Business), whole cards from card list 1.8.18: tier qualifying point (TQP) text written for now and 2027 (2026 rates per $5,000 through December 31, 2026; from January 1, 2027 1 TQP per $1 with no cap on every Rapid Rewards card, the one-time 10,000 TQP boost at 130,000 TQPs in 2027, and the 2026 10,000 Companion Pass qualifying-point boost), no A-List tier name; status-progress label renamed 'Rapid Rewards TQP progress' and its source set to southwest.com/rapid-rewards/2027/credit-cards/; Plus gets a TQP perk row (no status entry, so the Status page is unchanged); the inflight-purchases item (issuer-southwest-inflight-purchases) on Premier, Priority, Premier Business and Performance Business changes kind from credit to benefit (it has no capMinor, so the app already showed it as a perk: no visible change; fixes a validator error). Every other field of these cards is unchanged. Sources: southwest.com/rapid-rewards/tiers/, southwest.com/rapid-rewards/2027/credit-cards/, southwest.com/rapid-rewards/2027/companion-pass-changes/, southwest.com/rapid-rewards/2027/faq/ and the five Chase card pages. December 2, 2026 (later): Southwest Rapid Rewards Plus gets the three cardmember perks Chase lists (first checked bag free, Group 5 boarding, complimentary Standard seat within 48 hours), built like the same perks on the Premier card (kind benefit, priority 100, no dollar value), and its 2X gas and grocery earning rule is labelled \"2X gas and grocery\" (it said \"1X Rapid Rewards\"; the rate, 2X on the first $5,000 a year, was already right). Source: creditcards.chase.com/travel-credit-cards/southwest/plus. Every other field of this card is unchanged. December 4, 2026 (later): Citi AAdvantage Executive's four travel protections now lead with the limits in Citi's current Guide to Protection Benefits (trip cancellation/interruption $5,000 per trip, trip delay $500 per traveler, lost baggage $3,000 per traveler, Worldwide Car Rental Insurance $75,000), and the guide's Extended Warranty ($10,000 per item) and Damage & Theft Purchase Protection ($10,000 per incident, $50,000 a year) are added, each linked to that guide. Source: https://www.cardbenefits.citi.com/-/media/CPP/Files/LegalDocs/SOAPI/PID93_AAEXEC_CRE119_GTPB_1026_TAGGED.PDF. Every other field of this card is unchanged. December 4, 2026: rental car insurance (rentalCoverage: primary or secondary, where, countries the terms leave out, and the issuer's guide or certificate) added to the 36 corrected cards that have it, matching the card list, so a fix does not wipe the new field; builds before 1.6 ignore it. Every other field of these cards is unchanged. December 4, 2026 (later): rental cover that the issuer's guide makes secondary in the U.S. and primary outside it is marked primaryOutsideRegions on the corrected cards that have it (chase-ihg-one-rewards-premier-us, chase-ihg-one-rewards-premier-select-us, citi-aadvantage-executive-us, chase-aeroplan-us), matching the card list; the AAdvantage Executive cover now cites Citi's current guide (PID93 GTPB 1026), which says the same (secondary in the U.S., primary outside it). Capital One Venture stays as before (secondary in the U.S., Capital One help page): its network and guide are not certain. Builds before 1.6 ignore the new keys. Every other field of these cards is unchanged. December 6, 2026: Chase insurance limits from Chase's Guides to Benefits (the guide each card's Chase page links, or the card's own guide): extended warranty up to $10,000 per item on the Chase cards that had no amount (not United Business, Explorer and Quest, whose card entries fail this file's credit check, nor the Southwest business cards, DoorDash, Instacart and Ritz-Carlton, whose guide isn't published), and auto rental cover up to $60,000 on Aeroplan, Amazon, Prime, Freedom Unlimited, Freedom Flex, Marriott Bonvoy Boundless and United Gateway; those benefits now cite the guide. Chase cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (network and rental cover keys, which builds before 1.6 ignore). Every other field of these cards is unchanged. December 7, 2026: Chase Sapphire Reserve (personal) reviewed against creditcards.chase.com/rewards-credit-cards/sapphire/reserve and chase.com/sapphire-cards/personal/reserve: the 10X Peloton earning rule's cap is $5,000 in purchases (it said $50,000) and it ends December 31, 2027; lost luggage reimbursement (up to $3,000 per covered traveler) added. The $75,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $250 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve for Business reviewed against creditcards.chase.com/business-credit-cards/sapphire/reserve, chase.com/sapphire-cards/business/reserve and the card's offer details (chase.com/business/credit-cards/offerdetails/chaseforbusiness): the 3X-on-all-purchases rule from November 15, 2026 (anniversary-spend-3x) and the 3X dining rule are taken out (Chase lists neither: 3X applies only to social media and search engine advertising, on the first $1 million in combined purchases per account anniversary year); that advertising rate was an earning rule on online shopping with no cap, and is now a perk row (Cardwing has no advertising category; the same as the Amex Business Gold and Ink Business Preferred cards), so Best Card no longer gives this card 3X on online shopping or on everything; the 8X Chase Travel rule adds rental cars booked through Chase Travel (carRentalsPortal). The $795 fee, 4X direct flights and hotels, 5X Lyft through September 30, 2027, the credits, lounges, Global Entry credit, protections and the $120,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $500 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): on both Chase Sapphire Reserve cards (personal and Business), the 5X Lyft earning rule (transit category, through September 30, 2027) is taken out: Lyft is not a spending category, and the rule gave 5X on all transit in Best Card. Neither card has a transit bonus, so transit is 1X. The 5X Lyft rate is now a perk row (lyft-5x, ending October 1, 2027), as on the Ink Business Preferred card; the Lyft ride credit's text points to it. The spend-earned statuses on both cards (Southwest A-List, Hyatt Explorist, IHG Diamond Elite) carry spendMilestoneMinor and spendPeriod: $75,000 per calendar year on the personal card, $120,000 on Business. Every other field of these cards is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 10X Peloton earning rule (fitness category, $5,000 purchase cap, through December 31, 2027) is taken out: Peloton is not a spending category, and the rule gave 10X on all fitness purchases in Best Card. The card has no fitness bonus, so fitness is 1X. The 10X Peloton rate is now a perk row (peloton-10x, ending January 1, 2028), like the Lyft row; the Peloton membership credit row is unchanged. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the Peloton membership credit row is titled \"$120 Peloton membership credits\" (it said \"+ 10X points\") and its text points to the separate 10X Peloton perk row instead of repeating it; the 5X Lyft perk row now links to creditcards.chase.com/rewards-credit-cards/sapphire/reserve, which shows the September 30, 2027 end date. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 8X Chase Travel earning rule covers all purchases through Chase Travel, as creditcards.chase.com/rewards-credit-cards/sapphire/reserve says (\"8x points on all purchases through Chase Travel, including The Edit\"): car rentals and attractions booked through Chase Travel (carRentalsPortal, attractionsPortal) are added to flights and hotels. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): Hertz Five Star added (statuses hertz-five-star, rank 10, enrollment required, like the other Hertz Five Star grants), a Visa Infinite benefit: Visa's U.S. page (visa.com/en-us/supporting-info/infinite-car-rental) says Visa Infinite cardholders can unlock Hertz benefits including enrollment into Five Star when renting in the U.S., and Hertz's Visa Infinite page (hertz.com/us/en/deals-and-offers/visa-infinite-cardholders) says the member must enroll in Five Star through that page to receive the upgrade, valid through December 31 of the second calendar year after it. Every other field of this card is unchanged. December 8, 2026: Chase Freedom added as a new card (id chase-freedom-us), the original card with 5% quarterly categories. Availability existing-cardholders: a holder can add it and it can be picked in Downgrade or Change Card (the card owner was offered it as a product change), and it is never suggested as a new card. It shares Chase's 5% calendar with Freedom Flex (media.chase.com/news/chase-freedom-2026-q4-categories names both cards), so it has the same Q4 2026 rules (5% on up to $1,500 in combined purchases, activation q4-2026) but 5X on dining, not 7X (no 3% dining rate on this card), and 1% on everything else (chase.com/personal/credit-cards/freedom/freedomfive-learnmore). DoorDash $10 quarterly non-restaurant discount from chase.com/digital/resources/terms-of-use/freedom-doordash. Confirmed by a cardholder from the account, not by a Chase page: no annual fee, Visa (Platinum; the card list has no tier value, so network is visa), and the same protections as Chase Freedom Unlimited (the five protection rows and the rental cover are copied from that card's entry, with its sources). Foreign transaction fee 3%: the cardholder confirms the card has the same fee as the other Chase cards that charge one, and every U.S. Chase card with a fee in the card list holds 3. No artwork. The same entry is in the 1.6 card list. The validator now checks that cards of one issuer sharing a rotating-category activation have the same rotating rules. December 13, 2026: Walmart+ credit (walmart-plus, kind credit, monthly, enrolment in Amex Offers, ends December 31, 2027, basic card only) added to the Canadian Platinum (100% back, up to C$12/month) and Gold Rewards (50% back, up to C$6/month) cards, built like the U.S. Walmart+ credit and the Canadian Instacart credits. Sources: americanexpress.com/en-ca/benefits/member-extras/the-platinum-card/ and /gold-rewards-card/ (offer terms: monthly membership purchase of at least C$8.97, 02/02/2026 to 31/12/2027, supplementary card purchases excluded). Gold Rewards is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), plus this credit. Every other field of these cards is unchanged. December 16, 2026: four closed Chase Marriott cards added as new cards, the Chase Freedom route (availability existing-cardholders, so a holder can add them and they are never suggested as new cards): chase-marriott-bonvoy-premier-us, chase-marriott-bonvoy-premier-plus-business-us, chase-marriott-bonvoy-us and chase-marriott-bonvoy-business-us. Earning, free nights, Elite Night Credits, Silver Elite (Premier, confirmed by a cardholder; Chase shows it only in a picture), Gold Elite (Premier Plus Business), no foreign transaction fee (Premier, Premier Plus Business) and protections are from Chase's cardmember pages (marriott.chase.com/premier, /premier-plus-business, /bonvoy and /business, benefits and earn-redeem). Annual fees: $85 (Premier) and $99 (Premier Plus Business) from Frequent Miler; $45 (Marriott Bonvoy, a Chase agent to Frequent Miler, January 2018) and $45 (Marriott Bonvoy Business, Points with a Crew, January 29, 2019). The last two cards have no foreign transaction fee, per Marriott's page on its Chase cards. US only: Chase closed its Canadian cards, including the Marriott Rewards Premier Visa, so there is no Canadian entry. Artwork is bundled in the app as each card's artworkAsset; no remote artwork. formerNames (old names for search) is new: builds before 1.6 ignore it; also added to Boundless (Marriott Rewards Premier Plus). Also added amex-marriott-bonvoy-us, the closed Amex Marriott Bonvoy Card (formerly SPG Amex, product change from Bevy or Brilliant only): $95, no foreign transaction fee, 6X Marriott, 2X, 35K anniversary night, 15 Elite Night Credits, Silver Elite automatic and Gold after $35,000, from Your Mileage May Vary and InsideFlyer (October 15, 2026); American Express no longer publishes its page, and protections are left out. Every other card is unchanged. December 19, 2026: Wealthsimple Visa Infinite + and Visa Infinite Privilege added as whole cards from card list 1.8.18: the 2% base rate now applies only to purchases in Canada (countries CA) and a 0% rule (foreign-currency, no country) covers purchases elsewhere, because purchases in a foreign currency earn no cash back from December 11, 2026; Quebec residents keep earning on them until January 25, 2027 (the app cannot tell a Quebec address, so this is in the texts only). Still no FX fee (foreignTransactionFeePercent 0). Sources: https://help.wealthsimple.com/hc/en-ca/articles/59070811001755-Learn-what-s-changing-with-your-Wealthsimple-client-status, https://www.wealthsimple.com/en-ca/credit-card and Wealthsimple's Additional Credit Card Terms (December 11, 2026). Chase Freedom and Freedom Flex: Q1 2027 5% categories (grocery stores and top streaming services, January 1 to March 31, 2027, $1,500 combined, activate by March 14, 2027) added as dated rules (activation q1-2027), so they switch on by themselves on January 1; the rotation perk now lists Q4 2026 and Q1 2027. Source: https://media.chase.com/news/chase-freedom-2027-q1-categories. Every other field of these cards is unchanged. December 23, 2026: airport lounge access added to six cards whose benefits already named it but had no lounge link, so their lounges did not show: DragonPass on BMO Blue Rewards World Elite Business Mastercard, CIBC Aventura Gold Visa and Tangerine Rewards World Elite Mastercard; Priority Pass on Marriott Bonvoy Brilliant, Bank of America Premium Rewards Elite and U.S. Bank Business Altitude Connect. Whole cards from the 1.6 card list. Every other field of these cards is unchanged. December 24, 2026: the ChatGPT Business credit on the U.S. Amex Business Platinum and Business Gold cards now needs 2 or more seats bought in a single transaction (up to $300 per calendar year and enrollment unchanged). Business Gold is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), with this text. Sources: americanexpress.com Business Platinum page and americanexpress.com/en-us/business/trends-and-insights/articles/how-to-get-more-done-with-chatgpt-business-a-new-benefit-for-american-express-business-platinum-card-and-business-gold-card-members/. Every other field of these cards is unchanged. December 30, 2026: the 10% back at Amex venue food stands continues after December 31, 2026 (end date taken out; new enrollment rule from January 6, 2027) on the 22 U.S. Amex cards that have it. IHG One Rewards Premier Business: the 5X rule now also covers flights bought from the airline and car rentals (Chase's page), as its label already said. WestJet RBC World Elite for Business: online shopping taken out of the 3X rule (RBC lists telecommunications, electronics and shipping). Cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build: amex-delta-skymiles-blue-us, amex-delta-skymiles-gold-business-us, amex-delta-skymiles-gold-us, amex-graphite-business-cash-unlimited-us, amex-green-us, amex-hilton-honors-us, amex-marriott-bonvoy-bevy-us, amex-marriott-bonvoy-business-us, rbc-westjet-world-elite-mastercard-for-business-can. Every other field of these cards is unchanged. December 31, 2026: benefit texts that were unclear, cut off or out of date rewritten from the issuers' current pages, guides and insurance certificates (titles, details and status conditions, with French), plus the source links and enrollment marks that go with them. Extended warranty on the three TD Aeroplan cards, lost luggage and extended warranty limits on Bilt Obsidian, and the per-occurrence limit of travel accident insurance on Scotia Passport Visa Infinite Business corrected. On 17 cards whose insurance is not confirmed, that row now says so in one line (\"Insurance details\"); on Scotiabank Scene+ Visa for Students it gets kind benefit, so the app still does not count it as a coverage. Cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (rentalCoverage and network keys, which builds before 1.6 ignore): capital-one-quicksilver-secured-us, bofa-business-advantage-unlimited-cash-rewards-secured-us, bilt-obsidian-us, chase-doordash-rewards-mastercard-us, chase-marriott-bonvoy-bold-us, amex-business-gold-rewards-can, amex-marriott-bonvoy-business-can, amex-green-can, amex-simplycash-can, rbc-avion-visa-business-can, rbc-avion-visa-infinite-business-can, bmo-eclipse-visa-infinite-privilege-can, scotia-american-express-can, scotia-american-express-student-can, scotia-gold-american-express-can, scotia-platinum-american-express-can, scotia-momentum-for-business-no-fee-visa-can, scotia-momentum-for-business-visa-can, bofa-air-france-klm-world-elite-mastercard-us, bofa-customized-cash-rewards-for-students-us, bofa-customized-cash-rewards-secured-us, bofa-customized-cash-rewards-us, bofa-travel-rewards-for-students-us, bofa-travel-rewards-secured-us, bofa-travel-rewards-us, bofa-unlimited-cash-rewards-for-students-us, bofa-unlimited-cash-rewards-secured-us, bofa-unlimited-cash-rewards-us, capital-one-quicksilver-for-good-credit-us, capital-one-savor-for-good-credit-us, capital-one-ventureone-for-good-credit-us, american-airlines-aadvantage-mileup-us, rogers-red-mastercard-can, scotia-scene-visa-for-students-can, amex-centurion-us. Amex Centurion (US): fee note, credits (CLEAR+ up to $369 a year; Uber Cash and Uber One added), statuses (Delta Platinum Medallion, Hilton Diamond, Marriott Gold Elite, Avis President's Club), PS, lounges, concierge and airport help, from American Express's cardmember agreement of September 30, 2026 and lounge terms, uber.com/u/amex and thepointsguy.com/credit-cards/amex-centurion-black-card/. The Saks credit is taken out (the Resy credit replaced it and has its place); the SoulCycle bike credit is from the card list owner. Every other field of these cards is unchanged.",
+  "note": "Cardwing 1.5 remote card fixes: official RBC Business Cash Back artwork; DoorDash benefit corrections in progress. November 15, 2026: written for card list 1.8.17 (the nine earlier cards now match that list, keeping the RBC Business Cash Back artwork). BMO's card images for the two new BMO business cards are held back until Cardwing ships card list 1.8.17: this file also applies to older builds (1.8.15, 1.8.16), which would add those cards as new ones. November 20, 2026: car rental status fixes (Avis Preferred Plus on the U.S. Platinum cards; Hertz Five Star on Capital One Venture, Savor and Quicksilver; Avis Preferred Plus and National Executive on Sapphire Reserve for Business; Venture X Business Hertz President's Circle given automatically; ranks on these cards put on the Status page's tier scale, also on the Canadian Platinum and Business Platinum: Hertz Five Star, Avis Preferred as the free base tier; the same tier scale on the Amex Gold, Delta SkyMiles Platinum and Reserve, Hilton Honors Aspire, Surpass and Business, Amex Aeroplan, Desjardins and Venture X cards) and Europcar's program renamed Privilege For You; IHG ranks put on the same tier scale (Platinum Elite 30, Diamond Elite 40) on Sapphire Reserve, Sapphire Reserve for Business, the three IHG One Rewards Premier cards and United Club, and Breezy 1 on the Breeze Easy Visa (20); November 21, 2026: car rental verify 4: Hertz Five Star / President's Circle on the Aeroplan cards (TD, CIBC, Amex, Chase) through Aeroplan's new Hertz partnership; Avis on TD Aeroplan Visa Infinite Privilege and Business, Chase Aeroplan, Citi AAdvantage Executive, Scotia Passport Visa Infinite Business and Sapphire Reserve; National Executive on Sapphire Reserve and the Wyndham Earner Plus, Premier and Business cards; Hertz Five Star on Desjardins Odyssey Visa Infinite Privilege and four more Capital One cards; official source links on the Desjardins, Scotia Passport and TD Aeroplan car rental grants. November 22, 2026: written for card list 1.8.18 (no fix here touches a card or program changed in that list); the file still applies to 1.8.17 and older builds. November 22, 2026: the RBC British Airways, Avion Visa Infinite and Avion Visa Infinite Privilege cards and the Scotia Momentum and Passport Visa Infinite+ cards taken out of this file. A fix replaces the whole card, so these entries put back the old GigSky benefit (a C$40 estimated credit on the Scotia cards, a perk on the RBC cards) over the app's new GigSky eSIM plans (count-only credits, no dollar value). Each build now uses its own card list for these five cards; the RBC entries were the same as card lists 1.8.17 and 1.8.18. November 22, 2026: Delta SkyMiles Platinum and Reserve: the duplicate perks taken out (Platinum's second \"3X Delta purchases\" tile; Reserve's second checked-bag tile, \"Domestic second-bag eligibility\", whose text the \"First bag free; basic member's domestic second bag\" tile already has). The Annual Companion Certificate on the Delta SkyMiles Platinum, Platinum Business, Reserve and Reserve Business cards gets a display-only estimate of US$500 (estValueMinor, \"Cardwing estimate\"), never counted in any total; builds before card list 1.8.18 ignore it. These four cards are the same as card list 1.8.18 in the app. November 22, 2026: credit resets as in card list 1.8.18: the NEXUS credit on the Amex Platinum, Business Platinum, Aeroplan Reserve and Aeroplan Business Reserve cards (Canada) counts in fixed four-year windows from the card anniversary (reset \"anniversary\", intervalYears 4) instead of from the first use; the Chase Sapphire Reserve travel credit and the United Club JSX, Renowned Hotels and Avis/Budget credits run to the first statement after the anniversary (anniversaryYearEndsAtStatement). Builds before 1.8.18 ignore the new field and count these as before. November 23, 2026: the Delta Sky Club benefit on the Delta SkyMiles Reserve and Reserve Business cards gets the display-only estimate from card list 1.8.18 (estValueMinor US$950, American Express's estimate), never counted in any total, so it still shows on builds that apply this file; builds before 1.8.18 ignore it. December 1, 2026: Rove Miles program added (id rove-us, kind travel, region US: the program terms at rove.com/program-terms limit it to US residents 18+). Logo from Cardwing's website (cardwing-photos programs/rove-us.png, from Rove's own logo); builds before 1.6 drop that logo and show the initials. sourceURL is left empty: rove.com is not on the app's program-link allowlist, so the app would drop it. December 1, 2026: Plaza Premium lounge access added to the U.S. Platinum, Platinum for Charles Schwab and Business Platinum cards (grants plaza-premium / plaza-premium-business, network \"Plaza Premium\" as on the Canadian Platinum cards): American Express's U.S. lounge terms (americanexpress.com/en-us/travel/lounges/the-platinum-card/terms/) give U.S. Platinum Card Members complimentary access to any Plaza Premium Lounge with up to 2 guests; the Schwab benefit terms and the Business Platinum terms say the same. Morgan Stanley Platinum is left as it is: no American Express page for that card names Plaza Premium yet. Every other field of these three cards is unchanged. December 2, 2026: the five Southwest Rapid Rewards cards (Plus, Premier, Priority, Premier Business, Performance Business), whole cards from card list 1.8.18: tier qualifying point (TQP) text written for now and 2027 (2026 rates per $5,000 through December 31, 2026; from January 1, 2027 1 TQP per $1 with no cap on every Rapid Rewards card, the one-time 10,000 TQP boost at 130,000 TQPs in 2027, and the 2026 10,000 Companion Pass qualifying-point boost), no A-List tier name; status-progress label renamed 'Rapid Rewards TQP progress' and its source set to southwest.com/rapid-rewards/2027/credit-cards/; Plus gets a TQP perk row (no status entry, so the Status page is unchanged); the inflight-purchases item (issuer-southwest-inflight-purchases) on Premier, Priority, Premier Business and Performance Business changes kind from credit to benefit (it has no capMinor, so the app already showed it as a perk: no visible change; fixes a validator error). Every other field of these cards is unchanged. Sources: southwest.com/rapid-rewards/tiers/, southwest.com/rapid-rewards/2027/credit-cards/, southwest.com/rapid-rewards/2027/companion-pass-changes/, southwest.com/rapid-rewards/2027/faq/ and the five Chase card pages. December 2, 2026 (later): Southwest Rapid Rewards Plus gets the three cardmember perks Chase lists (first checked bag free, Group 5 boarding, complimentary Standard seat within 48 hours), built like the same perks on the Premier card (kind benefit, priority 100, no dollar value), and its 2X gas and grocery earning rule is labelled \"2X gas and grocery\" (it said \"1X Rapid Rewards\"; the rate, 2X on the first $5,000 a year, was already right). Source: creditcards.chase.com/travel-credit-cards/southwest/plus. Every other field of this card is unchanged. December 4, 2026 (later): Citi AAdvantage Executive's four travel protections now lead with the limits in Citi's current Guide to Protection Benefits (trip cancellation/interruption $5,000 per trip, trip delay $500 per traveler, lost baggage $3,000 per traveler, Worldwide Car Rental Insurance $75,000), and the guide's Extended Warranty ($10,000 per item) and Damage & Theft Purchase Protection ($10,000 per incident, $50,000 a year) are added, each linked to that guide. Source: https://www.cardbenefits.citi.com/-/media/CPP/Files/LegalDocs/SOAPI/PID93_AAEXEC_CRE119_GTPB_1026_TAGGED.PDF. Every other field of this card is unchanged. December 4, 2026: rental car insurance (rentalCoverage: primary or secondary, where, countries the terms leave out, and the issuer's guide or certificate) added to the 36 corrected cards that have it, matching the card list, so a fix does not wipe the new field; builds before 1.6 ignore it. Every other field of these cards is unchanged. December 4, 2026 (later): rental cover that the issuer's guide makes secondary in the U.S. and primary outside it is marked primaryOutsideRegions on the corrected cards that have it (chase-ihg-one-rewards-premier-us, chase-ihg-one-rewards-premier-select-us, citi-aadvantage-executive-us, chase-aeroplan-us), matching the card list; the AAdvantage Executive cover now cites Citi's current guide (PID93 GTPB 1026), which says the same (secondary in the U.S., primary outside it). Capital One Venture stays as before (secondary in the U.S., Capital One help page): its network and guide are not certain. Builds before 1.6 ignore the new keys. Every other field of these cards is unchanged. December 6, 2026: Chase insurance limits from Chase's Guides to Benefits (the guide each card's Chase page links, or the card's own guide): extended warranty up to $10,000 per item on the Chase cards that had no amount (not United Business, Explorer and Quest, whose card entries fail this file's credit check, nor the Southwest business cards, DoorDash, Instacart and Ritz-Carlton, whose guide isn't published), and auto rental cover up to $60,000 on Aeroplan, Amazon, Prime, Freedom Unlimited, Freedom Flex, Marriott Bonvoy Boundless and United Gateway; those benefits now cite the guide. Chase cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (network and rental cover keys, which builds before 1.6 ignore). Every other field of these cards is unchanged. December 7, 2026: Chase Sapphire Reserve (personal) reviewed against creditcards.chase.com/rewards-credit-cards/sapphire/reserve and chase.com/sapphire-cards/personal/reserve: the 10X Peloton earning rule's cap is $5,000 in purchases (it said $50,000) and it ends December 31, 2027; lost luggage reimbursement (up to $3,000 per covered traveler) added. The $75,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $250 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve for Business reviewed against creditcards.chase.com/business-credit-cards/sapphire/reserve, chase.com/sapphire-cards/business/reserve and the card's offer details (chase.com/business/credit-cards/offerdetails/chaseforbusiness): the 3X-on-all-purchases rule from November 15, 2026 (anniversary-spend-3x) and the 3X dining rule are taken out (Chase lists neither: 3X applies only to social media and search engine advertising, on the first $1 million in combined purchases per account anniversary year); that advertising rate was an earning rule on online shopping with no cap, and is now a perk row (Cardwing has no advertising category; the same as the Amex Business Gold and Ink Business Preferred cards), so Best Card no longer gives this card 3X on online shopping or on everything; the 8X Chase Travel rule adds rental cars booked through Chase Travel (carRentalsPortal). The $795 fee, 4X direct flights and hotels, 5X Lyft through September 30, 2027, the credits, lounges, Global Entry credit, protections and the $120,000 calendar-year spend tier (Hyatt Explorist, IHG Diamond Elite, Southwest A-List, $500 Southwest Chase Travel credit, $500 The Shops at Chase credit) already matched. Every other field of this card is unchanged. December 7, 2026 (later): on both Chase Sapphire Reserve cards (personal and Business), the 5X Lyft earning rule (transit category, through September 30, 2027) is taken out: Lyft is not a spending category, and the rule gave 5X on all transit in Best Card. Neither card has a transit bonus, so transit is 1X. The 5X Lyft rate is now a perk row (lyft-5x, ending October 1, 2027), as on the Ink Business Preferred card; the Lyft ride credit's text points to it. The spend-earned statuses on both cards (Southwest A-List, Hyatt Explorist, IHG Diamond Elite) carry spendMilestoneMinor and spendPeriod: $75,000 per calendar year on the personal card, $120,000 on Business. Every other field of these cards is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 10X Peloton earning rule (fitness category, $5,000 purchase cap, through December 31, 2027) is taken out: Peloton is not a spending category, and the rule gave 10X on all fitness purchases in Best Card. The card has no fitness bonus, so fitness is 1X. The 10X Peloton rate is now a perk row (peloton-10x, ending January 1, 2028), like the Lyft row; the Peloton membership credit row is unchanged. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the Peloton membership credit row is titled \"$120 Peloton membership credits\" (it said \"+ 10X points\") and its text points to the separate 10X Peloton perk row instead of repeating it; the 5X Lyft perk row now links to creditcards.chase.com/rewards-credit-cards/sapphire/reserve, which shows the September 30, 2027 end date. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): the 8X Chase Travel earning rule covers all purchases through Chase Travel, as creditcards.chase.com/rewards-credit-cards/sapphire/reserve says (\"8x points on all purchases through Chase Travel, including The Edit\"): car rentals and attractions booked through Chase Travel (carRentalsPortal, attractionsPortal) are added to flights and hotels. Every other field of this card is unchanged. December 7, 2026 (later): Chase Sapphire Reserve (personal): Hertz Five Star added (statuses hertz-five-star, rank 10, enrollment required, like the other Hertz Five Star grants), a Visa Infinite benefit: Visa's U.S. page (visa.com/en-us/supporting-info/infinite-car-rental) says Visa Infinite cardholders can unlock Hertz benefits including enrollment into Five Star when renting in the U.S., and Hertz's Visa Infinite page (hertz.com/us/en/deals-and-offers/visa-infinite-cardholders) says the member must enroll in Five Star through that page to receive the upgrade, valid through December 31 of the second calendar year after it. Every other field of this card is unchanged. December 8, 2026: Chase Freedom added as a new card (id chase-freedom-us), the original card with 5% quarterly categories. Availability existing-cardholders: a holder can add it and it can be picked in Downgrade or Change Card (the card owner was offered it as a product change), and it is never suggested as a new card. It shares Chase's 5% calendar with Freedom Flex (media.chase.com/news/chase-freedom-2026-q4-categories names both cards), so it has the same Q4 2026 rules (5% on up to $1,500 in combined purchases, activation q4-2026) but 5X on dining, not 7X (no 3% dining rate on this card), and 1% on everything else (chase.com/personal/credit-cards/freedom/freedomfive-learnmore). DoorDash $10 quarterly non-restaurant discount from chase.com/digital/resources/terms-of-use/freedom-doordash. Confirmed by a cardholder from the account, not by a Chase page: no annual fee, Visa (Platinum; the card list has no tier value, so network is visa), and the same protections as Chase Freedom Unlimited (the five protection rows and the rental cover are copied from that card's entry, with its sources). Foreign transaction fee 3%: the cardholder confirms the card has the same fee as the other Chase cards that charge one, and every U.S. Chase card with a fee in the card list holds 3. No artwork. The same entry is in the 1.6 card list. The validator now checks that cards of one issuer sharing a rotating-category activation have the same rotating rules. December 13, 2026: Walmart+ credit (walmart-plus, kind credit, monthly, enrolment in Amex Offers, ends December 31, 2027, basic card only) added to the Canadian Platinum (100% back, up to C$12/month) and Gold Rewards (50% back, up to C$6/month) cards, built like the U.S. Walmart+ credit and the Canadian Instacart credits. Sources: americanexpress.com/en-ca/benefits/member-extras/the-platinum-card/ and /gold-rewards-card/ (offer terms: monthly membership purchase of at least C$8.97, 02/02/2026 to 31/12/2027, supplementary card purchases excluded). Gold Rewards is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), plus this credit. Every other field of these cards is unchanged. December 16, 2026: four closed Chase Marriott cards added as new cards, the Chase Freedom route (availability existing-cardholders, so a holder can add them and they are never suggested as new cards): chase-marriott-bonvoy-premier-us, chase-marriott-bonvoy-premier-plus-business-us, chase-marriott-bonvoy-us and chase-marriott-bonvoy-business-us. Earning, free nights, Elite Night Credits, Silver Elite (Premier, confirmed by a cardholder; Chase shows it only in a picture), Gold Elite (Premier Plus Business), no foreign transaction fee (Premier, Premier Plus Business) and protections are from Chase's cardmember pages (marriott.chase.com/premier, /premier-plus-business, /bonvoy and /business, benefits and earn-redeem). Annual fees: $85 (Premier) and $99 (Premier Plus Business) from Frequent Miler; $45 (Marriott Bonvoy, a Chase agent to Frequent Miler, January 2018) and $45 (Marriott Bonvoy Business, Points with a Crew, January 29, 2019). The last two cards have no foreign transaction fee, per Marriott's page on its Chase cards. US only: Chase closed its Canadian cards, including the Marriott Rewards Premier Visa, so there is no Canadian entry. Artwork is bundled in the app as each card's artworkAsset; no remote artwork. formerNames (old names for search) is new: builds before 1.6 ignore it; also added to Boundless (Marriott Rewards Premier Plus). Also added amex-marriott-bonvoy-us, the closed Amex Marriott Bonvoy Card (formerly SPG Amex, product change from Bevy or Brilliant only): $95, no foreign transaction fee, 6X Marriott, 2X, 35K anniversary night, 15 Elite Night Credits, Silver Elite automatic and Gold after $35,000, from Your Mileage May Vary and InsideFlyer (October 15, 2026); American Express no longer publishes its page, and protections are left out. Every other card is unchanged. December 19, 2026: Wealthsimple Visa Infinite + and Visa Infinite Privilege added as whole cards from card list 1.8.18: the 2% base rate now applies only to purchases in Canada (countries CA) and a 0% rule (foreign-currency, no country) covers purchases elsewhere, because purchases in a foreign currency earn no cash back from December 11, 2026; Quebec residents keep earning on them until January 25, 2027 (the app cannot tell a Quebec address, so this is in the texts only). Still no FX fee (foreignTransactionFeePercent 0). Sources: https://help.wealthsimple.com/hc/en-ca/articles/59070811001755-Learn-what-s-changing-with-your-Wealthsimple-client-status, https://www.wealthsimple.com/en-ca/credit-card and Wealthsimple's Additional Credit Card Terms (December 11, 2026). Chase Freedom and Freedom Flex: Q1 2027 5% categories (grocery stores and top streaming services, January 1 to March 31, 2027, $1,500 combined, activate by March 14, 2027) added as dated rules (activation q1-2027), so they switch on by themselves on January 1; the rotation perk now lists Q4 2026 and Q1 2027. Source: https://media.chase.com/news/chase-freedom-2027-q1-categories. Every other field of these cards is unchanged. December 23, 2026: airport lounge access added to six cards whose benefits already named it but had no lounge link, so their lounges did not show: DragonPass on BMO Blue Rewards World Elite Business Mastercard, CIBC Aventura Gold Visa and Tangerine Rewards World Elite Mastercard; Priority Pass on Marriott Bonvoy Brilliant, Bank of America Premium Rewards Elite and U.S. Bank Business Altitude Connect. Whole cards from the 1.6 card list. Every other field of these cards is unchanged. December 24, 2026: the ChatGPT Business credit on the U.S. Amex Business Platinum and Business Gold cards now needs 2 or more seats bought in a single transaction (up to $300 per calendar year and enrollment unchanged). Business Gold is new in this file: the card list 1.8.18 entry of the 1.6 build (its rentalCoverage key, which builds before 1.6 ignore), with this text. Sources: americanexpress.com Business Platinum page and americanexpress.com/en-us/business/trends-and-insights/articles/how-to-get-more-done-with-chatgpt-business-a-new-benefit-for-american-express-business-platinum-card-and-business-gold-card-members/. Every other field of these cards is unchanged. December 30, 2026: the 10% back at Amex venue food stands continues after December 31, 2026 (end date taken out; new enrollment rule from January 6, 2027) on the 22 U.S. Amex cards that have it. IHG One Rewards Premier Business: the 5X rule now also covers flights bought from the airline and car rentals (Chase's page), as its label already said. WestJet RBC World Elite for Business: online shopping taken out of the 3X rule (RBC lists telecommunications, electronics and shipping). Cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build: amex-delta-skymiles-blue-us, amex-delta-skymiles-gold-business-us, amex-delta-skymiles-gold-us, amex-graphite-business-cash-unlimited-us, amex-green-us, amex-hilton-honors-us, amex-marriott-bonvoy-bevy-us, amex-marriott-bonvoy-business-us, rbc-westjet-world-elite-mastercard-for-business-can. Every other field of these cards is unchanged. December 31, 2026: benefit texts that were unclear, cut off or out of date rewritten from the issuers' current pages, guides and insurance certificates (titles, details and status conditions, with French), plus the source links and enrollment marks that go with them. Extended warranty on the three TD Aeroplan cards, lost luggage and extended warranty limits on Bilt Obsidian, and the per-occurrence limit of travel accident insurance on Scotia Passport Visa Infinite Business corrected. On 17 cards whose insurance is not confirmed, that row now says so in one line (\"Insurance details\"); on Scotiabank Scene+ Visa for Students it gets kind benefit, so the app still does not count it as a coverage. Cards not in this file before are added as the card list 1.8.18 entry of the 1.6 build (rentalCoverage and network keys, which builds before 1.6 ignore): capital-one-quicksilver-secured-us, bofa-business-advantage-unlimited-cash-rewards-secured-us, bilt-obsidian-us, chase-doordash-rewards-mastercard-us, chase-marriott-bonvoy-bold-us, amex-business-gold-rewards-can, amex-marriott-bonvoy-business-can, amex-green-can, amex-simplycash-can, rbc-avion-visa-business-can, rbc-avion-visa-infinite-business-can, bmo-eclipse-visa-infinite-privilege-can, scotia-american-express-can, scotia-american-express-student-can, scotia-gold-american-express-can, scotia-platinum-american-express-can, scotia-momentum-for-business-no-fee-visa-can, scotia-momentum-for-business-visa-can, bofa-air-france-klm-world-elite-mastercard-us, bofa-customized-cash-rewards-for-students-us, bofa-customized-cash-rewards-secured-us, bofa-customized-cash-rewards-us, bofa-travel-rewards-for-students-us, bofa-travel-rewards-secured-us, bofa-travel-rewards-us, bofa-unlimited-cash-rewards-for-students-us, bofa-unlimited-cash-rewards-secured-us, bofa-unlimited-cash-rewards-us, capital-one-quicksilver-for-good-credit-us, capital-one-savor-for-good-credit-us, capital-one-ventureone-for-good-credit-us, american-airlines-aadvantage-mileup-us, rogers-red-mastercard-can, scotia-scene-visa-for-students-can, amex-centurion-us. Amex Centurion (US): fee note, credits (CLEAR+ up to $369 a year; Uber Cash and Uber One added), statuses (Delta Platinum Medallion, Hilton Diamond, Marriott Gold Elite, Avis President's Club), PS, lounges, concierge and airport help, from American Express's cardmember agreement of September 30, 2026 and lounge terms, uber.com/u/amex and thepointsguy.com/credit-cards/amex-centurion-black-card/. The Saks credit is taken out (the Resy credit replaced it and has its place); the SoulCycle bike credit is from the card list owner. Every other field of these cards is unchanged. December 31, 2026 (later): Amex Centurion (Canada, amex-centurion-can, new in this file) rewritten from Amex Canada's own documents: insurance certificate of July 1, 2025 (11 covers, primary rental cover), C$500 travel credit per card year, C$100 NEXUS credit every four years, lounges with guest rules, hotel, airline and Pearson benefits, and 1.25 points per dollar. The 13 rows copied from the U.S. card are taken out. Annual fee unchanged.",
   "cards": [
     {
       "id": "rbc-business-cash-back-mastercard-can",
@@ -37993,6 +37993,415 @@
         "https://thepointsguy.com/credit-cards/amex-centurion-black-card/"
       ],
       "foreignTransactionFeePercent": 0
+    },
+    {
+      "id": "amex-centurion-can",
+      "name": "Amex Black Card (Centurion) Canada",
+      "issuer": "American Express",
+      "market": "CAN",
+      "annualFeeMinor": 500000,
+      "feeNote": "By invitation only. C$5,000 a year, plus a one-time fee of up to C$10,000 to join. Edit the fee to match your own agreement.",
+      "colorHex": "161719",
+      "secondaryHex": "34363B",
+      "artworkAsset": "Card-amex-centurion-can",
+      "programIDs": [
+        "amex-mr-can"
+      ],
+      "sourceURL": "https://www.americanexpress.com/ca/en/credit-cards/centurion-card/",
+      "checkedOn": "2026-10-14",
+      "coverageNote": "Amex Canada documents for the Centurion Card: insurance certificate of July 1, 2025, Membership Rewards terms of 2026, lounge terms and travel terms. Amex does not publish the annual fee.",
+      "benefits": [
+        {
+          "id": "centurion-lounges",
+          "title": "Centurion Lounges",
+          "detail": "Free entry to every Centurion Lounge, as often as you like. Bring 2 guests free in the U.S. and at some lounges abroad. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit"
+        },
+        {
+          "id": "priority-pass",
+          "title": "Priority Pass lounges",
+          "detail": "Free entry to Priority Pass lounges. Enroll first. One guest enters free; you pay for any others. Some lounges limit or refuse guests. Bring your card or Priority Pass and a same-day boarding pass. Supplementary Gold and Green cards do not qualify.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit"
+        },
+        {
+          "id": "delta-skyclub",
+          "title": "Delta Sky Club",
+          "detail": "Delta Sky Club on a same-day Delta flight, or a Delta flight run by WestJet. Enter within 3 hours of departure, or any time on a layover. Not with Delta Main Basic (Basic Economy). Guests pay Delta's current rate, charged to this card. Bring your card, ID and boarding pass.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit"
+        },
+        {
+          "id": "centurion-concierge",
+          "title": "Centurion Concierge",
+          "detail": "Ask the Centurion Concierge to book for you. You can use Membership Rewards points to pay for what it charges to your card. Once you use points, the booking cannot be refunded.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/benefits/rewards/membership-rewards/membership-rewards-terms-and-conditions.pdf",
+          "kind": "benefit"
+        },
+        {
+          "id": "no-preset-limit",
+          "title": "No pre-set spending limit",
+          "detail": "This does not mean unlimited spending. Amex approves each purchase from your balance and credit history, and can set a limit if it tells you.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/50464113_104934_EN_proof_32pgs_250495.pdf",
+          "kind": "benefit"
+        },
+        {
+          "id": "travel-medical",
+          "title": "Emergency medical insurance",
+          "detail": "Up to $5,000,000 per person per trip outside your province. First 31 days if you are 64 or under, first 3 days if 65 or over. Your health must be stable for 90 days before the trip (180 days if 65 or over). You need provincial health coverage. Call Global Excel before treatment.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "trip-cancel",
+          "title": "Trip cancellation insurance",
+          "detail": "Up to $5,000 per person, $10,000 for everyone together, if you cancel before you leave for a covered reason. Only the prepaid part you charge to the card or pay with Membership Rewards points is covered. Cancel with the seller and call Global Excel by the next business day.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "trip-interruption",
+          "title": "Trip interruption insurance",
+          "detail": "Up to $5,000 per person, $10,000 for everyone together, if a covered event cuts your trip short or delays your return. Meals, hotel and taxis: $500 a day per person, $3,000 for everyone. Charge at least part of the prepaid trip to the card, or use Membership Rewards points.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "trip-delay",
+          "title": "Flight delay and baggage delay insurance",
+          "detail": "Up to $1,000 per event for everyone together. Pays meals, hotel and basics when a flight is 4 hours late, you are denied boarding, you miss a connection, or checked bags are 4 hours late on the way out. Buy bag items within 4 days. Charge the full airfare to the card.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "hotel-burglary",
+          "title": "Hotel/motel burglary insurance",
+          "detail": "Up to $3,000 per burglary for your belongings when someone breaks into your hotel room while you are a guest. Book and charge the full stay to the card.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "lost-baggage",
+          "title": "Lost or stolen baggage insurance",
+          "detail": "Up to $1,000 per person, $3,000 for everyone together, for checked or carry-on bags lost, stolen or damaged on a flight. Jewellery is limited to $300 and golf clubs to $250. Charge the full airfare to the card.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "travel-accident",
+          "title": "Travel accident insurance",
+          "detail": "Up to $1,000,000 for death or serious loss in an accident on a plane, train, ship or bus. $500,000 for loss of one hand, one foot or sight in one eye. Charge the fare to the card before the trip. Covers you, your spouse and children under 23.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "rental",
+          "title": "Rental car collision/loss damage insurance",
+          "detail": "Covers theft and damage to a rental car worth up to $85,000 for up to 48 days in a row, no deductible. Refuse the rental company's damage cover and charge the full rental to the card. A longer rental has no cover at all. No trucks, large vans or injury to others. Report within 48 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "rental-belongings",
+          "title": "Belongings in a rental car",
+          "detail": "Up to $2,000 per event if your belongings are stolen from or damaged in your rental car. Rental of 48 days or less, fully charged to the card. Your spouse's and children's things count when they travel with you. Tell the police at once and report within 48 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "warranty",
+          "title": "Extended warranty",
+          "detail": "Adds two times the maker's warranty, up to 2 more years, on warranties of 5 years or less. Up to $10,000 per item and $25,000 a year. Charge the full price to the card and keep the receipt and warranty. Report within 45 days.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "purchase",
+          "title": "Purchase protection",
+          "detail": "Covers most new items against damage or theft for 120 days from purchase, up to $1,000 per Cardmember per event. Only the part you charge to the card is covered, and other insurance pays first. Report within 48 hours.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+          "kind": "protection",
+          "priority": 210
+        },
+        {
+          "id": "plaza-premium",
+          "title": "Plaza Premium Lounges",
+          "detail": "Free entry to Plaza Premium Lounges with 2 guests. You pay for more. Lounges outside Canada allow up to 2 hours. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "maple-leaf-club",
+          "title": "Air Canada Maple Leaf Club Worldwide",
+          "detail": "Free Maple Leaf Club Worldwide membership for Air Canada lounges, with one free guest. Enroll through Centurion Card Service. Use it on a same-day Air Canada flight, or a codeshare or some partner flights. Show your membership card and ticket.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "swissport-lounges",
+          "title": "Swissport lounges in Canada",
+          "detail": "Free entry to Executive (Aspire) Lounges by Swissport in Canada, with your spouse and 2 children under 21, or 2 guests. You pay for more. Show your card, ID and a same-day boarding pass.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/life-with-amex/learn/experience-f1/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "escape-lounges",
+          "title": "Escape Lounges in the U.S.",
+          "detail": "Free entry to Escape Lounges in the U.S. with 2 guests, or your spouse or partner and all children under 18. Show your card, ID and a same-day boarding pass.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "travel",
+          "title": "Annual travel credit",
+          "detail": "C$500 each card year toward one trip of C$500 or more. Book on Amex Travel online or by phone with Centurion Travel, choose the credit when you book, and charge the trip to the card. If you cancel, the credit is gone for that year. Primary Cardmember only.",
+          "capMinor": 50000,
+          "reset": "anniversary",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/",
+          "kind": "credit",
+          "priority": 20
+        },
+        {
+          "id": "nexus",
+          "title": "NEXUS credit",
+          "detail": "Up to C$100 back every 4 years when you charge a NEXUS application or renewal to the card. One credit per account. If you had the card on September 1, 2021, the current period is September 1, 2025 to August 31, 2029. If not, your periods start on your card anniversary date.",
+          "capMinor": 10000,
+          "reset": "anniversary",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/",
+          "intervalYears": 4,
+          "kind": "credit",
+          "priority": 20
+        },
+        {
+          "id": "fhr",
+          "title": "Fine Hotels + Resorts",
+          "detail": "Book with Centurion Travel or Amex Travel and pay with the card. Get breakfast for 2, 4 p.m. check-out, and noon check-in and a room upgrade when available. Through Centurion Travel, some brands add, for 2 nights, a US$100 or US$200 food or spa credit and an upgrade when you book. Up to 3 rooms.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "hotel-collection",
+          "title": "The Hotel Collection",
+          "detail": "Stay 2 nights or more and get a US$100 credit at the hotel, plus noon check-in, a room upgrade and 4 p.m. check-out when available. Book with Centurion Travel or Amex Travel and pay with the card.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "international-airline-program",
+          "title": "International Airline Program",
+          "detail": "Lower base fares on eligible international First, Business and Premium Economy tickets. Book with Centurion Travel or Amex Travel online and pay in full with the card. For you and up to 7 others on the same trip (5 online). Start and end in Canada. Taxes and fees are not reduced.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/international-airline-program/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "pearson",
+          "title": "Toronto Pearson perks",
+          "detail": "Priority security lane in Terminals 1 and 3 for you and the people on your trip: get a code online first. Free valet service in Terminal 1 (you pay for the parking). 15% back on Express and Daily Park parking and on car care. Charge it all to the card.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/",
+          "kind": "benefit",
+          "priority": 100
+        },
+        {
+          "id": "front-line",
+          "title": "Front Of The Line",
+          "detail": "Buy presale tickets for concerts, theatre and events before the public. Charge the full price to your Amex card. Tickets are limited.",
+          "capMinor": null,
+          "reset": "none",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/life-with-amex/learn/experience-f1/",
+          "kind": "benefit",
+          "priority": 100
+        }
+      ],
+      "statuses": [],
+      "earningRules": [
+        {
+          "id": "base",
+          "categories": [
+            "everything"
+          ],
+          "rate": 1.25,
+          "programID": "amex-mr-can",
+          "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/benefits/rewards/membership-rewards/membership-rewards-terms-and-conditions.pdf",
+          "label": "Membership Rewards points",
+          "detail": "1.25 points per $1 on all eligible purchases.",
+          "rewardKind": "points",
+          "countries": [],
+          "capReset": "none"
+        }
+      ],
+      "earningDataComplete": true,
+      "accountType": "personal",
+      "artworkPageURL": "https://www.americanexpress.com/content/dam/amex/it/staticassets/pdf/card-member/Modulo_di_richiesta_CarteSupplementare_Centurion.pdf",
+      "availability": "Invitation only",
+      "benefitSourceURLs": [
+        "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+        "https://www.americanexpress.com/content/dam/amex/en-ca/benefits/rewards/membership-rewards/membership-rewards-terms-and-conditions.pdf",
+        "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/50464113_104934_EN_proof_32pgs_250495.pdf",
+        "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf",
+        "https://www.americanexpress.com/en-ca/life-with-amex/learn/experience-f1/",
+        "https://www.americanexpress.com/en-ca/travel/",
+        "https://www.americanexpress.com/en-ca/charge-cards/the-platinum-card/",
+        "https://www.americanexpress.com/en-ca/travel/international-airline-program/"
+      ],
+      "loungeAccess": [
+        {
+          "id": "amex-centurion-network",
+          "provider": "American Express",
+          "title": "Centurion Lounge Network",
+          "detail": "Free entry to every Centurion Lounge, as often as you like. Bring 2 guests free in the U.S. and at some lounges abroad. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "finderURLTemplate": "https://www.americanexpress.com/en-us/travel/lounges/centurion-network/"
+        },
+        {
+          "id": "priority-ca",
+          "provider": "Priority Pass",
+          "title": "Priority Pass",
+          "detail": "Free entry to Priority Pass lounges. Enroll first. One guest enters free; you pay for any others. Some lounges limit or refuse guests. Bring your card or Priority Pass and a same-day boarding pass. Supplementary Gold and Green cards do not qualify.",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "finderURLTemplate": "https://www.prioritypass.com/lounges/{IATA}"
+        },
+        {
+          "id": "plaza-ca",
+          "provider": "Plaza Premium",
+          "title": "Plaza Premium",
+          "detail": "Free entry to Plaza Premium Lounges with 2 guests. You pay for more. Lounges outside Canada allow up to 2 hours. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/"
+        },
+        {
+          "id": "delta-skyclub",
+          "provider": "Delta Sky Club",
+          "title": "Delta Sky Club",
+          "detail": "Delta Sky Club on a same-day Delta flight, or a Delta flight run by WestJet. Enter within 3 hours of departure, or any time on a layover. Not with Delta Main Basic (Basic Economy). Guests pay Delta's current rate, charged to this card. Bring your card, ID and boarding pass.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/",
+          "finderURLTemplate": "https://www.delta.com/us/en/airports/delta-sky-club/locations"
+        },
+        {
+          "id": "escape-centurion-studio",
+          "provider": "Escape Lounges",
+          "title": "Escape Lounges – The Centurion Studio Partner",
+          "detail": "Free entry to Escape Lounges in the U.S. with 2 guests, or your spouse or partner and all children under 18. Show your card, ID and a same-day boarding pass.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/"
+        },
+        {
+          "id": "aircanada",
+          "provider": "Air Canada Maple Leaf Lounge",
+          "title": "Air Canada Maple Leaf Club Worldwide",
+          "detail": "Free Maple Leaf Club Worldwide membership for Air Canada lounges, with one free guest. Enroll through Centurion Card Service. Use it on a same-day Air Canada flight, or a codeshare or some partner flights. Show your membership card and ticket.",
+          "enrollmentRequired": true,
+          "sourceURL": "https://www.americanexpress.com/en-ca/travel/lounges/the-centurion-card/terms/"
+        },
+        {
+          "id": "aeroplan-2027-aspire",
+          "provider": "Executive Lounges by Swissport",
+          "title": "Swissport lounges in Canada",
+          "detail": "Free entry to Executive (Aspire) Lounges by Swissport in Canada, with your spouse and 2 children under 21, or 2 guests. You pay for more. Show your card, ID and a same-day boarding pass.",
+          "enrollmentRequired": false,
+          "sourceURL": "https://www.americanexpress.com/en-ca/life-with-amex/learn/experience-f1/"
+        }
+      ],
+      "foreignTransactionFeePercent": 2.5,
+      "rentalCoverage": {
+        "kind": "primary",
+        "sourceURL": "https://www.americanexpress.com/content/dam/amex/en-ca/insurance/pdfs/certificates-of-insurance/Centurion-Card-COI-EN.pdf"
+      }
     }
   ],
   "removeCards": [],
@@ -38163,6 +38572,48 @@
     "Adds extra time equal to twice the manufacturer's warranty, up to 2 more years. The warranty must be valid in Canada. Pay at least 75% of the price with the card. If the warranty is longer than 5 years, register the item within 1 year of purchase. Lifetime limit of $60,000 across all your TD credit cards.": "Ajoute une durée égale au double de la garantie du fabricant, jusqu’à 2 ans de plus. La garantie doit être valide au Canada. Payez au moins 75 % du prix avec la carte. Si la garantie dépasse 5 ans, inscrivez l’article dans un délai de 1 an après l’achat. Limite à vie de 60 000 $ pour toutes vos cartes de crédit TD.",
     "Up to US$1,500 per incident to repair or replace lost or damaged checked or carry-on bags and what is in them. Maximum 2 claims in 12 months. Pay the full ticket with the card, your points or both. The carrier and your other insurance pay first.": "Jusqu’à 1 500 $ US par incident pour réparer ou remplacer des bagages enregistrés ou de cabine perdus ou endommagés, et leur contenu. Maximum de 2 demandes en 12 mois. Payez tout le billet avec la carte, vos points ou les deux. Le transporteur et vos autres assurances paient d’abord.",
     "Doubles the original warranty, up to 24 more months, on items with a warranty of 24 months or less. Pay the full price with the card, your points or both. Up to US$10,000 per claim, and never more than the price paid or the cost to repair or replace the item. Report the problem within 60 days.": "Double la garantie d’origine, jusqu’à 24 mois de plus, si elle est de 24 mois ou moins. Payez le prix total avec la carte, vos points ou les deux. Jusqu’à 10 000 $ US par demande, sans dépasser le prix payé ni le coût de réparation ou de remplacement. Déclarez le problème dans les 60 jours.",
-    "When you charge at least 75% of your trip to your card, you're insured against accidental loss of life or dismemberment when occupying a common carrier up to $500,000 per insured person and up to $1,000,000 per occurrence.": "Lorsque vous portez au moins 75 % du coût de votre voyage à votre carte, vous êtes assuré en cas de décès ou de mutilation accidentels à bord d’un transporteur public jusqu’à 500 000 $ par personne assurée et jusqu’à 1 000 000 $ par événement."
+    "When you charge at least 75% of your trip to your card, you're insured against accidental loss of life or dismemberment when occupying a common carrier up to $500,000 per insured person and up to $1,000,000 per occurrence.": "Lorsque vous portez au moins 75 % du coût de votre voyage à votre carte, vous êtes assuré en cas de décès ou de mutilation accidentels à bord d’un transporteur public jusqu’à 500 000 $ par personne assurée et jusqu’à 1 000 000 $ par événement.",
+    "Up to $5,000,000 per person per trip outside your province. First 31 days if you are 64 or under, first 3 days if 65 or over. Your health must be stable for 90 days before the trip (180 days if 65 or over). You need provincial health coverage. Call Global Excel before treatment.": "Jusqu’à 5 000 000 $ par personne par voyage hors de votre province. Les 31 premiers jours à 64 ans ou moins, les 3 premiers à 65 ans ou plus. Santé stable 90 jours avant le départ (180 à 65 ans ou plus). Assurance maladie provinciale requise. Appelez Global Excel avant les soins.",
+    "Up to $5,000 per person, $10,000 for everyone together, if you cancel before you leave for a covered reason. Only the prepaid part you charge to the card or pay with Membership Rewards points is covered. Cancel with the seller and call Global Excel by the next business day.": "Jusqu’à 5 000 $ par personne, 10 000 $ pour tous, si vous annulez avant le départ pour une raison couverte. Seule la partie prépayée portée à la carte ou payée en points Membership Rewards est couverte. Annulez et appelez Global Excel au plus tard le jour ouvrable suivant.",
+    "Up to $5,000 per person, $10,000 for everyone together, if a covered event cuts your trip short or delays your return. Meals, hotel and taxis: $500 a day per person, $3,000 for everyone. Charge at least part of the prepaid trip to the card, or use Membership Rewards points.": "Jusqu’à 5 000 $ par personne, 10 000 $ pour tous, si un événement couvert écourte le voyage ou retarde le retour. Repas, hôtel et taxis : 500 $ par jour par personne, 3 000 $ pour tous. Portez au moins une partie du voyage prépayé à la carte, ou utilisez des points Membership Rewards.",
+    "Flight delay and baggage delay insurance": "Assurance retard de vol et retard de bagages",
+    "Up to $1,000 per event for everyone together. Pays meals, hotel and basics when a flight is 4 hours late, you are denied boarding, you miss a connection, or checked bags are 4 hours late on the way out. Buy bag items within 4 days. Charge the full airfare to the card.": "Jusqu’à 1 000 $ par événement pour tous. Paie repas, hôtel et articles essentiels : vol en retard de 4 heures, refus d’embarquement, correspondance manquée, ou bagages en retard de 4 heures à l’aller. Achetez les articles dans les 4 jours. Portez tout le billet d’avion à la carte.",
+    "Up to $3,000 per burglary for your belongings when someone breaks into your hotel room while you are a guest. Book and charge the full stay to the card.": "Jusqu’à 3 000 $ par cambriolage pour vos biens si quelqu’un entre par effraction dans votre chambre pendant votre séjour. Réservez et portez tout le séjour à la carte.",
+    "Lost or stolen baggage insurance": "Assurance bagages perdus ou volés",
+    "Up to $1,000 per person, $3,000 for everyone together, for checked or carry-on bags lost, stolen or damaged on a flight. Jewellery is limited to $300 and golf clubs to $250. Charge the full airfare to the card.": "Jusqu’à 1 000 $ par personne, 3 000 $ pour tous, pour des bagages enregistrés ou de cabine perdus, volés ou endommagés en vol. Bijoux : 300 $ au plus; bâtons de golf : 250 $. Portez tout le billet d’avion à la carte.",
+    "Up to $1,000,000 for death or serious loss in an accident on a plane, train, ship or bus. $500,000 for loss of one hand, one foot or sight in one eye. Charge the fare to the card before the trip. Covers you, your spouse and children under 23.": "Jusqu’à 1 000 000 $ en cas de décès ou de perte grave dans un accident d’avion, de train, de bateau ou d’autobus. 500 000 $ pour la perte d’une main, d’un pied ou de la vue d’un œil. Portez le billet à la carte avant le voyage. Couvre vous, votre conjoint et vos enfants de moins de 23 ans.",
+    "Covers theft and damage to a rental car worth up to $85,000 for up to 48 days in a row, no deductible. Refuse the rental company's damage cover and charge the full rental to the card. A longer rental has no cover at all. No trucks, large vans or injury to others. Report within 48 hours.": "Couvre le vol et les dommages d’une voiture louée valant jusqu’à 85 000 $, 48 jours de suite au plus, sans franchise. Refusez la protection du loueur et portez toute la location à la carte. Location plus longue : aucune couverture. Camions, fourgons et tiers exclus. Déclarez dans les 48 heures.",
+    "Belongings in a rental car": "Effets personnels dans une voiture louée",
+    "Up to $2,000 per event if your belongings are stolen from or damaged in your rental car. Rental of 48 days or less, fully charged to the card. Your spouse's and children's things count when they travel with you. Tell the police at once and report within 48 hours.": "Jusqu’à 2 000 $ par événement si vos biens sont volés ou endommagés dans votre voiture louée. Location de 48 jours ou moins, portée en entier à la carte. Les biens de votre conjoint et de vos enfants comptent s’ils voyagent avec vous. Avisez la police tout de suite et déclarez dans les 48 heures.",
+    "Adds two times the maker's warranty, up to 2 more years, on warranties of 5 years or less. Up to $10,000 per item and $25,000 a year. Charge the full price to the card and keep the receipt and warranty. Report within 45 days.": "Ajoute deux fois la garantie du fabricant, jusqu’à 2 ans de plus, pour les garanties de 5 ans ou moins. Jusqu’à 10 000 $ par article et 25 000 $ par an. Portez le prix total à la carte et gardez le reçu et la garantie. Déclarez dans les 45 jours.",
+    "Covers most new items against damage or theft for 120 days from purchase, up to $1,000 per Cardmember per event. Only the part you charge to the card is covered, and other insurance pays first. Report within 48 hours.": "Couvre la plupart des articles neufs contre les dommages ou le vol pendant 120 jours après l’achat, jusqu’à 1 000 $ par titulaire par événement. Seule la part portée à la carte est couverte, et toute autre assurance paie d’abord. Déclarez dans les 48 heures.",
+    "No pre-set spending limit": "Aucune limite de dépenses préétablie",
+    "This does not mean unlimited spending. Amex approves each purchase from your balance and credit history, and can set a limit if it tells you.": "Cela ne veut pas dire des dépenses illimitées. Amex approuve chaque achat selon votre solde et votre dossier de crédit, et peut fixer une limite si elle vous en avise.",
+    "Centurion Lounges": "Salons Centurion",
+    "Free entry to every Centurion Lounge, as often as you like. Bring 2 guests free in the U.S. and at some lounges abroad. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.": "Entrée gratuite à tous les salons Centurion, sans limite de visites. Jusqu’à 2 invités gratuits aux États-Unis et dans certains salons à l’étranger. Montrez votre carte, une pièce d’identité et la carte d’embarquement du jour. Cartes supplémentaires Or et Verte exclues.",
+    "Free entry to Priority Pass lounges. Enroll first. One guest enters free; you pay for any others. Some lounges limit or refuse guests. Bring your card or Priority Pass and a same-day boarding pass. Supplementary Gold and Green cards do not qualify.": "Entrée gratuite aux salons Priority Pass. Inscrivez-vous d’abord. Un invité entre gratuitement; vous payez pour les autres. Certains salons limitent ou refusent les invités. Apportez votre carte ou votre Priority Pass et la carte d’embarquement du jour. Cartes supplémentaires Or et Verte exclues.",
+    "Delta Sky Club on a same-day Delta flight, or a Delta flight run by WestJet. Enter within 3 hours of departure, or any time on a layover. Not with Delta Main Basic (Basic Economy). Guests pay Delta's current rate, charged to this card. Bring your card, ID and boarding pass.": "Delta Sky Club le jour d’un vol Delta, ou d’un vol Delta exploité par WestJet. Entrez dans les 3 heures avant le départ, ou en tout temps en escale. Pas avec Delta Main Basic. Vos invités paient le tarif Delta courant, porté à cette carte. Apportez carte, pièce d’identité et carte d’embarquement.",
+    "Plaza Premium Lounges": "Salons Plaza Premium",
+    "Free entry to Plaza Premium Lounges with 2 guests. You pay for more. Lounges outside Canada allow up to 2 hours. Show your card, ID and a same-day boarding pass. Supplementary Gold and Green cards do not get in.": "Entrée gratuite aux salons Plaza Premium avec 2 invités. Vous payez pour les autres. Les salons hors du Canada permettent 2 heures au plus. Montrez votre carte, une pièce d’identité et la carte d’embarquement du jour. Cartes supplémentaires Or et Verte exclues.",
+    "Air Canada Maple Leaf Club Worldwide": "Club Feuille d’érable mondial d’Air Canada",
+    "Free Maple Leaf Club Worldwide membership for Air Canada lounges, with one free guest. Enroll through Centurion Card Service. Use it on a same-day Air Canada flight, or a codeshare or some partner flights. Show your membership card and ticket.": "Adhésion Club Feuille d’érable mondiale gratuite pour les salons d’Air Canada, avec un invité gratuit. Inscrivez-vous auprès du Service Centurion. Valide le jour d’un vol Air Canada, ou de certains vols partenaires ou à code partagé. Montrez votre carte de membre et votre billet.",
+    "Swissport lounges in Canada": "Salons Swissport au Canada",
+    "Free entry to Executive (Aspire) Lounges by Swissport in Canada, with your spouse and 2 children under 21, or 2 guests. You pay for more. Show your card, ID and a same-day boarding pass.": "Entrée gratuite aux salons Executive (Aspire) de Swissport au Canada, avec votre conjoint et 2 enfants de moins de 21 ans, ou 2 invités. Vous payez pour les autres. Montrez votre carte, une pièce d’identité et la carte d’embarquement du jour.",
+    "Escape Lounges in the U.S.": "Salons Escape aux États-Unis",
+    "Free entry to Escape Lounges in the U.S. with 2 guests, or your spouse or partner and all children under 18. Show your card, ID and a same-day boarding pass.": "Entrée gratuite aux salons Escape aux États-Unis avec 2 invités, ou votre conjoint et tous vos enfants de moins de 18 ans. Montrez votre carte, une pièce d’identité et la carte d’embarquement du jour.",
+    "C$500 each card year toward one trip of C$500 or more. Book on Amex Travel online or by phone with Centurion Travel, choose the credit when you book, and charge the trip to the card. If you cancel, the credit is gone for that year. Primary Cardmember only.": "500 $ par année de carte pour un seul voyage de 500 $ ou plus. Réservez sur Voyages Amex en ligne ou par téléphone avec Voyages Centurion, choisissez le crédit en réservant et portez le voyage à la carte. Si vous annulez, le crédit est perdu pour l’année. Titulaire principal seulement.",
+    "Up to C$100 back every 4 years when you charge a NEXUS application or renewal to the card. One credit per account. If you had the card on September 1, 2021, the current period is September 1, 2025 to August 31, 2029. If not, your periods start on your card anniversary date.": "Jusqu’à 100 $ remis tous les 4 ans si vous portez une demande ou un renouvellement NEXUS à la carte. Un crédit par compte. Si vous aviez la carte le 1er septembre 2021, la période actuelle va du 1er septembre 2025 au 31 août 2029. Sinon, vos périodes commencent à l’anniversaire de la carte.",
+    "Book with Centurion Travel or Amex Travel and pay with the card. Get breakfast for 2, 4 p.m. check-out, and noon check-in and a room upgrade when available. Through Centurion Travel, some brands add, for 2 nights, a US$100 or US$200 food or spa credit and an upgrade when you book. Up to 3 rooms.": "Réservez avec Voyages Centurion ou Voyages Amex et payez avec la carte : déjeuner pour 2, départ à 16 h et, si possible, arrivée à midi et surclassement. Par Voyages Centurion, certaines marques ajoutent, pour 2 nuits, un crédit repas ou spa de 100 $ US ou 200 $ US et un surclassement à la réservation. 3 chambres au plus.",
+    "Stay 2 nights or more and get a US$100 credit at the hotel, plus noon check-in, a room upgrade and 4 p.m. check-out when available. Book with Centurion Travel or Amex Travel and pay with the card.": "Restez 2 nuits ou plus et obtenez un crédit de 100 $ US à l’hôtel, plus, si possible, arrivée à midi, surclassement et départ à 16 h. Réservez avec Voyages Centurion ou Voyages Amex et payez avec la carte.",
+    "Lower base fares on eligible international First, Business and Premium Economy tickets. Book with Centurion Travel or Amex Travel online and pay in full with the card. For you and up to 7 others on the same trip (5 online). Start and end in Canada. Taxes and fees are not reduced.": "Tarifs de base réduits sur des billets internationaux admissibles en Première, Affaires et Économique supérieure. Réservez avec Voyages Centurion ou Voyages Amex en ligne et payez tout avec la carte. Pour vous et 7 autres au plus (5 en ligne). Départ et retour au Canada. Taxes et frais exclus.",
+    "Centurion Concierge": "Conciergerie Centurion",
+    "Ask the Centurion Concierge to book for you. You can use Membership Rewards points to pay for what it charges to your card. Once you use points, the booking cannot be refunded.": "Demandez à la Conciergerie Centurion de réserver pour vous. Vous pouvez payer avec des points Membership Rewards ce qu’elle porte à votre carte. Une fois les points utilisés, la réservation n’est pas remboursable.",
+    "Toronto Pearson perks": "Avantages à Toronto Pearson",
+    "Priority security lane in Terminals 1 and 3 for you and the people on your trip: get a code online first. Free valet service in Terminal 1 (you pay for the parking). 15% back on Express and Daily Park parking and on car care. Charge it all to the card.": "Voie de sécurité prioritaire aux aérogares 1 et 3 pour vous et vos compagnons de voyage : obtenez d’abord un code en ligne. Service de voiturier gratuit à l’aérogare 1 (vous payez le stationnement). Remise de 15 % sur les stationnements Express et Daily et l’entretien auto. Portez tout à la carte.",
+    "Front Of The Line": "Front Of The Line",
+    "Buy presale tickets for concerts, theatre and events before the public. Charge the full price to your Amex card. Tickets are limited.": "Achetez des billets en prévente pour des concerts, du théâtre et des événements avant le public. Portez le prix total à votre carte Amex. Billets limités.",
+    "By invitation only. C$5,000 a year, plus a one-time fee of up to C$10,000 to join. Edit the fee to match your own agreement.": "Sur invitation seulement. 5 000 $ par année, plus des frais uniques d’adhésion pouvant aller jusqu’à 10 000 $. Modifiez les frais selon votre propre convention.",
+    "Amex Canada documents for the Centurion Card: insurance certificate of July 1, 2025, Membership Rewards terms of 2026, lounge terms and travel terms. Amex does not publish the annual fee.": "Documents d’Amex Canada pour la Carte Centurion : certificat d’assurance du 1er juillet 2025, conditions Membership Rewards de 2026, conditions des salons et conditions de voyage. Amex ne publie pas les frais annuels.",
+    "1.25 points per $1 on all eligible purchases.": "1,25 point par dollar sur tous les achats admissibles."
   }
 }
