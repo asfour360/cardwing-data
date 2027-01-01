@@ -5203,6 +5203,9 @@
       "airport": "LGA",
       "provider": "Capital One Lounges",
       "name": "Capital One Landing — LGA",
+      "hours": [
+        "5 a.m. – 10 p.m. daily"
+      ],
       "amenities": [
         "Tapas bar",
         "Made-to-order food",

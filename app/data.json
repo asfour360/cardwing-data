@@ -1818,7 +1818,7 @@
       "destRank": 1,
       "dest": "Choice Privileges Gold",
       "instant": true,
-      "detail": "Discoverist is a low tier. Expect Gold, not Platinum.",
+      "detail": "No stays needed. Email Choice proof of your World of Hyatt status; it can take 30 business days. Choice decides the level, up to Platinum. One match per lifetime. Approved January to June, it lasts for that year; July to December, through the next year too.",
       "url": "https://www.choicehotels.com/choice-privileges/membership-levels/status-match"
     },
     {
@@ -2138,7 +2138,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "90-day trial. 6 paid nights keeps Gold through Mar 31, 2028. 12 nights upgrades to Diamond. Needs a stay in the source program within 24 months. Some Hilton rounds exclude Canada.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your Marriott Bonvoy status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2148,7 +2148,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "Same Hilton trial. Hidden if this wallet already has Hilton Gold or Diamond.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your World of Hyatt status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2158,7 +2158,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "Same Hilton trial.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your IHG One Rewards status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2168,7 +2168,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "Same Hilton trial.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your Wyndham Rewards status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2178,7 +2178,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "Same Hilton trial.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your Choice Privileges status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2188,7 +2188,7 @@
       "destRank": 2,
       "dest": "Hilton Honors Gold",
       "instant": true,
-      "detail": "Same Hilton trial.",
+      "detail": "Gold for 90 days once Hilton approves. Stay 6 nights in those 90 days to keep Gold, or 12 for Diamond; reward stays don't count. Send proof of your Best Western Rewards status and a stay in the last 24 months. One match per member, and not if you already have Hilton Gold or Diamond.",
       "url": "https://www.hilton.com/en/p/hilton-honors/status-match/faq/"
     },
     {
@@ -2288,7 +2288,7 @@
       "destRank": 1,
       "dest": "National Executive",
       "instant": true,
-      "detail": "Canada only, from Hertz Five Star. Do not chain this into Avis inside the app.",
+      "detail": "Upload proof of your Hertz status on National's status match page. National reviews each request. If approved, Executive lasts through February 28 of the second calendar year after approval.",
       "countries": [
         "CA"
       ],

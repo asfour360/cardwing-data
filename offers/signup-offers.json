@@ -1,7 +1,7 @@
 {
   "format": "cardwing-signup-offers",
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "enabled": true,
   "maxAgeDays": 45,
   "offers": [
@@ -63,8 +63,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 25,000 points when you spend $3,500 in month 13.",
-          "fr": "Premier palier seulement. Amex ajoute 25 000 points si vous dépensez 3 500 $ au 13e mois."
+          "en": "The 65,000 points shown are one part of the offer. You get 25,000 more if you spend $3,500 in month 13.",
+          "fr": "Les 65 000 points affichés sont une partie de l'offre. Vous en obtenez 25 000 de plus si vous dépensez 3 500 $ au 13e mois."
         },
         {
           "kind": "note",
@@ -99,8 +99,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 10,000 points when you spend $1,000 in month 13.",
-          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 1 000 $ au 13e mois."
+          "en": "The 35,000 points shown are one part of the offer. You get 10,000 more if you spend $1,000 in month 13.",
+          "fr": "Les 35 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous dépensez 1 000 $ au 13e mois."
         },
         {
           "kind": "note",
@@ -135,8 +135,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 25,000 points when you spend $2,500 in month 13.",
-          "fr": "Premier palier seulement. Amex ajoute 25 000 points si vous dépensez 2 500 $ au 13e mois."
+          "en": "The 60,000 points shown are one part of the offer. You get 25,000 more if you spend $2,500 in month 13.",
+          "fr": "Les 60 000 points affichés sont une partie de l'offre. Vous en obtenez 25 000 de plus si vous dépensez 2 500 $ au 13e mois."
         },
         {
           "kind": "note",
@@ -171,8 +171,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 20,000 points when you spend $30,000 in the first 12 months.",
-          "fr": "Premier palier seulement. Amex ajoute 20 000 points si vous dépensez 30 000 $ dans les 12 premiers mois."
+          "en": "The 50,000 points shown are one part of the offer. You get 20,000 more when your spending reaches $30,000 in the first 12 months.",
+          "fr": "Les 50 000 points affichés sont une partie de l'offre. Vous en obtenez 20 000 de plus quand vos achats atteignent 30 000 $ dans les 12 premiers mois."
         }
       ]
     },
@@ -228,8 +228,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 40,000 points when you make a purchase in months 15 to 17.",
-          "fr": "Premier palier seulement. Amex ajoute 40 000 points si vous faites un achat entre le 15e et le 17e mois."
+          "en": "The 80,000 points shown are one part of the offer. You get 40,000 more if you make a purchase in months 15 to 17.",
+          "fr": "Les 80 000 points affichés sont une partie de l'offre. Vous en obtenez 40 000 de plus si vous faites un achat entre le 15e et le 17e mois."
         }
       ]
     },
@@ -253,8 +253,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
-          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+          "en": "Not everyone can get this bonus. Read the offer terms on the Amex site before you apply.",
+          "fr": "Cette prime n'est pas offerte à tous. Lisez les conditions de l'offre sur le site d'Amex avant de faire la demande."
         }
       ]
     },
@@ -459,8 +459,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
-          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+          "en": "Not everyone can get this bonus. Read the offer terms on the Amex site before you apply.",
+          "fr": "Cette prime n'est pas offerte à tous. Lisez les conditions de l'offre sur le site d'Amex avant de faire la demande."
         }
       ]
     },
@@ -484,8 +484,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "Amex's offer terms page did not load on Dec 12, 2026. Read the offer terms for who can get the bonus before you apply.",
-          "fr": "La page des conditions d'Amex n'a pas chargé le 12 déc. 2026. Lisez les conditions de l'offre (admissibilité à la prime) avant de faire la demande."
+          "en": "Not everyone can get this bonus. Read the offer terms on the Amex site before you apply.",
+          "fr": "Cette prime n'est pas offerte à tous. Lisez les conditions de l'offre sur le site d'Amex avant de faire la demande."
         }
       ]
     },
@@ -515,8 +515,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 10,000 points when you spend $1,000 in month 13.",
-          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 1 000 $ au 13e mois."
+          "en": "The 70,000 points shown are one part of the offer. You get 10,000 more if you spend $1,000 in month 13.",
+          "fr": "Les 70 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous dépensez 1 000 $ au 13e mois."
         }
       ]
     },
@@ -577,8 +577,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 10,000 points when you spend $500 in month 13.",
-          "fr": "Premier palier seulement. Amex ajoute 10 000 points si vous dépensez 500 $ au 13e mois."
+          "en": "The 60,000 points shown are one part of the offer. You get 10,000 more if you spend $500 in month 13.",
+          "fr": "Les 60 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous dépensez 500 $ au 13e mois."
         }
       ]
     },
@@ -641,8 +641,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Amex adds 30,000 points when you make a purchase in months 15 to 17.",
-          "fr": "Premier palier seulement. Amex ajoute 30 000 points si vous faites un achat entre le 15e et le 17e mois."
+          "en": "The 70,000 points shown are one part of the offer. You get 30,000 more if you make a purchase in months 15 to 17.",
+          "fr": "Les 70 000 points affichés sont une partie de l'offre. Vous en obtenez 30 000 de plus si vous faites un achat entre le 15e et le 17e mois."
         }
       ]
     },
@@ -956,8 +956,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "First tier only. Barclays adds 45,000 points after you spend $500 at Hotels by Wyndham in the first 180 days.",
-          "fr": "Premier palier seulement. Barclays ajoute 45 000 points après 500 $ d'achats aux Hotels by Wyndham dans les 180 premiers jours."
+          "en": "The 45,000 points shown are one part of the offer. You get 45,000 more after you spend $500 at Hotels by Wyndham in the first 180 days.",
+          "fr": "Les 45 000 points affichés sont une partie de l'offre. Vous en obtenez 45 000 de plus après 500 $ d'achats aux Hotels by Wyndham dans les 180 premiers jours."
         }
       ]
     },
@@ -1716,8 +1716,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Capital One adds a $2,000 cash bonus for every $500,000 in purchases in the first year.",
-          "fr": "Premier palier seulement. Capital One ajoute une prime de 2 000 $ pour chaque tranche de 500 000 $ d'achats la première année."
+          "en": "The $2,000 shown is one part of the offer. You get $2,000 more for every $500,000 you spend in the first year.",
+          "fr": "Les 2 000 $ affichés sont une partie de l'offre. Vous obtenez 2 000 $ de plus pour chaque tranche de 500 000 $ d'achats la première année."
         }
       ]
     },
@@ -1872,8 +1872,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Limited-time offer (no end date given): 150,000 more miles and a $1,000 Capital One Business Travel credit after $120,000 in purchases in the first 4 months.",
-          "fr": "Premier palier seulement. Offre limitée (sans date de fin) : 150 000 milles de plus et un crédit Capital One Business Travel de 1 000 $ après 120 000 $ d'achats en 4 mois."
+          "en": "The 150,000 miles shown are one part of this limited-time offer. You get 150,000 more and a $1,000 Capital One Business Travel credit at $120,000 in purchases in the first 4 months.",
+          "fr": "Les 150 000 milles affichés sont une partie de cette offre limitée. Vous en obtenez 150 000 de plus et un crédit Capital One Business Travel de 1 000 $ après 120 000 $ d'achats en 4 mois."
         }
       ]
     },
@@ -1991,8 +1991,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase also gives up to 20,000 more points through 1.5x earning in the first 2 months, for people who never had an Aeroplan card.",
-          "fr": "Premier palier seulement. Chase offre aussi jusqu'à 20 000 points de plus (1,5x les 2 premiers mois) à qui n'a jamais eu de carte Aéroplan."
+          "en": "The 60,000 points shown are one part of the offer. Never had an Aeroplan card in the US or Canada? Get up to 20,000 more: 50% extra on 1x purchases for the first 2 months.",
+          "fr": "Les 60 000 points affichés sont une partie de l'offre. Jamais eu de carte Aéroplan (É.-U. ou Canada)? Jusqu'à 20 000 de plus : 50 % de plus sur les achats à 1x les 2 premiers mois."
         }
       ]
     },
@@ -2096,8 +2096,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 points when you add an employee card in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez une carte d’employé dans les 3 premiers mois."
+          "en": "The 150,000 points shown are one part of the offer. You get 10,000 more when you add your first employee card in the first 3 months.",
+          "fr": "Les 150 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre première carte d'employé dans les 3 premiers mois."
         }
       ]
     },
@@ -2128,8 +2128,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 150,000 points shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 150 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2162,8 +2162,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 140,000 points shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 140 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2196,8 +2196,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 points when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 points si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 80,000 points shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 80 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2531,8 +2531,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an employee card in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez une carte d’employé dans les 3 premiers mois."
+          "en": "The 90,000 miles shown are one part of the offer. You get 10,000 more when you add your first employee card in the first 3 months.",
+          "fr": "Les 90 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre première carte d'employé dans les 3 premiers mois."
         }
       ]
     },
@@ -2563,8 +2563,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an employee card in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez une carte d’employé dans les 3 premiers mois."
+          "en": "The 90,000 miles shown are one part of the offer. You get 10,000 more when you add your first employee card in the first 3 months.",
+          "fr": "Les 90 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre première carte d'employé dans les 3 premiers mois."
         }
       ]
     },
@@ -2595,8 +2595,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 90,000 miles shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 90 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2628,8 +2628,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 70,000 miles shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 70 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2660,8 +2660,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 40,000 miles shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 40 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2692,8 +2692,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Chase adds 10,000 miles when you add an authorized user in the first 3 months.",
-          "fr": "Premier palier seulement. Chase ajoute 10 000 milles si vous ajoutez un utilisateur autorisé dans les 3 premiers mois."
+          "en": "The 80,000 miles shown are one part of the offer. You get 10,000 more when you add your first authorized user in the first 3 months.",
+          "fr": "Les 80 000 milles affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus si vous ajoutez votre premier utilisateur autorisé dans les 3 premiers mois."
         }
       ]
     },
@@ -2882,8 +2882,8 @@
       "bonusRestrictions": [
         {
           "kind": "note",
-          "en": "First tier only. CIBC adds 40,000 points at $5,000 in 4 months and a 50,000-point anniversary bonus at $25,000 in 12 months.",
-          "fr": "Premier palier seulement. CIBC ajoute 40 000 points à 5 000 $ en 4 mois et une prime anniversaire de 50 000 points à 25 000 $ en 12 mois."
+          "en": "The 10,000 points shown are one part of the offer. You get 40,000 more when you spend $5,000 in 4 monthly statements, and 50,000 more when you spend $25,000 in 12 statements.",
+          "fr": "Les 10 000 points affichés sont une partie de l'offre. Vous en obtenez 40 000 de plus à 5 000 $ d'achats en 4 relevés mensuels et 50 000 de plus à 25 000 $ en 12 relevés."
         }
       ]
     },
@@ -3478,8 +3478,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. National Bank adds 10,000 points at $20,000 in 12 months, 10,000 for payment insurance and 10,000 for a first chequing account.",
-          "fr": "Premier palier seulement. National Bank ajoute 10 000 points à 20 000 $ en 12 mois, 10 000 pour l'assurance paiement et 10 000 pour un premier compte chèques."
+          "en": "The 5,000 points shown are one part of the offer. You get 10,000 more at $20,000 in 12 months, 10,000 for 90 days of payment insurance and 10,000 for a first chequing account within 14 days.",
+          "fr": "Les 5 000 points affichés sont une partie de l'offre. Obtenez 10 000 de plus à 20 000 $ en 12 mois, 10 000 pour 90 jours d'assurance paiement et 10 000 pour un premier compte chèques en 14 jours."
         }
       ]
     },
@@ -3910,8 +3910,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Scotiabank adds 25,000 points when you spend $7,500 in 12 months.",
-          "fr": "Premier palier seulement. Scotiabank ajoute 25 000 points si vous dépensez 7 500 $ en 12 mois."
+          "en": "The 40,000 points shown are one part of the offer. You get 25,000 more when your spending reaches $7,500 in the first 12 months.",
+          "fr": "Les 40 000 points affichés sont une partie de l'offre. Vous en obtenez 25 000 de plus quand vos achats atteignent 7 500 $ dans les 12 premiers mois."
         }
       ]
     },
@@ -3975,8 +3975,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Scotiabank adds 10,000 points when you spend $60,000 in 12 months.",
-          "fr": "Premier palier seulement. Scotiabank ajoute 10 000 points si vous dépensez 60 000 $ en 12 mois."
+          "en": "The 30,000 points shown are one part of the offer. You get 10,000 more when your spending reaches $60,000 in the first 12 months.",
+          "fr": "Les 30 000 points affichés sont une partie de l'offre. Vous en obtenez 10 000 de plus quand vos achats atteignent 60 000 $ dans les 12 premiers mois."
         }
       ]
     },
@@ -4024,8 +4024,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Scotiabank adds 20,000 points when you spend $10,000 in 6 months.",
-          "fr": "Premier palier seulement. Scotiabank ajoute 20 000 points si vous dépensez 10 000 $ en 6 mois."
+          "en": "The 15,000 points shown are one part of the offer. You get 20,000 more when your spending reaches $10,000 in the first 6 months.",
+          "fr": "Les 15 000 points affichés sont une partie de l'offre. Vous en obtenez 20 000 de plus quand vos achats atteignent 10 000 $ dans les 6 premiers mois."
         }
       ]
     },
@@ -4073,8 +4073,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Scotiabank adds 30,000 points when you spend $20,000 in 6 months, and 10,000 for a purchase in month 14.",
-          "fr": "Premier palier seulement. Scotiabank ajoute 30 000 points si vous dépensez 20 000 $ en 6 mois, et 10 000 pour un achat au 14e mois."
+          "en": "The 40,000 points shown are one part of the offer. You get 30,000 more when your spending reaches $20,000 in the first 6 months, and 10,000 more for a purchase in month 14.",
+          "fr": "Les 40 000 points affichés sont une partie de l'offre. Vous en obtenez 30 000 de plus quand vos achats atteignent 20 000 $ dans les 6 premiers mois, et 10 000 de plus pour un achat au 14e mois."
         }
       ]
     },
@@ -4122,8 +4122,8 @@
         },
         {
           "kind": "note",
-          "en": "First tier only. Scotiabank adds 25,000 points when you spend $10,000 in 12 months, and 10,000 for a purchase in month 14.",
-          "fr": "Premier palier seulement. Scotiabank ajoute 25 000 points si vous dépensez 10 000 $ en 12 mois, et 10 000 pour un achat au 14e mois."
+          "en": "The 45,000 points shown are one part of the offer. You get 25,000 more when your spending reaches $10,000 in the first 12 months, and 10,000 more for a purchase in month 14.",
+          "fr": "Les 45 000 points affichés sont une partie de l'offre. Vous en obtenez 25 000 de plus quand vos achats atteignent 10 000 $ dans les 12 premiers mois, et 10 000 de plus pour un achat au 14e mois."
         }
       ]
     },

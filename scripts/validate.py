@@ -205,6 +205,11 @@ URL_LISTS = {
         "phl.org", "portseattle.org", "san.org", "skyharbor.com", "slcairport.com", "sleepinginairports.net",
         "stjohnsairport.com", "stlouis-mo.gov", "tampaairport.com", "torontopearson.com", "upgradedpoints.com",
         "yow.ca", "yqr.ca", "yvr.ca", "ywg.ca", "yxe.ca", "yyc.com",
+        "aena.es", "aia.gr", "avinor.no", "brusselsairport.be", "cdgfacile.com", "cph.dk",
+        "dublinairport.com", "dus.com", "edinburghairport.com", "finavia.fi", "flughafen-zuerich.ch",
+        "frankfurt-airport.com", "gatwickairport.com", "gva.ch", "heathrow.com", "lotnisko-chopina.pl",
+        "manchesterairport.co.uk", "munich-airport.com", "sabihagokcen.aero", "schiphol.nl",
+        "stanstedairport.com", "swedavia.com", "viennaairport.com",
     ],
     # RemoteURLPolicy.airportStatusHosts (app 1.6+): the only hosts `airportStatus.url` may name (the FAA's).
     "airportStatusHosts": ["nasstatus.faa.gov", "www.fly.faa.gov"],
